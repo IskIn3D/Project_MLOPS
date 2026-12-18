@@ -1,0 +1,7 @@
+model,cv_macro_f1_mean,cv_macro_f1_std,cv_accuracy_mean
+word_char_lr_balanced,0.72825,0.032628,0.736404
+char_lr_balanced,0.723753,0.032132,0.723343
+word_lr_balanced_c2,0.706212,0.032457,0.723337
+word_lr_balanced,0.689339,0.041926,0.697214
+word_complement_nb,0.685777,0.044953,0.715704
+word_lr_default,0.596166,0.032903,0.681926

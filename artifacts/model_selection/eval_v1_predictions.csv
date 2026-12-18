@@ -1,0 +1,16 @@
+eval_id,source_id,expected_category,scenario_type,predicted_category,confidence,is_correct
+eval-001,1433,Access & Permissions,typical,General IT Support,0.353689,False
+eval-002,1418,Access & Permissions,boundary,Access & Permissions,0.49413,True
+eval-003,9767,Access & Permissions,multilingual,Access & Permissions,0.38239,True
+eval-004,977,General IT Support,ambiguous,General IT Support,0.376739,True
+eval-005,799,General IT Support,edge_case,General IT Support,0.577638,True
+eval-006,1144,General IT Support,multilingual,General IT Support,0.347842,True
+eval-007,1039,Hardware & Peripherals,typical,Hardware & Peripherals,0.888433,True
+eval-008,6661,Hardware & Peripherals,multilingual,Hardware & Peripherals,0.759083,True
+eval-009,882,Hardware & Peripherals,ambiguous,Software,0.440768,False
+eval-010,1083,Software,typical,Software,0.510012,True
+eval-011,1007,Software,boundary,Software,0.425787,True
+eval-012,4482,Software,complex,Access & Permissions,0.350481,False
+eval-013,237,Storage,typical,Storage,0.980123,True
+eval-014,6694,Storage,boundary,Storage,0.567721,True
+eval-015,2665,Storage,complex,Software,0.31344,False

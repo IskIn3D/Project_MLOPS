@@ -1,0 +1,199 @@
+{
+  "created_at_utc": "2026-12-18T21:20:18.277654+00:00",
+  "dataset_version": "cleaned_v1",
+  "eval_version": "eval_v1",
+  "seed": 17,
+  "cv": {
+    "type": "StratifiedKFold",
+    "n_splits": 5,
+    "shuffle": true,
+    "random_state": 17
+  },
+  "training_rows": 918,
+  "eval_rows": 15,
+  "python_version": "3.14.3",
+  "scikit_learn_version": "1.8.0",
+  "input_sha256": {
+    "train.csv": "ad4a9f2b02887e761fd414d4c4062ab33a0b274bccbda0d4e462ce8b187ae723",
+    "eval_v1.csv": "675b671b9bed16ed8a9f9327c60cd6bce585feca9e1bfa9b5d4a2a4559eeb652"
+  },
+  "selection_rule": "Highest mean 5-fold CV Macro F1 on training data only; no holdout access.",
+  "cv_results": {
+    "word_lr_default": {
+      "fold_macro_f1": [
+        0.623007,
+        0.56914,
+        0.562429,
+        0.588982,
+        0.637272
+      ],
+      "macro_f1_mean": 0.596166,
+      "macro_f1_std": 0.032903,
+      "fold_accuracy": [
+        0.684783,
+        0.668478,
+        0.684783,
+        0.672131,
+        0.699454
+      ],
+      "accuracy_mean": 0.681926,
+      "fit_time_mean_seconds": 0.0985
+    },
+    "word_lr_balanced": {
+      "fold_macro_f1": [
+        0.729686,
+        0.646551,
+        0.641961,
+        0.720836,
+        0.707663
+      ],
+      "macro_f1_mean": 0.689339,
+      "macro_f1_std": 0.041926,
+      "fold_accuracy": [
+        0.722826,
+        0.663043,
+        0.663043,
+        0.726776,
+        0.710383
+      ],
+      "accuracy_mean": 0.697214,
+      "fit_time_mean_seconds": 0.1083
+    },
+    "word_lr_balanced_c2": {
+      "fold_macro_f1": [
+        0.750718,
+        0.685018,
+        0.666402,
+        0.720069,
+        0.708852
+      ],
+      "macro_f1_mean": 0.706212,
+      "macro_f1_std": 0.032457,
+      "fold_accuracy": [
+        0.75,
+        0.701087,
+        0.695652,
+        0.748634,
+        0.721311
+      ],
+      "accuracy_mean": 0.723337,
+      "fit_time_mean_seconds": 0.1259
+    },
+    "char_lr_balanced": {
+      "fold_macro_f1": [
+        0.744416,
+        0.689196,
+        0.688535,
+        0.753893,
+        0.742724
+      ],
+      "macro_f1_mean": 0.723753,
+      "macro_f1_std": 0.032132,
+      "fold_accuracy": [
+        0.733696,
+        0.695652,
+        0.711957,
+        0.743169,
+        0.73224
+      ],
+      "accuracy_mean": 0.723343,
+      "fit_time_mean_seconds": 0.2531
+    },
+    "word_char_lr_balanced": {
+      "fold_macro_f1": [
+        0.764288,
+        0.717032,
+        0.67905,
+        0.748053,
+        0.732826
+      ],
+      "macro_f1_mean": 0.72825,
+      "macro_f1_std": 0.032628,
+      "fold_accuracy": [
+        0.75,
+        0.728261,
+        0.711957,
+        0.748634,
+        0.743169
+      ],
+      "accuracy_mean": 0.736404,
+      "fit_time_mean_seconds": 0.3967
+    },
+    "word_complement_nb": {
+      "fold_macro_f1": [
+        0.706354,
+        0.714596,
+        0.60753,
+        0.71225,
+        0.688153
+      ],
+      "macro_f1_mean": 0.685777,
+      "macro_f1_std": 0.044953,
+      "fold_accuracy": [
+        0.722826,
+        0.722826,
+        0.684783,
+        0.726776,
+        0.721311
+      ],
+      "accuracy_mean": 0.715704,
+      "fit_time_mean_seconds": 0.0285
+    }
+  },
+  "selected_model": "word_char_lr_balanced",
+  "eval_v1_check": {
+    "macro_f1": 0.739048,
+    "accuracy": 0.733333,
+    "correct": 11,
+    "total": 15,
+    "classification_report": {
+      "Access & Permissions": {
+        "precision": 0.6666666666666666,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.6666666666666666,
+        "support": 3.0
+      },
+      "General IT Support": {
+        "precision": 0.75,
+        "recall": 1.0,
+        "f1-score": 0.8571428571428571,
+        "support": 3.0
+      },
+      "Hardware & Peripherals": {
+        "precision": 1.0,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.8,
+        "support": 3.0
+      },
+      "Software": {
+        "precision": 0.5,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.5714285714285714,
+        "support": 3.0
+      },
+      "Storage": {
+        "precision": 1.0,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.8,
+        "support": 3.0
+      },
+      "accuracy": 0.7333333333333333,
+      "macro avg": {
+        "precision": 0.7833333333333333,
+        "recall": 0.7333333333333332,
+        "f1-score": 0.739047619047619,
+        "support": 15.0
+      },
+      "weighted avg": {
+        "precision": 0.7833333333333333,
+        "recall": 0.7333333333333333,
+        "f1-score": 0.7390476190476191,
+        "support": 15.0
+      }
+    },
+    "quality_gate_threshold": 0.75,
+    "status": "BLOCKED",
+    "note": "eval_v1 - это небольшой регрессионный/базовый проверочный набор (smoke benchmark); он не используется для подбора гиперпараметров. Независимая отложенная выборка (holdout set) не задействовалась."
+  },
+  "model_artifact": "artifacts\\model_selection\\candidate_cv.joblib"
+}

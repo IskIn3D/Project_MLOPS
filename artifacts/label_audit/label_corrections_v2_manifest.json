@@ -1,0 +1,22 @@
+{
+  "audit_version": "label_corrections_v2",
+  "generated_at_utc": "2026-12-18T22:54:52.899399+00:00",
+  "queue_file": "data\\audit\\label_audit_queue_v3_reviewed.csv",
+  "queue_sha256": "cbd9ec700bbf77dc1d2fde3430eb631d716f3fe0cf8dcdcf55aaac38b77bd864",
+  "records": 165,
+  "decisions": {
+    "keep": 117,
+    "change": 48
+  },
+  "categories": {
+    "Access & Permissions": 60,
+    "Hardware & Peripherals": 37,
+    "Software": 26,
+    "General IT Support": 24,
+    "Storage": 18
+  },
+  "holdout_corrections_are_for_audit_only": true,
+  "training_policy": "Не использовать решения по holdout/eval для обучения или подбора параметров.",
+  "output_file": "data\\annotations\\label_corrections_v2.csv",
+  "output_sha256": "67a96a627fc44e49f190dac1e594ce8f58c141389030fbfd0dbd84e87cea65c0"
+}

@@ -1,0 +1,42 @@
+{
+  "audit_queue_version": "label_audit_v2",
+  "records": 165,
+  "by_source": {
+    "previous_candidate_holdout_v1": 161,
+    "candidate_cv_eval_v1": 4
+  },
+  "by_priority": {
+    "low": 93,
+    "medium": 55,
+    "high": 17
+  },
+  "by_hypothesis": {
+    "likely_model_error": 88,
+    "needs_human_context": 51,
+    "possible_label_mismatch": 17,
+    "mapping_consistent": 5,
+    "taxonomy_boundary": 4
+  },
+  "original_source_labels": {
+    "Active Directory": 41,
+    "Support general": 37,
+    "Computer-Services": 31,
+    "O365": 26,
+    "Fileservice": 16,
+    "Software": 13,
+    "EOL": 1
+  },
+  "tentative_categories_for_review": {
+    "Software": 11,
+    "Access & Permissions": 10,
+    "Hardware & Peripherals": 4,
+    "Storage": 1
+  },
+  "confirmed_label_changes": 0,
+  "note": "Предложения являются гипотезами для ручной проверки; метки и обучающие/оценочные данные не изменялись.",
+  "input_sha256": {
+    "label_audit_queue.csv": "a80048e92c3577bbc7b3afd594da3c940963a4616f2e9a863d0fd336e5de212e",
+    "test_before_eval_split.csv": "ea5585f17cc253ffd64799c0f398e45e8db1fd5a1432685b922b5057fca5bbbb",
+    "eval_v1.csv": "675b671b9bed16ed8a9f9327c60cd6bce585feca9e1bfa9b5d4a2a4559eeb652"
+  }
+}

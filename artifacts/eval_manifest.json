@@ -1,0 +1,38 @@
+{
+  "eval_version": "eval_v1",
+  "size": 15,
+  "class_counts": {
+    "Access & Permissions": 3,
+    "General IT Support": 3,
+    "Hardware & Peripherals": 3,
+    "Software": 3,
+    "Storage": 3
+  },
+  "source_ids": [
+    1433,
+    1418,
+    9767,
+    977,
+    799,
+    1144,
+    1039,
+    6661,
+    882,
+    1083,
+    1007,
+    4482,
+    237,
+    6694,
+    2665
+  ],
+  "leakage_check": {
+    "eval_train_normalized_text_overlap": 0,
+    "eval_examples_removed_from_test": 15,
+    "remaining_test_rows": 537
+  },
+  "notes": [
+    "Файл test_before_eval_split.csv пересекается с eval_v1 и предназначен только для аудита.",
+    "15 примеров - это лишь небольшой проверочный набор (smoke benchmark), а не надежная оценка обобщающей способности.",
+    "Некорректные входные данные для API тестируются отдельно."
+  ]
+}

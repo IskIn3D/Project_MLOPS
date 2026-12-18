@@ -1,0 +1,199 @@
+{
+  "method": "deterministic lexical heuristic; not a trained language-identification model",
+  "languages": {
+    "en": "English",
+    "pt": "Portuguese",
+    "es": "Spanish",
+    "de": "German",
+    "fr": "French",
+    "und": "Undetermined"
+  },
+  "total_rows": 1470,
+  "overall": [
+    {
+      "language": "en",
+      "count": 920,
+      "share": 0.6259
+    },
+    {
+      "language": "und",
+      "count": 345,
+      "share": 0.2347
+    },
+    {
+      "language": "pt",
+      "count": 139,
+      "share": 0.0946
+    },
+    {
+      "language": "es",
+      "count": 40,
+      "share": 0.0272
+    },
+    {
+      "language": "de",
+      "count": 26,
+      "share": 0.0177
+    }
+  ],
+  "by_split": [
+    {
+      "split": "test",
+      "de": 1,
+      "en": 381,
+      "es": 17,
+      "pt": 48,
+      "und": 105
+    },
+    {
+      "split": "train",
+      "de": 25,
+      "en": 539,
+      "es": 23,
+      "pt": 91,
+      "und": 240
+    }
+  ],
+  "by_class": [
+    {
+      "target_category": "Access & Permissions",
+      "de": 4,
+      "en": 62,
+      "es": 2,
+      "pt": 15,
+      "und": 42
+    },
+    {
+      "target_category": "General IT Support",
+      "de": 11,
+      "en": 349,
+      "es": 8,
+      "pt": 23,
+      "und": 132
+    },
+    {
+      "target_category": "Hardware & Peripherals",
+      "de": 1,
+      "en": 41,
+      "es": 10,
+      "pt": 26,
+      "und": 28
+    },
+    {
+      "target_category": "Software",
+      "de": 5,
+      "en": 211,
+      "es": 14,
+      "pt": 44,
+      "und": 124
+    },
+    {
+      "target_category": "Storage",
+      "de": 5,
+      "en": 257,
+      "es": 6,
+      "pt": 31,
+      "und": 19
+    }
+  ],
+  "by_class_and_split": [
+    {
+      "split": "test",
+      "target_category": "Access & Permissions",
+      "de": 0,
+      "en": 21,
+      "es": 1,
+      "pt": 9,
+      "und": 16
+    },
+    {
+      "split": "test",
+      "target_category": "General IT Support",
+      "de": 1,
+      "en": 145,
+      "es": 3,
+      "pt": 6,
+      "und": 40
+    },
+    {
+      "split": "test",
+      "target_category": "Hardware & Peripherals",
+      "de": 0,
+      "en": 18,
+      "es": 8,
+      "pt": 9,
+      "und": 6
+    },
+    {
+      "split": "test",
+      "target_category": "Software",
+      "de": 0,
+      "en": 86,
+      "es": 5,
+      "pt": 15,
+      "und": 41
+    },
+    {
+      "split": "test",
+      "target_category": "Storage",
+      "de": 0,
+      "en": 111,
+      "es": 0,
+      "pt": 9,
+      "und": 2
+    },
+    {
+      "split": "train",
+      "target_category": "Access & Permissions",
+      "de": 4,
+      "en": 41,
+      "es": 1,
+      "pt": 6,
+      "und": 26
+    },
+    {
+      "split": "train",
+      "target_category": "General IT Support",
+      "de": 10,
+      "en": 204,
+      "es": 5,
+      "pt": 17,
+      "und": 92
+    },
+    {
+      "split": "train",
+      "target_category": "Hardware & Peripherals",
+      "de": 1,
+      "en": 23,
+      "es": 2,
+      "pt": 17,
+      "und": 22
+    },
+    {
+      "split": "train",
+      "target_category": "Software",
+      "de": 5,
+      "en": 125,
+      "es": 9,
+      "pt": 29,
+      "und": 83
+    },
+    {
+      "split": "train",
+      "target_category": "Storage",
+      "de": 5,
+      "en": 146,
+      "es": 6,
+      "pt": 22,
+      "und": 17
+    }
+  ],
+  "undetermined_count": 345,
+  "limitations": [
+    "В кратких темах обращений и стандартных шаблонах может быть недостаточно языковых данных",
+    "Технические термины, имена, плейсхолдеры и многоязычный текст могут привести к ошибкам при лексическом сопоставлении",
+    "Показатель `lexical_score` не является откалиброванной вероятностью, поэтому его не следует воспринимать как меру уверенности",
+    "В ходе этой проверки строки не удаляются и не переводятся",
+    "Перед принятием решений относительно языковой политики стоит изучить выборочные примеры для каждого из определенных языков"
+  ]
+}

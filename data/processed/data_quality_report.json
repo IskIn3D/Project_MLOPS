@@ -1,0 +1,62 @@
+{
+  "source": "Zenodo Classification of IT Support Tickets v2",
+  "source_url": "https://zenodo.org/records/7648117",
+  "normalization_for_duplicate_detection": "Unicode NFKC, casefold, whitespace collapse",
+  "original": {
+    "train_rows": 1572,
+    "test_rows": 657,
+    "total_rows": 2229
+  },
+  "duplicate_analysis_before_cleaning": {
+    "train": {
+      "rows": 1572,
+      "unique_normalized_texts": 951,
+      "duplicate_groups": 58,
+      "extra_duplicate_rows": 621,
+      "rows_in_duplicate_groups": 679
+    },
+    "test": {
+      "rows": 657,
+      "unique_normalized_texts": 553,
+      "duplicate_groups": 21,
+      "extra_duplicate_rows": 104,
+      "rows_in_duplicate_groups": 125
+    },
+    "conflicting_normalized_text_groups": 1,
+    "rows_in_conflicting_groups": 5
+  },
+  "cleaning": {
+    "train_internal_duplicate_rows_removed": 619,
+    "test_internal_duplicate_rows_removed": 103,
+    "train_rows_removed_due_to_test_overlap": 32,
+    "conflicting_group_rows_removed": 5
+  },
+  "final": {
+    "train_rows": 918,
+    "test_rows": 552,
+    "train_class_counts": {
+      "Access & Permissions": 78,
+      "General IT Support": 328,
+      "Hardware & Peripherals": 65,
+      "Software": 251,
+      "Storage": 196
+    },
+    "test_class_counts": {
+      "Access & Permissions": 47,
+      "General IT Support": 195,
+      "Hardware & Peripherals": 41,
+      "Software": 147,
+      "Storage": 122
+    },
+    "remaining_train_test_text_overlap": 0
+  },
+  "class_mapping": {
+    "Computer-Services": "Hardware & Peripherals",
+    "Software": "Software",
+    "O365": "Software",
+    "Active Directory": "Access & Permissions",
+    "Fileservice": "Storage",
+    "Support general": "General IT Support",
+    "EOL": "General IT Support"
+  }
+}

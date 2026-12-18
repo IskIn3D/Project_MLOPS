@@ -1,0 +1,919 @@
+id,text,category_truth,target_category
+10,Initiated by [COMPANY][LOCATION]- Vulnerable .Net 4.5 Version on SS-E03F49869B22,Software,Software
+12,Windows user [NAME] can use users deplewsk office 365 without password,O365,Software
+16,urgent- cant receive mails from [EMAIL] into mailbox [EMAIL]we have to receive orders from our webshop [URL] in mailbox [EMAIL] from mailaddress [EMAIL]. unfortunately it seems like our system block all mails from [EMAIL].   Can you please approve this mail address urgently today. important because we need to make webshop tests before launching the webpage on Monday.    thanks. and please call me on [PHONE] if you have any questions. please also confirm to me asap this issue is solved.    [NAME],Support general,General IT Support
+39,[TICKET ID] - A Support Ticket was forwarded to your role  - Kalenderproblem: free/busy für Kollegen nicht sichtbar,O365,Software
+47,Printer at my desk is hesitating when printing,Computer-Services,Hardware & Peripherals
+67,Basis User - [TICKET ID] -Service Request: Basis User     Create Windows account for internal user       Firstname:  [NAME]  Lastname:  [NAME] Center:  174454  Company:    Department:  [LOCATION]  Street:    ZIP:    City:    Country:  [ADDRESS]  Office:       Important: Please set the EA10 to the following value: [USERNAME]@Felipe (leave blank. when empty)  Please create Exchange and Skype account.  The user needs at least the following access permissions:  (RW) H:/%username%  (RO) J:/Auftrag  (RW) J:/Info  (RW) J:/Transfer  (RO) J:/Vorlagen  Access to [COMPANY] intranet  Access to [SOFTWARE] ([SERVER])  Requestor:  [NAME] ([COMPANY]. [LOCATION])     Desired date:  Jan 30 2019 12:00AM     Additional information:   Der neue Kollege startet am 01.02.2019,Support general,General IT Support
+75,Initiated by [COMPANY][LOCATION]- Vulnerable Internet Explorer on [SERVER],Software,Software
+93,Basis User - [TICKET ID] - [NAME].[NAME]([COMPANY]. [LOCATION])Service Request: Basis User     Create Windows account for internal user  [NAME].[NAME]([COMPANY]. [LOCATION])     Firstname:  [NAME]  Lastname:  [NAME]  Cost Center:  44288  Company: [COMPANY] S.A.  Department:  KW-[ADDRESS] a [ADDRESS] – [ADDRESS] Rural.  ZIP: [LOCATION][ADDRESS]  City:  [ADDRESS]  Country:  [ADDRESS]  Office:       Important: Please set the EA10 to the following value: 13741 (leave blank. when empty)  Please create Exchange and Skype account.  The user needs at least the following access permissions:  Access to [SOFTWARE] ([SERVER])  Requestor:  [NAME] ([COMPANY]. [LOCATION])     Desired date:  Jan 23 2019  3:00AM     Additional information:,Support general,General IT Support
+116,[TICKET ID] - A Support Ticket was forwarded to your role  -  Access to [EMAIL],O365,Software
+152,[TICKET ID] - New Support Ticket received  - renovacion [NAME],Active Directory,Access & Permissions
+171,Problemas Acceso SkypeNo se tiene acceso a Skype desde viernes 12.oct.2018 hasta hoy,O365,Software
+189,The following system must be set to End Of Life and checked for[LOCATION]reservations:  [SERVER]  -Automated ticket creation-Please perform the following steps for the asset [SERVER]:  1. Remove[LOCATION]Reservations. if applicable  2. Remove DNS-Entries ([COMPANY]up.ads.dir and [COMPANY].de). if applicable  3. Remove Aliase ([COMPANY]up.ads.dir and [COMPANY].de). if applicable  Please close this ticket as soon as the steps have been successfully completed / verified.,Support general,General IT Support
+191,[TICKET ID] - New Support Ticket received  - Plug in de banco,Software,Software
+201,Access Driver J,Fileservice,Storage
+216,File Share Access - [TICKET ID] -[LOCATION]ServiceService Request: File Share Access     Grant access to file share for the following user: [LOCATION]Service (Username: mtx_service)  Access Type: (RW) Read / Write  File Share:  //[SERVER]/[COMPANY]/COMPANY] Berichte/     Requestor: [NAME] (EXTERNAL. [LOCATION])  Comment:  last request was only ReadOnly. because of requierement changes. Write Access is now needed,Fileservice,Storage
+227,[TICKET ID] - New information received on closed ticket  - Basis User - [USERNAME] - [NAME] ([COMPANY]. [LOCATION]),Support general,General IT Support
+229,Crear carpeta dentro de J: Administración R&D,Fileservice,Storage
+240,[TICKET ID] - New Support Ticket received  -[LOCATION]Change,Support general,General IT Support
+246,Unable to email [NAME] [EMAIL],Support general,General IT Support
+249,PowerBI is not providing my reports,O365,Software
+253,Initiated by [COMPANY][LOCATION]- Unsupported Firefox on [SERVER],Software,Software
+255,File Share Access - [TICKET ID] - [NAME] ([COMPANY]. [LOCATION])Service Request: File Share Access     Grant access to file share for the following user:  [NAME] ([COMPANY]. [LOCATION]) (Username: [USERNAME])  Access Type: (RW) Read / Write  File Share:  J:/[COMPANY]/HR     Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:  Important: Access beginnig of January 07th 2019. [LOCATION]earlier.,Fileservice,Storage
+264,File Share Access - [TICKET ID] -Service Request: File Share Access     Grant access to file share for the following user:   (Username: )  Access Type: (RW) Read / Write  File Share:  J:/Abt_CLC     Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:,Fileservice,Storage
+266,missing printerOur local printer in [ADDRESS] has disappeared from my laptop. How do I add it back?    Thanks    [NAME]obile: [PHONE]    ,Computer-Services,Hardware & Peripherals
+275,Matrix update stalled,Software,Software
+276,GH Printer Connection Issue,Computer-Services,Hardware & Peripherals
+303,[TICKET ID] - A Support Ticket was forwarded to your role  - Anpassung das jeder Mitglied die Details der Kalendereinträge sehen kann,O365,Software
+314,[TICKET ID] - New Support Ticket received  - Basis User - [USERNAME] - Peta. [NAME] ([COMPANY]. [LOCATION]),Support general,General IT Support
+315,[TICKET ID] - New Support Ticket received  - configuração [COMPANY]_mobile,Support general,General IT Support
+323,Initiated by GIT: Missing connection to all securitytools on system [SERVER],Software,Software
+341,[TICKET ID] - New Support Ticket received  - Mensaje al querer abrir outlook,O365,Software
+354,need to change Hostname,Active Directory,Access & Permissions
+365,[TICKET ID] - New Support Ticket received  - [LOCATION]Eintrag für[LOCATION]Server,Support general,General IT Support
+378,[TICKET ID] - A Support Ticket was forwarded to your role  - Expend service account permissons for [SOFTWARE] AD access,Support general,General IT Support
+383,Outllook - Senden im Auftrag von [EMAIL] nicht mehr möglich,Support general,General IT Support
+392,File Share Access - [TICKET ID] - [USERNAME]. Jan ([COMPANY]. [LOCATION])Service Request: File Share Access     Grant access to file share for the following user:  [USERNAME]. Jan ([COMPANY]. [LOCATION]) (Username: [USERNAME])  Access Type: (RW) Read / Write  File Share:  J:/[COMPANY]/IT     Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:,Fileservice,Storage
+397,Email folders are differentUser has noticed her email folders are now different.  Was there any updates over the weekend that would have caused this?  User has to monitor two mailboxes. and the recent changes make it difficult to see both in the same view.  Can this be changed?  Prior to today it looked like this.  [Image]  Today it looks like this.  [Image],O365,Software
+433,Email Excelância Comercial,Support general,General IT Support
+447,Basis User - [TICKET ID] - [NAME] ([COMPANY]. [LOCATION])Service Request: Basis User     Create Windows account for internal user  [USERNAME] ([COMPANY]. [LOCATION])     Firstname:  [NAME]  Lastname:  [NAME]  Cost Center:  41801  Company:  [COMPANY] SE  Department:  GGR-[ADDRESS]  ZIP:  [ADDRESS]  City:  [ADDRESS]  Country:  Germany  Office:  [LOCATION]. BOB. UG / K29     Important: Please set the EA10 to the following value: 4378 (leave blank. when empty)  Please create Exchange and Skype account.  The user needs at least the following access permissions:  (RW) H:/%username%  (RO) J:/Auftrag  (RW) J:/Info  (RW) J:/Transfer  (RO) J:/Vorlagen  Access to [COMPANY] intranet  Access to [SOFTWARE] ([SERVER])  Requestor:  [NAME] ([COMPANY]. [LOCATION])     Desired date:  Jan  9 2019 12:00AM     Additional information:   Mitarbeiter wechselt intern und benötigt vollständige Technikausstattung.  Vorgestztenstruktur noch nicht aktualisiert. bitte dennoch freigeben.  Bitte Notebook und Keyboard mit deutscher Tastatur.  Vielen Dank.,Support general,General IT Support
+488,Internet por cable lento. No conecta a internet explorer ni chrome,Support general,General IT Support
+495,File Share Access - [TICKET ID] - [NAME] ([COMPANY]. [LOCATION])Service Request: File Share Access     Grant access to file share for the following user:  [NAME] ([COMPANY]. [LOCATION]) (Username: )  Access Type: (RW) Read / Write  File Share:  J:/ÖFZFOX/MOM-OSR     Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:,Fileservice,Storage
+507,Zugriff auf BrandnetHallo [COMPANY] Helpdesk    Bitte geben Sie den folgenden AD Accounts das Recht auf das Brandnet ([URL]) zuzugreifen.        *  [NAME]   *  [NAME]   *  [NAME]   Viele Grüße  Ina          [COMPANY] SE & Co. KGaA  [NAME]. 31  [ADDRESS]  Germany     Company Headquarters: [ADDRESS]  Registry [ADDRESS]. [ADDRESS]  Chairman of the Supervisory Board: [NAME]    General Partner: [COMPANY] SE  Registry [ADDRESS]. [ADDRESS]  Chairman of the Supervisory Board: [NAME]xecutive Board: [ADDRESS] (CEO).  [NAME]. [NAME]. [NAME]. [NAME]      [URL]  ,Active Directory,Access & Permissions
+540,Shared Mailbox Access - [ADDRESS] - [EMAIL],Support general,General IT Support
+563,[TICKET ID] - A Support Ticket was forwarded to your role  - AW: Order Provisioned: #[TICKET ID] - Install request for [NAME],Support general,General IT Support
+564,[TICKET ID] - A Support Ticket was forwarded to your role  - [SERVER][LOCATION]does not work,Support general,General IT Support
+565,[TICKET ID] - New Support Ticket received  - Create[LOCATION]entry [COMPANY]up.ads.dir,Support general,General IT Support
+581,File Share Access - [TICKET ID] -Service Request: File Share Access     Grant access to file share for the following user:   (Username: )  Access Type: (RW) Read / Write  File Share:    J:/PFM-PU               Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:,Fileservice,Storage
+586,[TICKET ID] - A Support Ticket was forwarded to your role  - Access to the shared mailbox,O365,Software
+588,[TICKET ID] - A Support Ticket was forwarded to your role  - merge mailgroup [EMAIL] with invoice-uk,O365,Software
+591,[TICKET ID] - A Support Ticket was forwarded to your role  -[LOCATION]1.0 deactivation on [IP_ADDRESS] (DNS: [COMPANY].de / Netbios: [COMPANY]UP/[SERVER]) ,Support general,General IT Support
+597,[TICKET ID] - A Support Ticket was forwarded to your role  - Erreur sur ladresse mail nouvel arrivant,O365,Software
+602,[TICKET ID] - A Support Ticket was forwarded to your role  - Mail Blockierung?,O365,Software
+606,[TICKET ID] - A Support Ticket was forwarded to your role  - Create Shared Mailbox,O365,Software
+609,Impressora com erro ao scanear,Computer-Services,Hardware & Peripherals
+610,[TICKET ID] - A Support Ticket was forwarded to your role  - The Skype of user [USERNAME] can’t work normally,O365,Software
+611,[TICKET ID] - New Support Ticket received  - Light User for external - [TICKET ID] - [NAME],Support general,General IT Support
+613,[TICKET ID] - New Support Ticket received  - Basis User - [USERNAME] - [NAME]. [NAME] ([COMPANY]. [LOCATION]),Support general,General IT Support
+618,[TICKET ID] - New information received on closed ticket  - File Share Access - [TICKET ID] - [NAME] ([COMPANY]. [LOCATION]),Fileservice,Storage
+623,[TICKET ID] - A Support Ticket was forwarded to your role  - Wrong OU.  display name and email signature,O365,Software
+627,[TICKET ID] - A Support Ticket was forwarded to your role  - Okta verify,Software,Software
+634,[TICKET ID] - A Support Ticket was forwarded to your role  - IDS-Event: Unsual amount of[LOCATION]errors (null queries),Support general,General IT Support
+636,[TICKET ID] - A Support Ticket was forwarded to your role  - create[LOCATION]recors for new production ESXi hosts,Support general,General IT Support
+638,[TICKET ID] - A Support Ticket was forwarded to your role  - Problem sending emails to address [EMAIL].,O365,Software
+639,[TICKET ID] - A Support Ticket was forwarded to your role  - Possibility to send emails from [EMAIL] on behalf of [EMAIL].,O365,Software
+644,[TICKET ID] - New Support Ticket received  - Basis User for external - [TICKET ID] - [NAME],Support general,General IT Support
+646,[TICKET ID] - New Support Ticket received  - Basis User - [USERNAME] - [USERNAME] ([COMPANY]. [LOCATION]),Support general,General IT Support
+648,[TICKET ID] - A Support Ticket was forwarded to your role  - Email Box - [EMAIL] is not working,O365,Software
+657,[TICKET ID] - A Support Ticket was forwarded to your role  - File Share Access - [TICKET ID] - [NAME] F ([COMPANY]. [LOCATION]),Fileservice,Storage
+659,LIberacao do PowerBI no O365 para [NAME] e [NAME]Por favor poderiam faze-lo? Grato    [NAME]BA. PMP. CISSP.  [COMPANY] Services North America  Phone [PHONE]         Mobile [PHONE]  [EMAIL]<mailto:[EMAIL]>            [URL]>    ,O365,Software
+661,[TICKET ID] - A Support Ticket was forwarded to your role  -  Zugriff Shared Mailbox - [NAME] [EMAIL] auf ITCC,O365,Software
+664,[TICKET ID] - A Support Ticket was forwarded to your role  - User zu der Gruppe: [SERVER]-[NAME] hizufügen,Support general,General IT Support
+666,[TICKET ID] - New Support Ticket received  - Basis User - [USERNAME] - [NAME] ([COMPANY]. [NAME]),Support general,General IT Support
+667,[TICKET ID] - A Support Ticket was forwarded to your role  - MessageLabs not set for external emails,O365,Software
+678,[TICKET ID] - New Support Ticket received  - Block email from [NAME] Enright,O365,Software
+687,[TICKET ID] - New information received on closed ticket  - Light User for external - [TICKET ID] - [NAME],Support general,General IT Support
+689,[TICKET ID] - New Support Ticket received  - File Share Access - [TICKET ID] - [ADDRESS] ([COMPANY]. [LOCATION]),Fileservice,Storage
+695,[TICKET ID] - A Support Ticket was forwarded to your role  - Wrong email address,O365,Software
+706,[TICKET ID] - A Support Ticket was forwarded to your role  - [NAME]: Shared Mailbox - [EMAIL] - Ref.[LOCATION]-->TCK89175,O365,Software
+709,[PASSWORD] - A Support Ticket was forwarded to your role  -[LOCATION]Passwort Reset,Support general,General IT Support
+716,[TICKET ID] - New Support Ticket received  - Basis User - [USERNAME] - Klemm. [NAME] ([COMPANY]. [LOCATION]),Support general,General IT Support
+727,[TICKET ID] - A Support Ticket was forwarded to your role  -[LOCATION]Wiedereinrichtung auf neuem Handy,Software,Software
+756,[TICKET ID] - A Support Ticket was forwarded to your role  - Basis User - [USERNAME] - [NAME] ([COMPANY]. [LOCATION])  ,Support general,General IT Support
+762,[TICKET ID] - New Support Ticket received  - Request access to [NAME]s email  ,O365,Software
+770,[TICKET ID] - A Support Ticket was forwarded to you  - firma en email sufre alteraciones,O365,Software
+773,[TICKET ID] - A Support Ticket was forwarded to you  - Initiated by [COMPANY][LOCATION]- Vulnerable Office on [ADDRESS],Support general,General IT Support
+775,[TICKET ID] - New Support Ticket received  - Blackberry Container and Skype,Support general,General IT Support
+777,[TICKET ID] - A Support Ticket was forwarded to your role  - No Access to [COMPANY] @All WebMag with Chrome,Support general,General IT Support
+778,[TICKET ID] - A Support Ticket was forwarded to your role  - [NAME] Citrix and J drive effects on LT,Software,Software
+779,[TICKET ID] - A Support Ticket was forwarded to your role  - CREACIÓN DE CORREO [NAME],Active Directory,Access & Permissions
+780,[TICKET ID] - A Support Ticket was forwarded to your role  -[LOCATION]feature unsable,Support general,General IT Support
+781,[TICKET ID] - A Support Ticket was forwarded to your role  - Software Installation - [TICKET ID] - [NAME] ([COMPANY] [LOCATION]),Software,Software
+785,[TICKET ID] - New information received on closed ticket  - Criar acesso utilizando o Skype Meeting - Calendar,O365,Software
+787,[TICKET ID] - A Support Ticket was forwarded to your role  - Verificar Conta E-mail,O365,Software
+791,[TICKET ID] - A Support Ticket was forwarded to you  - Adicionar novo colaborador ,Active Directory,Access & Permissions
+796,[TICKET ID] - A Support Ticket was forwarded to you  - Users do not receive Pallavis mails,O365,Software
+797,[TICKET ID] - A Support Ticket was forwarded to your role  - RE: Decision for Order required: #[TICKET ID] - Install request,Software,Software
+803,Shared Mailbox Access - [AWS_ACCESS_KEY] - [EMAIL],Support general,General IT Support
+809,[TICKET ID] - New Support Ticket received  - conexion[LOCATION]en el escritorio,Support general,General IT Support
+810,[TICKET ID] - New Support Ticket received  - Relatorio de pedidos em Aberto Discoverer,Software,Software
+812,[TICKET ID] - New Support Ticket received  - Scanner will not work,Computer-Services,Hardware & Peripherals
+819,[TICKET ID] - New Support Ticket received  - LENTIDÃO ABERTURA DE PROGRAMAS E PASTAS -[LOCATION]APARECIDO,Support general,General IT Support
+820,[TICKET ID] - New Support Ticket received  - email migration,O365,Software
+824,[TICKET ID] - New Support Ticket received  - Instalação de software,Software,Software
+827,[TICKET ID] - New Support Ticket received  - New cell phone,Support general,General IT Support
+831,[TICKET ID] - New Support Ticket received  - Activation code for Blackberry,Support general,General IT Support
+836,[TICKET ID] - New Support Ticket received  - Telefono no sincroniza contactos,Support general,General IT Support
+837,[TICKET ID] - New Support Ticket received  - liberação,Fileservice,Storage
+840,[TICKET ID] - New Support Ticket received  -[LOCATION]and Printer Driver on New Machine,Computer-Services,Hardware & Peripherals
+841,[TICKET ID] - Reminder of paused Support Ticket  - Security Alert [URL],O365,Software
+842,[TICKET ID] - New Support Ticket received  - No me aparecen las carpetas compartidas,Fileservice,Storage
+843,[TICKET ID] - A Support Ticket was forwarded to you  - interrumpido acceso a J:,Fileservice,Storage
+844,[TICKET ID] - A Support Ticket was forwarded to you  - Incorporating shared calendars into black Barry work does not work ,Support general,General IT Support
+846,[TICKET ID] - New Support Ticket received  - Acesso [NAME],Software,Software
+852,[TICKET ID] - New Support Ticket received  - Problemas Bartender,Software,Software
+854,[TICKET ID] - New Support Ticket received  - Mobilepass softoken ,Support general,General IT Support
+855,[TICKET ID] - New Support Ticket received  - Mail en el Celular Samsung J7,Support general,General IT Support
+857,[TICKET ID] - New Support Ticket received  - Acceso a Citrix [NAME],Software,Software
+862,[TICKET ID] - New Support Ticket received  - Wifi Request,Support general,General IT Support
+863,[TICKET ID] - New Support Ticket received  - Work phone does not connect to [COMPANY] wireless network,Support general,General IT Support
+865,[PASSWORD] - New Support Ticket received  - Reset Password,Active Directory,Access & Permissions
+866,[TICKET ID] - New Support Ticket received  - ajuste no base discovery e montagem de uma impressora,Computer-Services,Hardware & Peripherals
+871,[TICKET ID] - New Support Ticket received  - PROGRAMA,Software,Software
+874,[TICKET ID] - New Support Ticket received  - Approval to access [NAME]s mailbox,O365,Software
+878,[TICKET ID] - New Support Ticket received  - bloqueo notbook,Support general,General IT Support
+879,Skype Fails,O365,Software
+880,[TICKET ID] - New Support Ticket received  - Moorhead printer,Computer-Services,Hardware & Peripherals
+881,[TICKET ID] - A Support Ticket was forwarded to your role  - Bitlocker Unlock FAILED,Software,Software
+887,[TICKET ID] - New Support Ticket received  - pagina bloqueada,Support general,General IT Support
+889,[TICKET ID] - New Support Ticket received  - Mensagem,O365,Software
+893,[TICKET ID] - New Support Ticket received  - BB Work will not open,Support general,General IT Support
+894,[TICKET ID] - A Support Ticket was forwarded to your role  - problemas ingreso a [NAME],Software,Software
+896,[TICKET ID] - New Support Ticket received  - Datos de Blackberry Work borrados,Support general,General IT Support
+897,[TICKET ID] - New Support Ticket received  - outlook,O365,Software
+899,[TICKET ID] - New Support Ticket received  - Desbloqueio de Celular,Support general,General IT Support
+902,[TICKET ID] - A Support Ticket was forwarded to your role  - Initiated by [COMPANY][LOCATION]- Vulnerable Windows Defender on [SERVER],Support general,General IT Support
+903,[TICKET ID] - New information received on closed ticket  - Initiated by [COMPANY][LOCATION]- Vulnerable Windows Defender on [SERVER],Support general,General IT Support
+905,[TICKET ID] - New Support Ticket received  - Give access to restricted folder,Fileservice,Storage
+907,[TICKET ID] - New Support Ticket received  - Acesso VPN,Support general,General IT Support
+909,[TICKET ID] - New Support Ticket received  - Conta Bloqueada,Active Directory,Access & Permissions
+910,[TICKET ID] - New Support Ticket received  - Acceso a IN[LOCATION]ET,Active Directory,Access & Permissions
+913,[TICKET ID] - New Support Ticket received  - Instalar app office,Software,Software
+915,[TICKET ID] - A Support Ticket was forwarded to your role  - Configuración mobilepass | [NAME],Support general,General IT Support
+916,[TICKET ID] - New Support Ticket received  - Configuración mobilepass | [NAME],Support general,General IT Support
+918,[TICKET ID] - New Support Ticket received  - Rede External,Support general,General IT Support
+919,[TICKET ID] - New Support Ticket received  - Garmin Install,Software,Software
+921,[TICKET ID] - Reminder of paused Support Ticket  - Atualização do Certificado Digital - Per/dcomp,Software,Software
+923,Error with compliance training link,Software,Software
+924,[TICKET ID] - New Support Ticket received  - Scanner Config.,Computer-Services,Hardware & Peripherals
+925,[TICKET ID] - New Support Ticket received  - Top Ronda 3 Software Config.,Software,Software
+926,[TICKET ID] - New Support Ticket received  - Cannot access files,Fileservice,Storage
+928,[TICKET ID] - New Support Ticket received  - SafeNet SoftToken Activation,Support general,General IT Support
+930,[TICKET ID] - New Support Ticket received  - Instalación de software,Software,Software
+931,[TICKET ID] - New Support Ticket received  - McAfee excepetion,Software,Software
+932,[TICKET ID] - New Support Ticket received  - Access request to File Share,Fileservice,Storage
+934,[TICKET ID] - New Support Ticket received  - missing folders,Fileservice,Storage
+937,[TICKET ID] - New Support Ticket received  - Mobile connection,Support general,General IT Support
+939,[TICKET ID] - A Support Ticket was forwarded to you  - Leaving Employee - [TICKET ID] - [NAME] ([COMPANY]. [LOCATION]),Active Directory,Access & Permissions
+940,[TICKET ID] - A Support Ticket was forwarded to you  - RE: Decision for Order required: #[TICKET ID] - Install request,Software,Software
+941,[TICKET ID] - New Support Ticket received  - no puede entrar al correo,O365,Software
+942,[TICKET ID] - New Support Ticket received  - Server,Support general,General IT Support
+943,[TICKET ID] - New Support Ticket received  - Configuração de Certificado,Software,Software
+945,[TICKET ID] - New Support Ticket received  - Instalar programa de registo de ronda [COMPANY] em meu PC,Software,Software
+949,[TICKET ID] - New Support Ticket received  - Instalaçãoe permissão para utilizar o SID,Software,Software
+953,[TICKET ID] - New Support Ticket received  - impressora,Computer-Services,Hardware & Peripherals
+955,[TICKET ID] - A Support Ticket was forwarded to you  - Desbloqueio site PM de Cambé,Support general,General IT Support
+957,[TICKET ID] - New Support Ticket received  - Atualização,Software,Software
+958,[TICKET ID] - New Support Ticket received  - Skype Instável - Multiplos usuários,O365,Software
+959,[TICKET ID] - New Support Ticket received  - Phone does not load email,O365,Software
+961,[TICKET ID] - A Support Ticket was forwarded to your role  - Citrix - [TICKET ID] - [NAME] ([COMPANY] [LOCATION]),Software,Software
+963,[TICKET ID] - New Support Ticket received  - Configuración equipos A6 [NAME],Support general,General IT Support
+964,[TICKET ID] - New Support Ticket received  - Hotfix x Tango System,Support general,General IT Support
+968,[TICKET ID] - New Support Ticket received  - Inclusão de Usuaria para recebimento de email do nfe.,O365,Software
+971,[TICKET ID] - New Support Ticket received  - Britos LapTop,Computer-Services,Hardware & Peripherals
+981,[TICKET ID] - New Support Ticket received  - BarTender app (print app) ,Software,Software
+986,[TICKET ID] - New Support Ticket received  - Inclusao de Pessoas ,Active Directory,Access & Permissions
+987,[TICKET ID] - New Support Ticket received  - INSTALAR ATUALIZAÇÃO SICALC,Software,Software
+988,[TICKET ID] - New Support Ticket received  - no skype connection,O365,Software
+990,[TICKET ID] - New Support Ticket received  - instalacion de onedrive,O365,Software
+991,[TICKET ID] - New Support Ticket received  - accidentally wiped my phone ,Support general,General IT Support
+992,[TICKET ID] - New Support Ticket received  - need to install printer drivers on my laptop using Covo printers,Computer-Services,Hardware & Peripherals
+996,[TICKET ID] - New Support Ticket received  - Relatorio desconfigurado de credito devolução ao transferir para o excel,O365,Software
+998,[TICKET ID] - A Support Ticket was forwarded to your role  - Alteração de aprovador,Support general,General IT Support
+1001,[TICKET ID] - A Support Ticket was forwarded to your role  - Skype uninstall and reinstall,O365,Software
+1003,[TICKET ID] - New Support Ticket received  - BB Work app reinstall,Support general,General IT Support
+1004,[TICKET ID] - New Support Ticket received  - Install new printer,Computer-Services,Hardware & Peripherals
+1005,[TICKET ID] - New Support Ticket received  - Cannot login to Fival citrix,Software,Software
+1008,[TICKET ID] - New Support Ticket received  - Add [NAME] to Copier/Scanner in Bloomington Office,Computer-Services,Hardware & Peripherals
+1009,[TICKET ID] - New Support Ticket received  - Habiliar a ferramenta EXCEL-DAPI,O365,Software
+1015,[TICKET ID] - New Support Ticket received  - cambio formato de excel en archivos,O365,Software
+1017,[TICKET ID] - New Support Ticket received  - Abrir pasta de arquivos do google Drive,Software,Software
+1019,[TICKET ID] - New Support Ticket received  -[LOCATION]Site - Cant access,Support general,General IT Support
+1021,[TICKET ID] - New Support Ticket received  - Instalación tambor impresora Brother remolacha,Computer-Services,Hardware & Peripherals
+1024,[TICKET ID] - New Support Ticket received  - Phone - Okta ,O365,Software
+1027,[TICKET ID] - New Support Ticket received  - Actualización certificado [NAME],Support general,General IT Support
+1029,[TICKET ID] - New information received on closed ticket  - [COMPANY] internet - cannot access training registration,Support general,General IT Support
+1031,[TICKET ID] - New Support Ticket received  - Cannot access [COMPANY] intranet,Support general,General IT Support
+1033,[TICKET ID] - New Support Ticket received  - Phone user message,Support general,General IT Support
+1034,[TICKET ID] - New Support Ticket received  - Installation of Microsoft Visio,O365,Software
+1035,[TICKET ID] - New Support Ticket received  - Growout Room phone needs adjustments,Support general,General IT Support
+1036,[TICKET ID] - New Support Ticket received  - Cadastrar usuário + compra de equipamento -[LOCATION]13362,Active Directory,Access & Permissions
+1037,[TICKET ID] - New Support Ticket received  - Alteração de email[LOCATION],O365,Software
+1038,[TICKET ID] - A Support Ticket was forwarded to you  - Conta E-mail,Active Directory,Access & Permissions
+1040,[TICKET ID] - A Support Ticket was forwarded to your role  - Initiated by [COMPANY][LOCATION]- Vulnerable Adobe Flash on [SERVER],Support general,General IT Support
+1044,[TICKET ID] - New Support Ticket received  - TELEFONO ROTO,Support general,General IT Support
+1047,[TICKET ID] - New Support Ticket received  - Install[LOCATION][NAME],Software,Software
+1048,[TICKET ID] - New Support Ticket received  - Growout Room spooling printer issue,Computer-Services,Hardware & Peripherals
+1050,[TICKET ID] - New Support Ticket received  - Ingreso a J desde notebook,Fileservice,Storage
+1056,[TICKET ID] - A Support Ticket was forwarded to your role  - Não consigo abrir um site,Support general,General IT Support
+1057,[TICKET ID] - New Support Ticket received  - Não consigo abrir um site,Support general,General IT Support
+1058,[TICKET ID] - New Support Ticket received  - Liberação de Pasta,Fileservice,Storage
+1060,[TICKET ID] - New Support Ticket received  - Scan is not going through,Computer-Services,Hardware & Peripherals
+1067,[TICKET ID] - New Support Ticket received  - Bloqueio e cancelamento de usuário - Wanderson [NAME],Active Directory,Access & Permissions
+1068,[TICKET ID] - A Support Ticket was forwarded to you  - Leaving Employee - [TICKET ID] - [NAME] (AMA. [LOCATION]),Active Directory,Access & Permissions
+1069,[TICKET ID] - New Support Ticket received  - Instalação software para ponto eletrônico,Software,Software
+1072,[TICKET ID] - New Support Ticket received  - Mcafee,Support general,General IT Support
+1074,[TICKET ID] - New Support Ticket received  - Update[LOCATION]firmware for all physical NA servers,Support general,General IT Support
+1075,[TICKET ID] - [SERVER][LOCATION]- Planned Maintenance - 2018-9-25. 09:00[LOCATION]| [SERVER] [COMPANY] SE. Rückmeldungen erforderlich.,Support general,General IT Support
+1077,[TICKET ID] - New Support Ticket received  - NO FUNCIONA CORREO ELECTRONICO,O365,Software
+1078,[TICKET ID] - New Support Ticket received  - No funciona correo electrónico,O365,Software
+1081,[TICKET ID] - New Support Ticket received  - No me anda internet ni el correo electronico,O365,Software
+1086,[TICKET ID] - A Support Ticket was forwarded to you  - Acesso a Intranet [COMPANY],Support general,General IT Support
+1088,[TICKET ID] - This Support Ticket was reopened  - Acesso a Intranet [COMPANY],Support general,General IT Support
+1089,[TICKET ID] - New Support Ticket received  - Ajuste de Acesso ao Calendário das Salas,O365,Software
+1091,[TICKET ID] - A Support Ticket was forwarded to your role  - Unable to[LOCATION]from [NAME],Support general,General IT Support
+1093,[TICKET ID] - A Support Ticket was forwarded to your role  - check_mk SD Servicealarm: ([SERVER]) [COMPANY] LS Systemmanagement - [SOFTWARE] Depot Server: Service MATRIXPXE - OK -> CRIT,Support general,General IT Support
+1096,[TICKET ID] - A Support Ticket was forwarded to you  - error general en mi pc ,Support general,General IT Support
+1099,[TICKET ID] - New information received on closed ticket  - Name on desk phone,Support general,General IT Support
+1100,[TICKET ID] - A Support Ticket was forwarded to you  - Instalar programa BarTender,Software,Software
+1102,[TICKET ID] - New Support Ticket received  - Instalar programa BarTender,Software,Software
+1104,[TICKET ID] - A Support Ticket was forwarded to you  -[LOCATION]Zugang für [NAME],Support general,General IT Support
+1107,[TICKET ID] - A Support Ticket was forwarded to you  - Initiated by [COMPANY][LOCATION]- Vulnerable[LOCATION]on [LOCATION]-[ADDRESS],Support general,General IT Support
+1112,[TICKET ID] - A Support Ticket was forwarded to your role  - URL,Support general,General IT Support
+1119,[TICKET ID] - New Support Ticket received  -[LOCATION]Training ,Fileservice,Storage
+1127,[TICKET ID] - New Support Ticket received  - [Light House] [SERVER],Support general,General IT Support
+1130,[TICKET ID] - New Support Ticket received  - Criação de nova pasta,Fileservice,Storage
+1131,Instalar e-mail na impressora para digitalizações,Computer-Services,Hardware & Peripherals
+1133,[TICKET ID] - New Support Ticket received  - problemas para imprimir pedidos,Computer-Services,Hardware & Peripherals
+1134,[TICKET ID] - A Support Ticket was forwarded to your role  -  [NAME] locked out of PC,Software,Software
+1135,[TICKET ID] - A Support Ticket was forwarded to your role  - Problema para ingresar a una pagina,Support general,General IT Support
+1136,[TICKET ID] - New Support Ticket received  -[LOCATION]issue,Support general,General IT Support
+1137,[TICKET ID] - A Support Ticket was forwarded to your role  - missing [ADDRESS] and [ADDRESS],Fileservice,Storage
+1139,[TICKET ID] - New Support Ticket received  - Missing Updates - [SERVER],Support general,General IT Support
+1140,[TICKET ID] - New Support Ticket received  -[LOCATION]paniz,Support general,General IT Support
+1143,[TICKET ID] - New information received on closed ticket  - [NAME] Impressora,Computer-Services,Hardware & Peripherals
+1146,[TICKET ID] - New Support Ticket received  -[LOCATION]program,Software,Software
+1148,[TICKET ID] - New Support Ticket received  - Growout Room PC not taking updates,Support general,General IT Support
+1149,[TICKET ID] - New Support Ticket received  - Telephone email not working,Support general,General IT Support
+1151,[TICKET ID] - New Support Ticket received  - Need installation of a new mobile phone- blackberry. Okta. mobile pass,Software,Software
+1152,[TICKET ID] - New Support Ticket received  - cant access attachment in an email,O365,Software
+1154,[TICKET ID] - New Support Ticket received  - Install Dell[LOCATION]Connection,Support general,General IT Support
+1157,[TICKET ID] - New Support Ticket received  - instalacion[LOCATION],Software,Software
+1158,[TICKET ID] - New Support Ticket received  -[LOCATION]on samsung J7 not working. Lost Login credentials. ,O365,Software
+1160,[TICKET ID] - New Support Ticket received  - Updates - [SERVER],Support general,General IT Support
+1161,[TICKET ID] - New Support Ticket received  - very frequent crashes  of Google chrome browser,Software,Software
+1165,[TICKET ID] - New Support Ticket received  - pagina campus achs,Support general,General IT Support
+1171,[TICKET ID] - New Support Ticket received  - enviar e_mail,O365,Software
+1172,[TICKET ID] - New Support Ticket received  - Can not get company email on my phone. ,Support general,General IT Support
+1175,[TICKET ID] - New Support Ticket received  - new phone,Support general,General IT Support
+1176,[TICKET ID] - New Support Ticket received  - Create user. corporate access and email account for new employee [NAME].[LOCATION]ID n°13420,Active Directory,Access & Permissions
+1178,[TICKET ID] - New Support Ticket received  - Skype audio/video,O365,Software
+1180,[TICKET ID] - New information received on closed ticket  - Documents not scanning from copier to email,Computer-Services,Hardware & Peripherals
+1181,[TICKET ID] - A Support Ticket was forwarded to you  - UPN/email ID change,Active Directory,Access & Permissions
+1182,[TICKET ID] - This Support Ticket was reopened  - UPN/email ID change,Active Directory,Access & Permissions
+1189,[TICKET ID] - New Support Ticket received  - Reinstalar VPN. no Computador do rtc. [NAME].,Support general,General IT Support
+1190,[TICKET ID] - New Support Ticket received  - Configuração de Impressora,Computer-Services,Hardware & Peripherals
+1191,[TICKET ID] - New Support Ticket received  - OS Updates - [SERVER],Support general,General IT Support
+1194,[TICKET ID] - New Support Ticket received  - OS Update - [SERVER],Support general,General IT Support
+1198,[TICKET ID] - A Support Ticket was forwarded to you  - need install printer,Computer-Services,Hardware & Peripherals
+1205,[TICKET ID] - New Support Ticket received  - [SOFTWARE] updates,Support general,General IT Support
+1210,[TICKET ID] - New Support Ticket received  - [NAME] OUTLOOK [NAME] | URGENTE,O365,Software
+1213,[TICKET ID] - New Support Ticket received  - configuracion telefono [NAME],Support general,General IT Support
+1214,[TICKET ID] - A Support Ticket was forwarded to your role  - Initiated by [COMPANY][LOCATION]- Vulnerable Internet Explorer on [SERVER]-[NAME],Support general,General IT Support
+1216,[TICKET ID] - New Support Ticket received  - Groups (J)  Not working,Fileservice,Storage
+1220,[TICKET ID] - New Support Ticket received  - Safenet Mobilpass setup,Support general,General IT Support
+1221,[TICKET ID] - New Support Ticket received  - visual studio,Software,Software
+1222,[TICKET ID] - A Support Ticket was forwarded to you  - Access [EMAIL],O365,Software
+1224,[TICKET ID] - New Support Ticket received  - Problema no recebimento dos e-mail do [EMAIL],O365,Software
+1225,[TICKET ID] - New Support Ticket received  - configuracion nuevo equipo,Support general,General IT Support
+1226,[TICKET ID] - New Support Ticket received  - google earth,Software,Software
+1231,[TICKET ID] - New Support Ticket received  - Marker DB Citrix DotNet login,Software,Software
+1234,[TICKET ID] - New Support Ticket received  - R & Rstudio re-installation,Software,Software
+1235,[TICKET ID] - New Support Ticket received  - Computador Backup para Viagens,Support general,General IT Support
+1237,[TICKET ID] - A Support Ticket was forwarded to your role  - check_mk SD Servicealarm: ([SERVER]) [COMPANY] LS Systemmanagement - [SOFTWARE] Depot Server: Filesystem E:/ -[LOCATION]-> CRIT,Support general,General IT Support
+1239,[TICKET ID] - Reminder of paused Support Ticket  - File Share Access - [TICKET ID] - [NAME] (AMA. [LOCATION]),Fileservice,Storage
+1241,[TICKET ID] - New Support Ticket received  -[LOCATION]USER - [USERNAME] [NAME] SILVA,Active Directory,Access & Permissions
+1246,[TICKET ID] - New Support Ticket received  - Caterpillar phone,Support general,General IT Support
+1248,[TICKET ID] - A Support Ticket was forwarded to your role  - check_mk SD Servicealarm: ([SERVER]) [COMPANY] LS Systemmanagement - [SOFTWARE] Depot Server: Service MATRIXRSYNC - OK -> CRIT,Support general,General IT Support
+1249,[TICKET ID] - New Support Ticket received  - configuracion de nuevo equipo,Support general,General IT Support
+1254,[TICKET ID] - New Support Ticket received  - Connection error to J drive via Citrix,Fileservice,Storage
+1255,Delete Shared Mailbox - [EMAIL] - [EMAIL]. [LOCATION]),Support general,General IT Support
+1257,[TICKET ID] - New Support Ticket received  - Computer troubles,Support general,General IT Support
+1263,[TICKET ID] - A Support Ticket was forwarded to your role  - Acesso Pasta Marketing ,Fileservice,Storage
+1264,[TICKET ID] - New Support Ticket received  - Manutenção de Impressora. [COMPANY]elo: LEXMARK X656de. Setor: Controle de Qualidade.,Computer-Services,Hardware & Peripherals
+1267,[TICKET ID] - New Support Ticket received  - [NAME] Access,Fileservice,Storage
+1268,[TICKET ID] - New Support Ticket received  - Slow Computer,Support general,General IT Support
+1271,[TICKET ID] - New Support Ticket received  - OneDrive,O365,Software
+1276,[TICKET ID] - New Support Ticket received  - quitar accesos de carpeta RRHH,Fileservice,Storage
+1277,[TICKET ID] - New Support Ticket received  - Email y alias,O365,Software
+1278,[TICKET ID] - New Support Ticket received  - T&C Cellular Signal ,Support general,General IT Support
+1279,[TICKET ID] - New Support Ticket received  - I cannot log in to X-Flow,Software,Software
+1281,[TICKET ID] - [SERVER][LOCATION]- Planned Maintenance - 2018-10-10. 02:00[LOCATION]| [NAME] ([SERVER]) | [NAME] ([SERVER]) [COMPANY] SE.,Support general,General IT Support
+1284,[TICKET ID] - New Support Ticket received  - Pagina web del[LOCATION]( IDASE),Support general,General IT Support
+1286,[TICKET ID] - New Support Ticket received  - Criar email para confirmação de intercompany,O365,Software
+1287,[TICKET ID] - New Support Ticket received  - Citrix not working and need Nautilus 9.3 on PC and installed as Citrix app,Software,Software
+1289,[TICKET ID] - New Support Ticket received  - Missing Analysis Tool for Excel,O365,Software
+1292,[TICKET ID] - New Support Ticket received  - Windows update to 1803,Support general,General IT Support
+1293,[TICKET ID] - A Support Ticket was forwarded to you  - AD Account gelöscht,Active Directory,Access & Permissions
+1296,[TICKET ID] - New Support Ticket received  - Printer doesnt work,Computer-Services,Hardware & Peripherals
+1297,[TICKET ID] - A Support Ticket was forwarded to you  - [COMPANY]ulos de Segurança banco do Brasil - Itau e Caixa,Software,Software
+1298,[TICKET ID] - New Support Ticket received  - [COMPANY]ulos de Segurança banco do Brasil - Itau e Caixa,Software,Software
+1301,[TICKET ID] - A Support Ticket was forwarded to your role  -  Instalação de Impressora [NAME],Computer-Services,Hardware & Peripherals
+1308,[TICKET ID] - A Support Ticket was forwarded to your role  - okta mobile,Software,Software
+1311,[TICKET ID] - New Support Ticket received  - Not able to print to printer,Computer-Services,Hardware & Peripherals
+1312,[TICKET ID] - A Support Ticket was forwarded to you  - RE: Field Book App,Software,Software
+1313,[TICKET ID] - check_mk SD Hostalarm: ([SERVER]) [COMPANY] LS Site2Site[LOCATION]- UP -> DOWN. Rückmeldungen erforderlich.,Support general,General IT Support
+1314,[TICKET ID] - New Support Ticket received  - New User - Caio Yuzzo [NAME],Active Directory,Access & Permissions
+1315,[TICKET ID] - New Support Ticket received  - New User - [NAME] [USERNAME],Active Directory,Access & Permissions
+1316,File Share Access - [TICKET ID] - [NAME] ([COMPANY]. [LOCATION])Service Request: File Share Access     Grant access to file share for the following user:  [NAME] ([COMPANY]. [LOCATION]) (Username: [USERNAME])  Access Type: (RW) Read / Write  File Share:  J:/LiveDok     Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:,Fileservice,Storage
+1319,[TICKET ID] - A Support Ticket was forwarded to you  - Send as delegate ,O365,Software
+1324,[TICKET ID] - New Support Ticket received  -  connect to printers - not urgent at all,Computer-Services,Hardware & Peripherals
+1330,[TICKET ID] - New Support Ticket received  - cant sign into Skype,O365,Software
+1333,[TICKET ID] - New Support Ticket received  - busqueda citrix mas lvs,Software,Software
+1334,[PASSWORD] - New Support Ticket received  - Problema con contraseña,Active Directory,Access & Permissions
+1338,[TICKET ID] - New Support Ticket received  - Acceso a carpeta compartida COMEX,Fileservice,Storage
+1340,[TICKET ID] - New Support Ticket received  - Dell laptop will not connect to the R drive.,Fileservice,Storage
+1342,[TICKET ID] - New Support Ticket received  - Não está sendo possível entrar no Skype,O365,Software
+1346,[TICKET ID] - New Support Ticket received  - Skype for business - cannot sign in,O365,Software
+1347,[TICKET ID] - New Support Ticket received  - Skype not signing in ,O365,Software
+1348,[TICKET ID] - New Support Ticket received  - Cant login to Skype,O365,Software
+1349,[TICKET ID] - A Support Ticket was forwarded to your role  - Instalaçao,Software,Software
+1352,[TICKET ID] - New Support Ticket received  - Lost Onedrive files,O365,Software
+1362,[TICKET ID] - New Support Ticket received  - Computador Backup para trabalho externo,Support general,General IT Support
+1366,[TICKET ID] - New Support Ticket received  - Skype login,O365,Software
+1368,[TICKET ID] - New Support Ticket received  - Skype Not Working,O365,Software
+1370,[TICKET ID] - A Support Ticket was forwarded to your role  - activacion blackverry work,Support general,General IT Support
+1371,[TICKET ID] - New Support Ticket received  - activacion blackverry work,Support general,General IT Support
+1377,[TICKET ID] - New Support Ticket received  - Skype Malfunction,O365,Software
+1381,[TICKET ID] - [SERVER][LOCATION]- Planned Maintenance - 2018-11-17. 08:01[LOCATION]| [SERVER] | [SERVER] [COMPANY] SE. Rückmeldungen erforderlich.,Support general,General IT Support
+1382,[TICKET ID] - New Support Ticket received  - Problema Computador da [NAME],Support general,General IT Support
+1387,[TICKET ID] - New Support Ticket received  - reinstalacion computador,Support general,General IT Support
+1388,[TICKET ID] - A Support Ticket was forwarded to your role  - Problemas com e-mail Contas a Pagar,O365,Software
+1389,[TICKET ID] - New Support Ticket received  - iPhone reset,Support general,General IT Support
+1390,[TICKET ID] - New Support Ticket received  - problema con activacion de office,O365,Software
+1392,[TICKET ID] - A Support Ticket was forwarded to your role  - check_mk SD Hostalarm: ([SERVER]) [SERVER] - UP -> DOWN,Support general,General IT Support
+1393,[TICKET ID] - A Support Ticket was forwarded to your role  - check_mk SD Hostalarm: ([LOCATION]-WSUS01) [COMPANY] [SERVER] -[LOCATION]Server - UP -> DOWN,Support general,General IT Support
+1395,[TICKET ID] - A Support Ticket was forwarded to your role  - Initiated by [COMPANY][LOCATION]- Vulnerable[LOCATION]on [SERVER],Support general,General IT Support
+1396,[TICKET ID] - New Support Ticket received  - Error en correo,O365,Software
+1397,[TICKET ID] - New Support Ticket received  - Telefonia - número 101,Support general,General IT Support
+1398,[TICKET ID] - New Support Ticket received  - Mobile Device - [TICKET ID] - [NAME]. [NAME] ([COMPANY]. [LOCATION]),Support general,General IT Support
+1401,Acceso a Carpetas,Fileservice,Storage
+1402,Acceso a unidad virtual J:,Fileservice,Storage
+1407,Closure of an e-mail account,O365,Software
+1408,Create AD group for [COMPANY] Scandinavia for myHR,Active Directory,Access & Permissions
+1409,Decision for Order required: #[TICKET ID] - Install request,Software,Software
+1411,Delegate access for [SERVER],Active Directory,Access & Permissions
+1413,Excluir Laptop AD,Active Directory,Access & Permissions
+1414,GPO bitlocker,Active Directory,Access & Permissions
+1415,[COMPANY] list of employees in e-mails is not complete,O365,Software
+1421,Problem with my user,Active Directory,Access & Permissions
+1422,SR263409 - Leaving employee: The user Books; [NAME] ([COMPANY]; [LOCATION]) is going to leave [COMPANY] on 10;10;2017,Active Directory,Access & Permissions
+1424,SR284515 Access to file share or specific folder: the user [NAME] ([COMPANY]; [LOCATION]) needs access to a fileshare,Fileservice,Storage
+1427,SR290606 Leaving employee: The user [NAME] ([COMPANY]; [LOCATION]) is going to leave [COMPANY] on 02;01;2018,Active Directory,Access & Permissions
+1428,SR290616 Leaving employee: The user [NAME] ([COMPANY]; [LOCATION]) is going to leave [COMPANY] on 02;01;2018,Active Directory,Access & Permissions
+1431,Unidades de red y Permisos,Fileservice,Storage
+1435,Zertifikat erstellen um verschl�sselte Emails zu lesen,O365,Software
+1436,create new OUs North_America and South_America,Active Directory,Access & Permissions
+1439,desbloquear user,Active Directory,Access & Permissions
+1440,email group membership,O365,Software
+1444,onedrive,O365,Software
+1445,urgent: create AD-account for [NAME],Active Directory,Access & Permissions
+1446,user setup,Active Directory,Access & Permissions
+1454,WG: VPN/Serverzugriff -- fehlende Berechtigung,Support general,General IT Support
+1455,Please setup various site collections with template communication website (Thema) and map it to IMS-Hub.,Software,Software
+1457,(2020040620122) Verizon Initial Notification,Support general,General IT Support
+1458,check_mk SD Hostalarm: ([SERVER]) [COMPANY] LS Site2Site[LOCATION]- UP -> DOWN,Support general,General IT Support
+1461,Questback[LOCATION](Sender Policy Framework),Software,Software
+1467,Missing connection to [SOFTWARE] / Update  on [SERVER],Software,Software
+1470,Create Shared Mailbox - [EMAIL] - [EMAIL] ([LOCATION]),Support general,General IT Support
+1472,Create Shared Mailbox - [EMAIL] - [EMAIL],Support general,General IT Support
+1473,File Share Access - [TICKET ID] - [NAME] ([COMPANY]. [LOCATION]),Fileservice,Storage
+1476,Remove File Share Access - [TICKET ID] - Pintos. [NAME] ([COMPANY]. [LOCATION]),Fileservice,Storage
+1477,Remove File Share Access - [TICKET ID] - [NAME] ([COMPANY]. [LOCATION]),Fileservice,Storage
+1485,File Share Access - [TICKET ID] - [NAME]. [NAME] ([COMPANY]. [LOCATION]),Fileservice,Storage
+1487,File Share Access - [TICKET ID] - Pintos. [NAME] ([COMPANY]. [LOCATION]),Fileservice,Storage
+1488,File Share Access - [TICKET ID] - [ADDRESS] ([COMPANY]A. [LOCATION]),Fileservice,Storage
+1490,File Share Access - [TICKET ID] - [NAME] ([COMPANY]A. [LOCATION]),Fileservice,Storage
+1491,File Share Access - [TICKET ID] - [NAME] (EXTERNAL. [LOCATION]),Fileservice,Storage
+1492,File Share Access - [TICKET ID] - Knoll. Natali ([COMPANY]. [LOCATION]),Fileservice,Storage
+1496,File Share Access - [TICKET ID] [NAME] ([COMPANY]A. [LOCATION]),Fileservice,Storage
+1498,Data Factory - Azure Logic Apps (Please contact [NAME]),Software,Software
+1508,Shared Mailbox Access - [TICKET ID] - [EMAIL],Support general,General IT Support
+1513,File Share Access - [TICKET ID] - [NAME] ([COMPANY]-[PASSWORD]. [LOCATION]),Fileservice,Storage
+1522,Create Shared Mailbox - [TICKET ID] - [EMAIL]),Support general,General IT Support
+1531,Create Shared Mailbox - [TICKET ID] - my[COMPANY] HU,Support general,General IT Support
+1532,Create Shared Mailbox - [EMAIL] - my[COMPANY] Mailbox CH,Support general,General IT Support
+1534,File Share Access - [TICKET ID] - [NAME]. [NAME] ([COMPANY]. BRLM),Fileservice,Storage
+1541,Acceso carpeta Produccion en Z,Fileservice,Storage
+1542,Remove File Share Access - [TICKET ID] - [NAME] ([COMPANY]A. [LOCATION]),Fileservice,Storage
+1549,File Share Access - [TICKET ID] - [NAME] ([COMPANY]. [LOCATION])Service Request: File Share Access     Grant access to file share for the following user:  [NAME] ([COMPANY]. [LOCATION]) (Username: Due)  Access Type: (RW) Read / Write  File Share:  j:/stundenbuecher     Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:,Fileservice,Storage
+1591,access to public folder,Fileservice,Storage
+1606,File Share Access - [TICKET ID] - [NAME] ([COMPANY] [LOCATION]),Fileservice,Storage
+1607,User admschen löschen,Active Directory,Access & Permissions
+1608,User [USERNAME] löschen,Active Directory,Access & Permissions
+1609,User admportz löschen,Active Directory,Access & Permissions
+1610,User admlackner löschen,Active Directory,Access & Permissions
+1620,Create Shared Mailbox - [EMAIL] - my[COMPANY] HR,Support general,General IT Support
+1621,Create Shared Mailbox - [EMAIL] - my[COMPANY] RS,Support general,General IT Support
+1622,Create Shared Mailbox - [TICKET ID] - [EMAIL],Support general,General IT Support
+1623,check_mk network Hostalarm: (US[COMPANY]01) [COMPANY] LS Site2Site[LOCATION]- UP -> DOWN,Support general,General IT Support
+1627,Create Shared Mailbox - [TICKET ID] - my[COMPANY] RO,Support general,General IT Support
+1631,Temporärer Zugang zur Mailgruppe [COMPANY] Standort Einbeck um eine wichtige Mitteilung zur Datennutzung zu verschicken,Support general,General IT Support
+1634,File Share Access - [TICKET ID] - [NAME] ([COMPANY]A. External),Fileservice,Storage
+1636,Shared Mailbox Access - [EMAIL] - [EMAIL],Support general,General IT Support
+1640,Fileserver Migration[LOCATION](From [SERVER] to [SERVER]),Fileservice,Storage
+1642,(2020011813239) Verizon Initial Notification,Support general,General IT Support
+1647,Account information needed,Active Directory,Access & Permissions
+1656,File Share Access - [TICKET ID] - [ADDRESS]. [NAME] ([COMPANY]A. [LOCATION]),Fileservice,Storage
+1676,ADM credentials are not working until rebooting client computers,Active Directory,Access & Permissions
+1683,External vendors have e3 license again (previously removed on [DRIVER_ID]),O365,Software
+1694,File Share Access - [TICKET ID] - [NAME]. [NAME] (EXTERNAL. [LOCATION]),Fileservice,Storage
+1695,File Share Access - [TICKET ID] - [ADDRESS]. [NAME] ([COMPANY]. [LOCATION]),Fileservice,Storage
+1696,File Share Access - [TICKET ID] - Pracki. [NAME] ([COMPANY]. [LOCATION]),Fileservice,Storage
+1699,File Share Access - [TICKET ID] - [NAME] ([COMPANY]),Fileservice,Storage
+1708,cou;d not open files from corp disck G (UA directory),Fileservice,Storage
+1710,Delete Shared Mailbox - [TICKET ID] - [EMAIL] ([COMPANY]-[PASSWORD]. [LOCATION]),Support general,General IT Support
+1732,File Share Access - [TICKET ID] - [NAME] ([COMPANY]F. [LOCATION]),Fileservice,Storage
+1733,Shared Mailbox Access - [PASSWORD] - [EMAIL],Support general,General IT Support
+1744,need access to public folder,Fileservice,Storage
+1746,File Share Access - [TICKET ID] - [NAME] (KWA. [LOCATION]),Fileservice,Storage
+1747,Solicitação - Passar anti virus na minha maquina ( Acesso bloqueado),Software,Software
+1748,Create Shared Mailbox - [EMAIL] -[LOCATION]Ticket Status,Support general,General IT Support
+1753,Azure Logic Apps - License request (Please contact [NAME]),Software,Software
+1765,new devices in [LOCATION],Active Directory,Access & Permissions
+1782,Mail Zugriff freischalten,Support general,General IT Support
+1786,Create Shared Mailbox - [EMAIL] - [COMPANY] tarvel tool management,Support general,General IT Support
+1787,Create Shared Mailbox - [EMAIL] - [COMPANY] travel security,Support general,General IT Support
+1788,Create Shared Mailbox - [EMAIL] - [COMPANY] Credit card management,Support general,General IT Support
+1789,Create Shared Mailbox - [TICKET ID] - [COMPANY] rental car management,Support general,General IT Support
+1796,Create Shared Mailbox - [ADDRESS] - [EMAIL],Support general,General IT Support
+1798,[COMPANY] - Security - Standard Change Add Member to Group Permission for mtx_service,Support general,General IT Support
+1810,Basis User - [USERNAME] -Service Request: Basis User     Create Windows account for internal user       Firstname:  [NAME]  Lastname:  [NAME]  Cost Center:  44288  Company:    Department:  [LOCATION]  Street:    ZIP:    City:    Country:  [ADDRESS]  Office:       Important: Please set the EA10 to the following value: 13709 (leave blank. when empty)  Please create Exchange and Skype account.  The user needs at least the following access permissions:  Access to [SOFTWARE] ([SERVER])  Requestor:  [NAME] ([COMPANY]. [LOCATION])     Desired date:  Jan 15 2019  3:00AM     Additional information:,Support general,General IT Support
+1813,Missing connection to Directory (AD) on system [SERVER],Software,Software
+1814,Missing connection to Inventory- and Update-Vendor ([SOFTWARE]) on system [SERVER]8,Software,Software
+1835,not getting mails from [SOFTWARE],Support general,General IT Support
+1838,Create Shared Mailbox - [EMAIL] - AR-[COMPANY],Support general,General IT Support
+1839,Create Shared Mailbox - [EMAIL] - Finanzbuchhaltung agromais,Support general,General IT Support
+1848,File Share Access - [TICKET ID] - Defrancq. [NAME] ([COMPANY]. [LOCATION]),Fileservice,Storage
+1853,Create Shared Mailbox - [EMAIL] - ExHub_Training,Support general,General IT Support
+1864,File Share Access - [TICKET ID] - [NAME]. [NAME] ([COMPANY]A. [LOCATION]),Fileservice,Storage
+1866,Need administrative rights for [LOCATION],Fileservice,Storage
+1870,Delete Shared Mailbox - [TICKET ID] - [NAME] ([COMPANY]. [LOCATION]),Support general,General IT Support
+1875,Der Anwender Kleinsorge. [NAME] hat keinen Zugriff auf das Intranet.,Fileservice,Storage
+1882,Create Shared Mailbox - [EMAIL] - my[COMPANY]-[NAME],Support general,General IT Support
+1883,Create Shared Mailbox - [EMAIL] - my[COMPANY],Support general,General IT Support
+1884,Create Shared Mailbox - [EMAIL] - my[COMPANY]-[ADDRESS],Support general,General IT Support
+1915,File Share Access - [TICKET ID] - Eubanks. [NAME] ([COMPANY]A. [LOCATION]),Fileservice,Storage
+1932,Email Forwarding,Support general,General IT Support
+1938,Create Shared Mailbox - [EMAIL] -[LOCATION]Training,Support general,General IT Support
+1939,File Share Access - [TICKET ID] - Peters. Ole ([COMPANY]A. [LOCATION]),Fileservice,Storage
+1940,Create Shared Mailbox - [EMAIL] - Projektemail Adresse [EMAIL],Support general,General IT Support
+1952,New Phone Need Okta resetNew Phone Need Okta reset,Software,Software
+1953,(2019111410287) Verizon Initial Notification,Support general,General IT Support
+1957,initiated by[LOCATION]: System [SERVER] is running an unsupported Windows 10 build,Software,Software
+1958,Create Shared Mailbox - [EMAIL] -[LOCATION]HR,Support general,General IT Support
+1966,Create Shared Mailbox - [EMAIL] - [USERNAME],Support general,General IT Support
+1973,File Share Access - [TICKET ID] - [NAME] ([COMPANY]D. [LOCATION]),Fileservice,Storage
+1995,Erweiterte Analyse zur MS[LOCATION]Meldung: Herabstufung der Verschlüsselung,Software,Software
+2020,Light User for external - [TICKET ID] - [NAME]. PolService Request: Light User for external  Create Light user for [USERNAME]. Pol     Firstname: [NAME]  Lastname: [NAME]ailaddress: [EMAIL]  Phone: [PHONE]  Cost Center: 47004  Function: Agentur  Company: Welocalize  Department: GMC-[ADDRESS]  ZIP: [ADDRESS]  City: [ADDRESS]  Country: [ADDRESS]  Location:[LOCATION] Office:   Expiration date: Jun 29 2019 11:00PM     Important: Please indicate in EA14 that it is an external user.     Requestor: [NAME] ([COMPANY]. [LOCATION])     Desired date: Dec 13 2018 12:00AM     Additional information:,Support general,General IT Support
+2046,Create Shared Mailbox - [EMAIL] - GTC-TX,Support general,General IT Support
+2049,Create Shared Mailbox - [EMAIL] - My[COMPANY] [ADDRESS],Support general,General IT Support
+2051,File Share Access - [TICKET ID] - [NAME] ([COMPANY]!![COMPANY] Srbija. [LOCATION]),Fileservice,Storage
+2053,Users cant connect online,Support general,General IT Support
+2074,File Share Access - [TICKET ID] - [ADDRESS][COMPANY]. [LOCATION]),Fileservice,Storage
+2087,Create Shared Mailbox - [EMAIL] - Verbindliche Bestellungen,Support general,General IT Support
+2129,Delete Shared Mailbox - [EMAIL] - [EMAIL]AMA. [LOCATION]),Support general,General IT Support
+2139,Install Nessus Agent on [LOCATION]-DB01,Software,Software
+2149,Initiated by GIT: Missing connection to Updates ([SOFTWARE] / WSUS) on system,Software,Software
+2151,Initiated by GIT: Missing connection to updates ([SOFTWARE]) on system [SERVER],Software,Software
+2152,Initiated by GIT: Missing connection to directory (AD) on system [SERVER],Software,Software
+2164,Remove unauthorized e-mail forwarding to external,Support general,General IT Support
+2174,File Share Access - [TICKET ID] - Portes [NAME] ([COMPANY]. [LOCATION]),Fileservice,Storage
+2181,cant connect to Folder GROUPS,Fileservice,Storage
+2196,Request to install a VM for testing purposes - Windows Defender ATP,Software,Software
+2212,ACCESS DB in inkonsistentem Zustand,O365,Software
+2214,Create Shared Mailbox - [EMAIL] - PI / PO Support,Support general,General IT Support
+2242,Create MS team Account for external consultant,O365,Software
+2256,change skype meeting mobile phone line,O365,Software
+2258,spam. please block it RV: Quality & Regulatory Trends in the Crop Science Industry,Support general,General IT Support
+2265,(2019100506508) Verizon Initial Notification - Sitecode: [LOCATION],Support general,General IT Support
+2273,File Share Access - [TICKET ID] - [NAME]. [NAME] ([COMPANY])Service Request: File Share Access     Grant access to file share for the following user:  [NAME]. [NAME] ([COMPANY]) (Username: [USERNAME])  Access Type: (RW) Read / Write  File Share:    j:/MAZ-Guests/2018_Bernal/       [NAME]       Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:,Fileservice,Storage
+2283,Reset the password asap,Active Directory,Access & Permissions
+2359,Erhöhung des Arbeitsspeichers / Speicherplatzerhöhung auf [SERVER],Software,Software
+2365,Instalación Impresora,Computer-Services,Hardware & Peripherals
+2368,Restore AD object [NAME],Active Directory,Access & Permissions
+2375,Remove File Share Access - [TICKET ID] - [NAME] ([COMPANY]. [LOCATION])Service Request: Remove File Share Access     Remove file share access for the following user:  [NAME] ([COMPANY]. [LOCATION]) (Username: [USERNAME])  File Share:  J:/[SERVER]  Verzeichnis kann gelöscht werden.     Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:  Verzeichnis wurde aufgelöst und kann daher gelöscht werden.,Fileservice,Storage
+2382,Anbindung eines NetztwerklaufwerkesFrau Ariane Knauth braucht schreibenden und lesenden Zugriff auf C:/GEOSYSTEMS Verzeichnis auf dem [SERVER] Server (IP:[IP_ADDRESS]). Können Sie es  das Folder auf ihrem Laptop als lokalen Netzwerkfolder anbinden? Danke  ,Fileservice,Storage
+2405,missing emailsMissing emails from 9/2018 to 9/2017              [Image],O365,Software
+2411,Local admin rights needed for [SERVER],Active Directory,Access & Permissions
+2429,Edit Rechte auf AD Gruppe: [SERVER]_Publishing Bitte[LOCATION]Rechte für die User-Pflege auf die folgende AD-Gruppe erteilen:  [SERVER]_Publishing,Active Directory,Access & Permissions
+2452,[SOFTWARE] issues,Software,Software
+2461,Unable to access missed conversations in OutlookHello.  When I click on a missed conversation in Outlook. it will not open it and give an error message.  See attachment....  Thanks!,O365,Software
+2489,access to [EMAIL],Support general,General IT Support
+2499,Skype Meeting Button Berechtigung erteilen auf [EMAIL],O365,Software
+2530,File Share Access - [TICKET ID] - [NAME] ([COMPANY]. [LOCATION])Service Request: File Share Access     Grant access to file share for the following user:  [NAME] ([COMPANY]. [LOCATION]) (Username: [USERNAME])  Access Type: (RW) Read / Write  File Share:      N:/[SERVER]/[USERNAME]        R/W including all subfolders.         Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:,Fileservice,Storage
+2549,Add user [COMPANY]up/Brodmann for Leasy Support,Active Directory,Access & Permissions
+2567,Neuen[LOCATION]User erstellen -  von [NAME]. [NAME],Active Directory,Access & Permissions
+2571,Instalacao Impressora Na Rede,Computer-Services,Hardware & Peripherals
+2579,Unable to send mail to user,Support general,General IT Support
+2590,Virus on email,Software,Software
+2625,File Share Access - [TICKET ID] - [NAME] ([COMPANY]. [LOCATION])Service Request: File Share Access     Grant access to file share for the following user:  [NAME] ([COMPANY]. [LOCATION]) (Username: [USERNAME])  Access Type: (RW) Read / Write  File Share:    Hello.   please grant me the same access to the same folders as Mr.Diedrich has.       Regards.   irina Karpacheva       Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:,Fileservice,Storage
+2634,Sent emails are not arriving to our Payroll general email,Support general,General IT Support
+2637,Instalacao impressora EPSON L3150,Computer-Services,Hardware & Peripherals
+2647,Basis User - [USERNAME] -Service Request: Basis User     Create Windows account for internal user       Firstname:  [NAME]  Lastname:  [NAME]  Cost Center:  44288  Company:    Department:  [LOCATION]  Street:    ZIP:    City:    Country:  [ADDRESS]  Office:       Important: Please set the EA10 to the following value: 13717 (leave blank. when empty)  Please create Exchange and Skype account.  The user needs at least the following access permissions:  Access to [SOFTWARE] ([SERVER])  Requestor:  [NAME] ([COMPANY]. [LOCATION])     Desired date:  Jan 15 2019  3:00AM     Additional information:,Support general,General IT Support
+2681,Email duplication,Support general,General IT Support
+2697,Fazer inclusão do meu usuário na impressora,Computer-Services,Hardware & Peripherals
+2711,Will Hope passworrd reset,Active Directory,Access & Permissions
+2720,[COMPANY] Servicedesk Agents Zugriff auf[LOCATION]OU ermöglichen,Fileservice,Storage
+2737,Criação de uma lista de distribuição,Active Directory,Access & Permissions
+2781,Recover File on Fileserver,Fileservice,Storage
+2797,File Share Access - [TICKET ID] - [NAME]. [NAME] ([COMPANY]. [LOCATION])Service Request: File Share Access     Grant access to file share for the following user:  [NAME]. [NAME] ([COMPANY]. [LOCATION]) (Username: [USERNAME])  Access Type: (RW) Read / Write  File Share:    Please add the folder for Italy to the rights that [NAME] already has:    Folder J/  Receivables report / [COMPANY] Italia       Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:,Fileservice,Storage
+2802,labtop malfunction for deleting files,Fileservice,Storage
+2808,Basis User - [TICKET ID] - Rodrigues [NAME].[NAME]([COMPANY]. [LOCATION])Service Request: Basis User     Create Windows account for internal user  Rodrigues [NAME].[NAME]([COMPANY]. [LOCATION])     Firstname:  [NAME]  Lastname:  [NAME]  Cost Center:  44288  Company:  [COMPANY] S.A.  Department:  [COMPANY]_MA-LOG  Street:  [ADDRESS].  ZIP: [LOCATION][ADDRESS]  City:  [ADDRESS]  Country:  [ADDRESS]  Office:       Important: Please set the EA10 to the following value: 11589 (leave blank. when empty)  Please create Exchange and Skype account.  The user needs at least the following access permissions:  Access to [SOFTWARE] ([SERVER])  Requestor:  [NAME] ([COMPANY]. [LOCATION])     Desired date:  Jan 23 2019  3:00AM     Additional information:,Support general,General IT Support
+2850,Acesso ao E-mail [EMAIL]Acesso ao e-mail [EMAIL] mailto:[EMAIL],O365,Software
+2864,File Share Access - [TICKET ID] -Service Request: File Share Access     Grant access to file share for the following user:   (Username: )  Access Type: (RW) Read / Write  File Share:  J:/[COMPANY]/HR     Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:  Bitte aufnehmen in den Verteiler: [COMPANY]_HR,Fileservice,Storage
+2878,Email Fornecedor - Caixa de SpamOlá. boa tarde!        Temos um fornecedor que o email dele está indo diretamente para nossa caixa de Spam. Poderiam verificar se há como ajustar?        [NAME] - Relacionamento - [COMPANY]-[NAME] <[EMAIL]>               Obrigada.,Software,Software
+2881,actual[LOCATION]user list,Support general,General IT Support
+2894,Light User - [TICKET ID] - [NAME] ([COMPANY]. [LOCATION])Service Request: Light User  Create Light user for [NAME] ([COMPANY]. [LOCATION])     Firstname: [NAME]  Lastname: [NAME]ailaddress: [EMAIL]  Phone: [PHONE]  Cost Center: 47037  Company: [COMPANY] SE  Department: GIT-[ADDRESS]  ZIP: [ADDRESS]  City: [ADDRESS]  Country: [ADDRESS]  Location:[LOCATION] Office: [LOCATION]. [NAME]     Important: Please set the EA10 to the following value: 4458 (leave blank. when empty)     Desired date: Dec 10 2018 12:00AM     Requestor: [NAME] ([COMPANY]. [LOCATION])     Additional information:  Der User ist nicht für mich sondern für folgende Person:   [NAME]   [COMPANY] Multimedia Solutions GmbH  Learning und Change Consulting [NAME] Hausanschrift: [ADDRESS]  Postanschrift: [ADDRESS] [PHONE] (Tel)  [PHONE] (Mobil)  E-Mail: [EMAIL] Internet: [URL],Support general,General IT Support
+2907,Acesso as Pastas da Rede,Fileservice,Storage
+2909,Microsoft apps are not working on the phone,O365,Software
+2931,[SERVER] R:/ drive,Fileservice,Storage
+2959,Outlook-Verteiler ergänzen,Support general,General IT Support
+2969,Change[LOCATION]Entry[LOCATION]FirewallChange[LOCATION]Entry[LOCATION]Firewall,Support general,General IT Support
+3007,Missing connection to Updates on system [SERVER],Software,Software
+3017,File Share Access - [TICKET ID] -Service Request: File Share Access     Grant access to file share for the following user:   (Username: )  Access Type: (RW) Read / Write  File Share:  J:/[COMPANY]/HR     Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:,Fileservice,Storage
+3019,Check if user email exists. and remove user from email,Support general,General IT Support
+3086, Installation von den richtigen Zertifikaten auf[LOCATION]ServerHallo Zusammen.    auf dem[LOCATION]Server [URL] gibt es ein Zertifikatfehler.    Können Sie es bitte überprüfen und ggf. ein Zertifikat zu installieren?    Danke und Viele Grüße     [NAME]    [Bild],Support general,General IT Support
+3092,[NAME] Mails aus Salesforce an Mailverteiler,Support general,General IT Support
+3121,word tracking is not working,O365,Software
+3205,Impressora do[LOCATION]II falhando/borrando a impressão.,Computer-Services,Hardware & Peripherals
+3210,Forwarding Emails,Support general,General IT Support
+3214,File Share Access - [TICKET ID] - [USERNAME]. [NAME] ([COMPANY]. [LOCATION])Service Request: File Share Access     Grant access to file share for the following user:  [USERNAME]. [NAME] ([COMPANY]. [LOCATION]) (Username: [USERNAME])  Access Type: (RW) Read / Write  File Share:  GROUPS (J:) --> VORLAGEN     Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:,Fileservice,Storage
+3257,File Share Access - [TICKET ID] - [NAME] ([COMPANY]. [LOCATION])Service Request: File Share Access     Grant access to file share for the following user:  [NAME] ([COMPANY]. [LOCATION]) (Username: [USERNAME])  Access Type: (RW) Read / Write  File Share:    Laufwerk J:/   [COMPANY]  [LOCATION]  CHR-GLOBE   CHR-H   VORLAGEN               Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:,Fileservice,Storage
+3289,Permission for Skype,O365,Software
+3292,ACESSO EMAIL URGENTE,Support general,General IT Support
+3295,Acessos - [NAME],Fileservice,Storage
+3304,File Share Access - [TICKET ID] - [NAME] ([COMPANY]. [LOCATION])Service Request: File Share Access     Grant access to file share for the following user:  [NAME] ([COMPANY]. [LOCATION]) (Username: [USERNAME])  Access Type: (RW) Read / Write  File Share:  J:/MAZ-MTC     Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:,Fileservice,Storage
+3332,File Share Access - [TICKET ID] - [USERNAME]. Ole ([COMPANY]. [LOCATION])Service Request: File Share Access     Grant access to file share for the following user:  [USERNAME] ([COMPANY]. [LOCATION]) (Username: )  Access Type: (RW) Read / Write  File Share:  J:/Scan     Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:  Das Büro von [NAME] wird sich imBürogebäude in der [ADDRESS] befinden (Büro: 1.04). Bitte liefern Sie die Hardware so schnell wie möglich aus.  Vielen Dank!  Für Rückfragen stehe ich gern zur Verfügung.  Beste Grüße [NAME] Tel.: [PHONE],Fileservice,Storage
+3456,Falha na conexão da VPN,Support general,General IT Support
+3559,INSTALAR ATUALIZAÇÃO SICALCBoa Tarde :)        Por favor. poderiam colocar a senha para a instalação do Sicalc?         Obrigada!          Att..,Software,Software
+3569,File Share Access - [TICKET ID] - [NAME] ([COMPANY]. [LOCATION])Service Request: File Share Access     Grant access to file share for the following user:  [NAME] ([COMPANY]. [LOCATION]) (Username: [USERNAME])  Access Type: (RO) Read only  File Share:    [SERVER]-[SERVER]-ONLY-RO       Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:,Fileservice,Storage
+3576,Nexthink alerts message inbox change,Active Directory,Access & Permissions
+3583,Basis User for external - [TICKET ID] - [NAME]Service Request: Basis User for external     Create Windows account for external user  [NAME]     Firstname: [NAME]  Lastname: [NAME]ailaddress: [EMAIL]  Phone: [PHONE]  Cost Center: 47004  Function: Intranet Consultant  Company: [URL] AG  Department: [ADDRESS]-[ADDRESS]  ZIP: [ADDRESS]  City: [ADDRESS]  Country: [ADDRESS]  Location:[LOCATION] Office:   Expiration date: Apr 30 2019 11:00PM     Important: Please indicate in EA14 that it is an external user.     Requestor: [USERNAME] ([COMPANY]. [LOCATION])     Desired date: Jan 25 2019 12:00AM     Additional information:,Support general,General IT Support
+3638,Delegation of Group - [SERVER]-LIMS,Fileservice,Storage
+3661,Basis User - [TICKET ID] -Service Request: Basis User     Create Windows account for internal user       Firstname:  [NAME]  Lastname:  [USERNAME]  Cost Center:  44288  Company:    Department:  [LOCATION]  Street:    ZIP:    City:    Country:  [ADDRESS]  Office:       Important: Please set the EA10 to the following value: 13708 (leave blank. when empty)  Please create Exchange and Skype account.  The user needs at least the following access permissions:  Access to [SOFTWARE] ([SERVER])  Requestor:  [NAME] ([COMPANY]. [LOCATION])     Desired date:  Jan 15 2019  3:00AM     Additional information:,Support general,General IT Support
+3663,I am blocked from Sidney Sugars Official Trial Data while at work.  At home the web site works fine.,Support general,General IT Support
+3665,File Share Access - [TICKET ID] - [NAME] ([COMPANY]. [LOCATION])Service Request: File Share Access     Grant access to file share for the following user:  [NAME] ([COMPANY]. [LOCATION]) (Username: )  Access Type: (RW) Read / Write  File Share:  J:/[COMPANY]/HR/Lohnsteuerprüfung     Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:,Fileservice,Storage
+3678,Mailbox von [NAME] als Shared Mailbox weiterhin bestehen lassen,Support general,General IT Support
+3692,Installation of Power BI desktop for user  [EMAIL] ,O365,Software
+3695,Light User for external - [TICKET ID] - [NAME]Service Request: Light User for external  Create Light user for [NAME]      Firstname: [NAME]   Lastname: [NAME]ailaddress: [EMAIL]  Phone: [PHONE]  Cost Center: 47003  Function: Praktikantin  Company: Praktikantin  Department: GMC-[ADDRESS]  ZIP: [ADDRESS]  City: [ADDRESS]  Country: Germany  Location:[LOCATION] Office:   Expiration date: Mar 31 2019 12:00AM     Important: Please indicate in EA14 that it is an external user.     Requestor: [USERNAME] ([COMPANY]. [LOCATION])     Desired date: Feb  4 2019 12:00AM     Additional information:,Support general,General IT Support
+3698,pure[LOCATION]AD account löschen,Active Directory,Access & Permissions
+3733,File Share Access - [TICKET ID] - [NAME] ([COMPANY]. [LOCATION])Service Request: File Share Access     Grant access to file share for the following user:  [NAME] ([COMPANY]. [LOCATION]) (Username: [USERNAME])  Access Type: (RO) Read only  File Share:  J:/E-CAD     Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:,Fileservice,Storage
+3757,Basis User for external - [TICKET ID] - [NAME]Service Request: Basis User for external     Create Windows account for external user  [USERNAME]. [NAME]     Firstname: [NAME]  Lastname: [NAME]ailaddress: [EMAIL]  Phone: [PHONE]-  Cost Center: 41605  Function: Konstrukteur  Company: [COMPANY]  Department: GGR-TTP  [ADDRESS]  ZIP: [ADDRESS]  City: [ADDRESS]  Country: [ADDRESS]  Location:[LOCATION] Office:   Expiration date: Mar 31 2019 12:00AM     Important: Please indicate in EA14 that it is an external user.     Requestor: [NAME] ([COMPANY]. [LOCATION])     Desired date: Jan 14 2019 12:00AM     Additional information:,Support general,General IT Support
+3761,Liberação de acesso a planilha,Fileservice,Storage
+3774,Agenda Master - OutlookCriar Agenda Master no Outlook para que possamos inserir eventos. viagens. dentre outros. acesso para Gerentes. Gestores. Coordenadores. inserir mais de um compromisso na mesma data e horário.,O365,Software
+3788,Trouble downloading Adobe Creative Cloud,Software,Software
+3806,Printer OFFLinePerdi conexão com a  impressora. Já reiniciei o computador e a impressora várias vezes e não  adianta. Sempre PRINTER OFFLINE. Por favor. pode me ajudar?,Computer-Services,Hardware & Peripherals
+3807,Blocked Website by ProxyPlease allow this site. It is used for the installation of Whitesmoke English editor.    [NAME] received a new laptop and needs Whitesmoke installed    Attached is the correspondence with [NAME] when this was installed on [NAME]s previous computer        Client-IP: [IP_ADDRESS]    Proxy Hostname: [SERVER].[COMPANY]up.ads.dir    Date (local server time): 2018-07-18 14:31:03    URL: [URL]   [LOCATION]Categories: Malicious Sites. Software/Hardware    Reputation: High Risk    Media Type:   [LOCATION]was blocked due to a[LOCATION]Reputation and Categorization lookup result: true   [LOCATION]was blocked due to a dynamic content classification result: false        [COMPANY] GATEWAY RESE[LOCATION] CENTER. LLC. [LOCATION]Park at The Danforth Plant Science Center  [ADDRESS]. [ADDRESS]     Managing Director: [NAME]  Company Headquarters: [ADDRESS]      [URL]  ,Support general,General IT Support
+3817,DFS Replication is[LOCATION]working!DFS replication between[LOCATION]and[LOCATION]is[LOCATION]working in both direction,Fileservice,Storage
+3820,Emails undeliverableEmails sent to [EMAIL] mailto:[EMAIL] are not working.,O365,Software
+3834,[COMPANY] Intranet Editor Rights User  Internal- [TICKET ID]Service Request: Intranet Editor Rights     Set Intranet Editor Rights only user for [NAME] ([COMPANY]A. [LOCATION])     Firstname: [NAME]  Lastname: [NAME]  Cost Center: 22008  Company: [COMPANY] SE & Co. KGaA  Department: [COMPANY]-SC  [ADDRESS]: [ADDRESS]  ZIP: [ADDRESS]  City: [ADDRESS]  Country: Germany  Office: [LOCATION]. IG VI. 3.24     Editor Rights required  Publish News :False  Publish News and Content Pages: True   I dont know: False     Requestor: [NAME] ([COMPANY]A. [LOCATION])  Additional information:,Active Directory,Access & Permissions
+3838,Initiated by [COMPANY][LOCATION]- Vulnerable Internet Explorere on [SERVER],Software,Software
+3848,ImpresoraBuenas tardes Estimado. no tengo problemas para imprimir. este es el aviso que me aparece     [Image],Computer-Services,Hardware & Peripherals
+3851,File Share Access - [TICKET ID] - [USERNAME] ([COMPANY]. [LOCATION])Service Request: File Share Access     Grant access to file share for the following user:  [USERNAME] ([COMPANY]. [LOCATION]) (Username: [USERNAME])  Access Type: (RW) Read / Write  File Share:      J:/[SERVER]    J:/MAPS    J:/MARKERDB    J:/MA-Z    J:/MAZ-Guests    J:/MAZ-MATE    J:/[SERVER]    J:/MBCALC    J:/MBDATA    J:/Meldung Pflanzenschutz    J:/PDW    J:/Topf- und Substratbestellungen    N:/_Share    N:/MA-Print    N:/[SERVER]         Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:,Fileservice,Storage
+3883,File Share Access - [TICKET ID] - [USERNAME]. ([COMPANY]. [LOCATION])Service Request: File Share Access     Grant access to file share for the following user:  [USERNAME] ([COMPANY]. [LOCATION]) (Username: )  Access Type: (RO) Read only  File Share:  J:/MA-Prod     Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:,Fileservice,Storage
+3909,Initiated by [COMPANY][LOCATION]- Vulnerable Office on [SERVER],O365,Software
+3947,The user [USERNAME] need @[USERNAME] mailbox,Support general,General IT Support
+3958,Missing connection to McAfee on system [SERVER],Software,Software
+3972,Instalção de [COMPANY]ulo de segurança,Software,Software
+3988,URGENT: Restore file on onedrive in sharepoint GTC-SCM. ticket for BeaS,Software,Software
+4010,PRECISO INSTALAR DRIVE DE IMPRESSORA,Computer-Services,Hardware & Peripherals
+4044,Initiated by [COMPANY][LOCATION]- Vulnerable Active X on [SERVER]8,Software,Software
+4056,eMail configuration for Salesforce,Support general,General IT Support
+4057,Incorrect[LOCATION]EntryPlease correct the[LOCATION]entry for [IP] in [LOCATION]. It should reflect the correct name of [SERVER]. It does not currently. Please fix this. I do not have access.,Support general,General IT Support
+4128,File Share Access - [TICKET ID] - [NAME] ([COMPANY]. [LOCATION])Service Request: File Share Access     Grant access to file share for the following user:  [NAME] ([COMPANY]. [LOCATION]) (Username: [USERNAME])  Access Type: (RW) Read / Write  File Share:  J:/[COMPANY]/HR     Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:,Fileservice,Storage
+4129,Basis User - [TICKET ID] - [NAME]. [NAME] ([COMPANY]. [LOCATION])Service Request: Basis User     Create Windows account for internal user  [USERNAME] [NAME] ([COMPANY]. [LOCATION])     Firstname:  [NAME]  Lastname:  [NAME]  Cost Center:  44256  Company:  SEMILLAS [COMPANY] Chile Ltda.  Department:  [COMPANY]_BR-[ADDRESS] Km 79  ZIP:  [ADDRESS]  City:  [ADDRESS]  Country:  [ADDRESS]  Office:       Important: Please set the EA10 to the following value: 13273 (leave blank. when empty)  Please create Exchange and Skype account.  The user needs at least the following access permissions:  Access to [SOFTWARE] ([SERVER])  Requestor: [NAME] ([COMPANY]. [LOCATION])     Desired date:  Aug 17 2018  5:00AM     Additional information:   Please. change his mail account to [EMAIL] Please. grant the same access and profile as user [NAME],Active Directory,Access & Permissions
+4247,File Share Access - [TICKET ID] - [NAME] ([COMPANY]. [LOCATION])Service Request: File Share Access     Grant access to file share for the following user:  [NAME] ([COMPANY]. [LOCATION]) (Username: [USERNAME])  Access Type: (RW) Read / Write  File Share:    J:/SB-BD_CONVISO SMART bitte neu anlegen   Besitzer: [NAME]   Zugriff:[NAME]Lüders. [NAME]. [NAME]       Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:,Fileservice,Storage
+4249,Ajuste no e-mail do depto de Crédito,Support general,General IT Support
+4285,File Share Access - [TICKET ID] - [USERNAME] ([COMPANY]. [LOCATION])Service Request: File Share Access     Grant access to file share for the following user:  [USERNAME] ([COMPANY]. [LOCATION]) (Username: [USERNAME])  Access Type: (RW) Read / Write  File Share:  J:/DCD-C/R&D Webmag     Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:  S. E-Mail [NAME] [EMAIL] [NAME] [EMAIL] (2.1.2019),Fileservice,Storage
+4289,Freezing Email,Support general,General IT Support
+4291,Missing connection to all securitytools on system [SERVER],Software,Software
+4301,File Share Access - [TICKET ID] - [NAME] ([COMPANY]. [LOCATION])Service Request: File Share Access     Grant access to file share for the following user:  [NAME] ([COMPANY]. [LOCATION]) (Username: [USERNAME])  Access Type: (RW) Read / Write  File Share:  J:/VORLAGEN     Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:,Fileservice,Storage
+4313,exportar lista de e-mailsGostaria de solicitar um export da lista de e-mails. preferencialmente de excel (.csv) mas pode ser qualquer outra extenção.,O365,Software
+4324,File Share Access - [TICKET ID] - [USERNAME] ([COMPANY]. [LOCATION])Service Request: File Share Access     Grant access to file share for the following user:  [USERNAME] ([COMPANY]. [LOCATION]) (Username: [USERNAME])  Access Type: (RW) Read / Write  File Share:    Hallo [NAME].        I need access to the following file directories. Can you please contact IT for me?       J:/[SERVER]   J:/Stundenbuecher   J:/TOM_DOKU       Vielen Dank!   [NAME]       [NAME]   Engineer of Facility Management Construction    Group Governance & Risk Management.   Technology Real Estate – Facility Management Construction (GGR-TFC)       Phone [PHONE]   [EMAIL]           Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:  Bitte [NAME] die geannten Zugriffsrechte erteilen ! Danke und Gruß A. [USERNAME],Fileservice,Storage
+4352,Need access to the R drive,Fileservice,Storage
+4373,Instalação de ImpressoraInstalação de impressora HP LaserJet P1102w.,Computer-Services,Hardware & Peripherals
+4392,NÃO CONSIGO ACESSO[LOCATION]COMP DE PAGAMENTOS,Fileservice,Storage
+4393,Problemas impresora de sobres,Computer-Services,Hardware & Peripherals
+4434,instalação power bi PRO,O365,Software
+4462,File Share Access - [TICKET ID] - [USERNAME]. Dirk ([COMPANY]. [LOCATION])Service Request: File Share Access     Grant access to file share for the following user:  [USERNAME] ([COMPANY]. [LOCATION]) (Username: [USERNAME])  Access Type: (RW) Read / Write  File Share:  J:/MBCALC     Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:,Fileservice,Storage
+4494,Initiated by [COMPANY][LOCATION]- Vulnerable .NET Version on [SERVER],Software,Software
+4504,Is it possible to download Power BI Desktop?,O365,Software
+4514,Setup McAfee Web Gateway [LOCATION],Software,Software
+4530,File Share Access - [TICKET ID] - [USERNAME] ([COMPANY]. [LOCATION])Service Request: File Share Access    Grant access to file share for the following user:  [USERNAME] ([COMPANY]. [LOCATION]) (Username: [USERNAME])    Access Type: (RW) Read / Write    File Share:     J:/AG_MA_GE       (inklusive aller Unterordner)  J:/MGC    Requestor: [NAME] ([COMPANY]. [LOCATION])    Comment:,Fileservice,Storage
+4539,Acesso a pasta de rede,Fileservice,Storage
+4543,Intranet User - [USERNAME] -  (External. [LOCATION])Service Request: Intranet User     Create Intranet only user for [USERNAME] (External. [LOCATION])     Firstname: [NAME]  Lastname: [NAME]  Cost Center: [ADDRESS]  Company:   Department: [COMPANY] SE  Street:   ZIP:   City:   Country: Germany  Office: BOB. 2.54     Important: Please set the EA10 to the following value: [EMAIL] (leave blank. when empty)     Requestor: [NAME] ([COMPANY]. [LOCATION])  Additional information:  Frau Schlegel ist externe Mitarbeiterin und benötigt wieder Zugriff zum Intranet,Active Directory,Access & Permissions
+4572,Instalação certificado A3,Software,Software
+4595,File Share Access - [TICKET ID] - [NAME]Service Request: File Share Access     Grant access to file share for the following user:  [NAME] (Username: [USERNAME])  Access Type: (RW) Read / Write  File Share:  Hello I need Access to the following folder:   J:/[COMPANY]  Best regards. [NAME]     Requestor: [NAME]  Comment:  Hello I need access to the following order:  J:/[COMPANY]  Best regards. [NAME],Fileservice,Storage
+4599,File Share Access - [TICKET ID] - [NAME] ([COMPANY]. [LOCATION])Service Request: File Share Access     Grant access to file share for the following user:  [USERNAME]. [NAME] ([COMPANY]. [LOCATION]) (Username: [USERNAME])  Access Type: (RW) Read / Write  File Share:  R:     Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:,Fileservice,Storage
+4614,File Share Access - [TICKET ID] - [NAME] ([COMPANY]. ESBA)Service Request: File Share Access     Grant access to file share for the following user:  [NAME] ([COMPANY]. ESBA) (Username: [USERNAME])  Access Type: (RW) Read / Write  File Share:  [SERVER]-FINANCE-RW     Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:,Fileservice,Storage
+4622,sharepoint non accessible,Software,Software
+4625,File Share Access - [TICKET ID] - [USERNAME] ([COMPANY]. [LOCATION])Service Request: File Share Access     Grant access to file share for the following user:  [USERNAME] ([COMPANY]. [LOCATION]) (Username: [USERNAME])  Access Type: (RO) Read only  File Share:  J:/ZR_MAS     Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:,Fileservice,Storage
+4641,remove [NAME] from  [EMAIL],Support general,General IT Support
+4673,Review Email configuration for [NAME],Support general,General IT Support
+4676,Firewalleinstellung AardevoGuten Tag.    Wir haben bei Aardevo wahrscheinlich ein Problem mit der Firewalleinstellung. Wenn wir (auf 2 Computern hier in Nagele getestet) die folgenden Accessordner öffnen. laden sie entweder extrem langsam bzw. reagieren nach einer Zeit nicht mehr und lassen sich dann auch nicht mehr schließen. nur noch durch runterfahren des Computers.    J:/ST_MAS/Markerauftrag_2018/ Markerauftrag_Frontend_Zuechter (2)  J:/ST_MAS/Markerauftrag_2018/ Markerauftrag_Frontend_Markerleute  J:/ST_MAS/Markerauftrag_2018/ Markerauftrag_Zwischenablage_Zuechter_erweitert    In Einbeck funktioniert der Zugang einwandfrei.    Wir sind vom Funktionieren sehr abhängig. weshalb es gut wäre. wenn sie schnellst möglich eine Lösung finden könnten. Vielen Dank!    Mit freundlichen Grüßen.  [NAME]  ,Support general,General IT Support
+4758,File Share Access - [TICKET ID] - [NAME] ([COMPANY]. [LOCATION])Service Request: File Share Access     Grant access to file share for the following user:  [USERNAME]. [NAME] ([COMPANY]. [LOCATION]) (Username: [USERNAME])  Access Type: (RW) Read / Write  File Share:  J:/[COMPANY]_contract_project     Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:  Bitte kurzfristig einrichten. danke und schönes WE!,Fileservice,Storage
+4764,Check the mailbox,Support general,General IT Support
+4772,Alteração do nível de acesso colaborador [EMAIL],Active Directory,Access & Permissions
+4793,Printer installation -,Computer-Services,Hardware & Peripherals
+4803,E-Mailadresse falsch,Support general,General IT Support
+4813,Acesso a pasta a usuario,Fileservice,Storage
+4906,Ativação VPNBoa Tarde!  Favor ativar o[LOCATION]para acesso as pastas em rede.  Motivo: Trabalho Home Office,Support general,General IT Support
+4980,Access to [ADDRESS] [NAME],Fileservice,Storage
+4988,[NAME] is locked out of her account.,Active Directory,Access & Permissions
+5009,Instalação da Impressora SHARP - MX2640 PCL6,Computer-Services,Hardware & Peripherals
+5010,Need software for temperature logging device downloadedWe have a temperature logging device and the only person who has the software on his computer is [NAME]. who took his laptop with him on a business trip.  We had a malfunction in one of our coolers over the weekend and in order for the Breeders to make an informed decision we need to know what temperature these plants were exposed to for how long (kind of urgent).   I have the disc for downloading. I just need an admin to log in and approve.  [Image],Software,Software
+5067,Instalar impressora -[LOCATION]I,Computer-Services,Hardware & Peripherals
+5109,File Share Access - [TICKET ID] - [NAME] ([COMPANY]. [LOCATION])Service Request: File Share Access     Grant access to file share for the following user:  [USERNAME]. Eva ([COMPANY]. [LOCATION]) (Username: [USERNAME])  Access Type: (RW) Read / Write  File Share:      n:/_Share/    n:/[SERVER]/STA-ALZ/    n:/[SERVER]/STA-EIN/    n:/[SERVER]/STA-KOZ/    n:/[SERVER]/STA-MCE/    n:/[SERVER]/STA-PIU/    n:/[SERVER]/STA-POR/         Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:,Fileservice,Storage
+5176,problemas para acessar email no pcEmail outlook não conectado,O365,Software
+5226,J:ZR-Muster: Ordner / Dateien wieder herststellen,Fileservice,Storage
+5246,File Share Access - [TICKET ID] - [NAME] ([COMPANY]. [LOCATION])Service Request: File Share Access     Grant access to file share for the following user:  [NAME] ([COMPANY]. [LOCATION]) (Username: reuter)  Access Type: (RW) Read / Write  File Share:  j:/stundenbuecher     Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:,Fileservice,Storage
+5248,FTP do marketingBom dia. não estamos conseguindo mais acessar o[LOCATION]que vocês gerenciam.   user: [USERNAME]  senha:  [PASSWORD]  erro:               [Image],Support general,General IT Support
+5254,E-Mail Verteiler [SERVER]-SFO und [SERVER] M. [NAME],Active Directory,Access & Permissions
+5255,File Share Access - [TICKET ID] - [NAME] ([COMPANY]. [LOCATION])Service Request: File Share Access     Grant access to file share for the following user:  [NAME] ([COMPANY]. [LOCATION]) (Username: [USERNAME])  Access Type: (RW) Read / Write  File Share:  Please. provide me with assess to Server Link: GROUP (J:) with all relevant Folders and Dates. The same assess as by [NAME] ([COMPANY]. [LOCATION])     Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:,Fileservice,Storage
+5275,Light User for external - [TICKET ID] - [NAME]. FabianService Request: Light User for external  Create Light user for [NAME]. Fabian     Firstname: Fabian  Lastname: [NAME]ailaddress: [EMAIL]  Phone: [PHONE]  Cost [PHONE]: 47046  Function: Procurement[LOCATION] Company: [COMPANY] Consulting GmbH  Department: GIT-EST  [ADDRESS]  ZIP: [ADDRESS]  City: [ADDRESS]  Country: [ADDRESS]  Location:[LOCATION] Office:   Expiration date: Jan 24 2020 12:00AM     Important: Please indicate in EA14 that it is an external user.     Requestor: [NAME] ([COMPANY]. [LOCATION])     Desired date: Jan 24 2019 12:00AM     Additional information:,Support general,General IT Support
+5281,Light User - [USERNAME] - [NAME] ([COMPANY]. [LOCATION])Service Request: Light User  Create Light user for [NAME] ([COMPANY]. [LOCATION])     Firstname: [NAME]  Lastname: [NAME]ailaddress: [EMAIL]  Phone:   Cost Center: [PHONE]  Company: [COMPANY] S.A.  Department: KW-[ADDRESS] [ADDRESS] – Zona Rural.  ZIP:[LOCATION][ADDRESS]  City: [ADDRESS]  Country: [ADDRESS]  Location:[LOCATION] Office:      Important: Please set the EA10 to the following value: 10166 (leave blank. when empty)     Desired date: Jan 24 2019  3:00AM     Requestor: [NAME] ([COMPANY]. [LOCATION])     Additional information:,Support general,General IT Support
+5288,File Share Access - [TICKET ID] - [NAME] ([COMPANY]. [LOCATION])Service Request: File Share Access     Grant access to file share for the following user:  [USERNAME]. Patrice ([COMPANY]. [LOCATION]) (Username: [USERNAME])  Access Type: (RW) Read / Write  File Share:      J:/CE-STA/      please create the folder if it does not yet exist and give R/W access for this and all subfolders.        Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:,Fileservice,Storage
+5330,File Share Access - [TICKET ID] -  [NAME] ([COMPANY]. [LOCATION])Service Request: File Share Access     Grant access to file share for the following user:   [NAME] ([COMPANY]. [LOCATION]) (Username: [USERNAME])  Access Type: (RW) Read / Write  File Share:  Laufwerk J:[LOCATION]     Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:  Zugriff auf Laufwerk J:[LOCATION]wird benötigt.  Besten Dank [NAME],Fileservice,Storage
+5332,Atualização pacote office,O365,Software
+5340,Basis User - [USERNAME] -Service Request: Basis User     Create Windows account for internal user       Firstname:  [NAME]  Lastname:  [NAME]  Cost Center:  41606  Company:    Department:  [ADDRESS]:    ZIP:    City:    Country:  [ADDRESS]  Office:       Important: Please set the EA10 to the following value: 13722 (leave blank. when empty)  Please create Exchange and Skype account.  The user needs at least the following access permissions:  (RW) H:/%username%  (RO) J:/Auftrag  (RW) J:/Info  (RW) J:/Transfer  (RO) J:/Vorlagen  Access to [COMPANY] intranet  Access to [SOFTWARE] ([SERVER])  Requestor:  [NAME] ([COMPANY]. [LOCATION])     Desired date:  Jan 21 2019 12:00AM     Additional information:,Support general,General IT Support
+5424,Basis User for external - [TICKET ID] - [NAME]Service Request: Basis User for external     Create Windows account for external user  [NAME]     Firstname: [NAME]  Lastname: [NAME]ailaddress: [EMAIL]   Phone: [PHONE]  Cost Center: 44281  Function: IT provider  Company: [COMPANY]  Department: [ADDRESS]  ZIP: [ADDRESS]  City: [ADDRESS]  Country:   Location:[LOCATION] Office:   Expiration date: Not defined     Important: Please indicate in EA14 that it is an external user.     Requestor: [NAME] ([COMPANY]. [LOCATION])     Desired date: Jan  4 2019 12:00AM     Additional information:  Please. could you create the adm user admwallis in[LOCATION]OU with the same rights as admpearce.,Support general,General IT Support
+5511,Printer Access,Computer-Services,Hardware & Peripherals
+5604,Light User for external - [TICKET ID] - [NAME]Service Request: Light User for external  Create Light user for [NAME]. Igor     Firstname: [NAME]  Lastname: [NAME]ailaddress: [EMAIL]  Phone: [PHONE]  Cost Center: 47046  Function: [COMPANY][LOCATION]consultant for BI  Company: [COMPANY] do Brasil Ltda.  Department: GIT-EST  [ADDRESS]  ZIP: [ADDRESS]  City: [ADDRESS]  Country: [ADDRESS]  Location:[LOCATION] Office:   Expiration date: Not defined     Important: Please indicate in EA14 that it is an external user.     Requestor: [NAME] ([COMPANY]. [LOCATION])     Desired date: Dec 20 2018 12:00AM     Additional information:  New [COMPANY][LOCATION]consultant for BI. [NAME],Support general,General IT Support
+5626,Add User to AD-Group,Active Directory,Access & Permissions
+5654,VPN UpdateDear IT.My[LOCATION]connection updated. but maintain the same layout as the one before. The connection does not give me the options to which each connection I will choose.Anyway. according to my[LOCATION]Manager. my computer does not updated correctly.Could anyone check my computer and this connection update?Thanks.  ,Support general,General IT Support
+5671,Light User for external - [TICKET ID] - [USERNAME]. WojciechService Request: Light User for external  Create Light user for [USERNAME]. Wojciech     Firstname: [NAME]  Lastname: [NAME]ailaddress: [EMAIL]  Phone: [PHONE]  Cost Center: 47004  Function: Agentur Polen  Company: BizWebStudio  Department: [ADDRESS]-[ADDRESS]  ZIP: [ADDRESS]  City: [ADDRESS]  Country: [ADDRESS]  Location:[LOCATION] Office:   Expiration date: Jun 29 2019 11:00PM     Important: Please indicate in EA14 that it is an external user.     Requestor: [NAME]. [USERNAME] ([COMPANY]. [LOCATION])     Desired date: Dec 17 2018 12:00AM     Additional information:,Support general,General IT Support
+5695,Light User for external - [TICKET ID] - [NAME]. Service Request: Light User for external  Create Light user for [USERNAME]     Firstname: [NAME]  Lastname: [NAME]ailaddress: [EMAIL]  Phone: [ADDRESS]  Function:[LOCATION]Berater China  Company:[LOCATION] Department: GIT-[ADDRESS]  ZIP: [ADDRESS]  City: [ADDRESS]  Country: Germany  Location:[LOCATION] Office:   Expiration date: Mar 31 2019 12:00AM     Important: Please indicate in EA14 that it is an external user.     Requestor: [NAME] ([COMPANY]. [LOCATION])     Desired date: Dec 13 2018 12:00AM     Additional information:,Support general,General IT Support
+5698,[NAME] cannot sign into Skype[NAME] cannot sign into Skype.  It says his sign on server is not available. All other O365 apps work.,O365,Software
+5702,File Share Access - [TICKET ID] - [NAME] ([COMPANY]. [LOCATION])Service Request: File Share Access     Grant access to file share for the following user:  [NAME] ([COMPANY]. [LOCATION]) (Username: [USERNAME])  Access Type: (RW) Read / Write  File Share:    Guten Morgen.   würden Sie mir bitte den Zugriff auf die drei folgenden Ordnerstrukturen einrichten?    J:/HR_[SERVER]   J:/HR_[SERVER]   J:/HR_FRM-WBH   J:/PW-INSBB   Liebe Grüße. [NAME] Nollau   HR-Betreuung       Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:,Fileservice,Storage
+5786,Solicito backup do da 21/11/2019. da planilha. constante do endereço J:/PRODUÇÃO/SUPERVISOR CAMPOS DE PRODUÇÃO/Mônica PROTOCOLO DE NF.xlsx,Fileservice,Storage
+5864,Recuperar documento excel,O365,Software
+5866,Cannot print labels from label printer,Computer-Services,Hardware & Peripherals
+5869,Please correct email address for [NAME]The email address for [NAME] should be [EMAIL] mailto:[EMAIL] like EVERY OTHER [COMPANY] email addressed user requested. It is set to [EMAIL]@[COMPANY] mailto:[EMAIL][COMPANY] and that is not correct. Again.,Support general,General IT Support
+5888,Problemas no Skype quando ao receber ligações Quando recebo uma chamada de voz  via Skype. não consigo atender. diz que que o áudio não está configurado,O365,Software
+5905,Replacement Printer Network Set up,Computer-Services,Hardware & Peripherals
+5925,McAfee issue,Software,Software
+6031,impressora com erro,Computer-Services,Hardware & Peripherals
+6042,Instalacion de carpeta J en Red,Fileservice,Storage
+6098,[COMPANY]/Holert -[LOCATION]Eintrag für Wallplanner Web ApplicationSehr geehrte [NAME] und [NAME].          können Sie für die Web Applikation Wallplanner einen[LOCATION]Eintrag für [SERVER] anlegen?     [COMPANY]up.ads.dir                  Zudem brauchen wir dann noch ein[LOCATION]Zertifikat. Können Sie auch hier die Installation auf dem [SERVER] veranlassen?         Danke und viele Grüße    [NAME]              ---------------------------------------------------------------------------------------------------------------------------------------------  Holert - Project- and Portfoliomanagement with Microsoft Project - Consulting. Training and Development     [NAME]  Consultant      [NAME]-Str. 20 | [ADDRESS] | Germany  [ADDRESS] | [ADDRESS] | Germany       <[URL]> [URL] |  <mailto:[EMAIL]> [EMAIL] | [PHONE]    Tel. [PHONE]*  Fax [PHONE]     [NAME] GmbH. Geschäftsführer: [NAME]. Sitz: [ADDRESS]: [ADDRESS]    *12.4 Cent/Minute für Gespräche tagsüber aus dem Festnetz der Deutschen Telekom         ,Support general,General IT Support
+6101,Computador travando. muito lento,Computer-Services,Hardware & Peripherals
+6192,USB-C port not working,Computer-Services,Hardware & Peripherals
+6245,DNS removal - [SERVER]4 & [SERVER]5Hi.  Could you please remove the following[LOCATION]records and any subsequent records (e.g. PTR):  - [SERVER]4.[COMPANY]up.ads.dir  - [SERVER]5.[COMPANY]up.ads.dir  Please do not go through [COMPANY] when this is done. I can validate this myself.  Thank you in advance.  [NAME],Support general,General IT Support
+6258,Acces au [COMPANY] Interne,Active Directory,Access & Permissions
+6278,File Share Access - [TICKET ID] - Lueders.[NAME]([COMPANY]. [LOCATION])Service Request: File Share Access     Grant access to file share for the following user:  Lueders.[NAME]([COMPANY]. [LOCATION]) (Username: [USERNAME])  Access Type: (RW) Read / Write  File Share:  J:/SB-BD_CAA     Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:,Fileservice,Storage
+6293,Kommandozeile basierte Ablegen von Daten aus dem Netzwerk in einem S3 bucket,Software,Software
+6301,File Share Access - [TICKET ID] - [NAME] ([COMPANY]. [LOCATION])Service Request: File Share Access     Grant access to file share for the following user:  [NAME] ([COMPANY]. [LOCATION]) (Username: [USERNAME])  Access Type: (RW) Read / Write  File Share:    [NAME] benötigt den Zugriff auf folgenden Ordner auf Laufwerk J   INS-ES       Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:,Fileservice,Storage
+6341,Creating of new Distribution Group in [LOCATION],Active Directory,Access & Permissions
+6385,Status des Systems [SERVER],Software,Software
+6398,Lokales Admin Konto für Entwicklerrechner,Fileservice,Storage
+6441,acceso al N,Fileservice,Storage
+6443,Light User for external - [TICKET ID] - [NAME]Service Request: Light User for external  Create Light user for [NAME]      Firstname: [NAME]   Lastname: [NAME]ailaddress: [EMAIL]  Phone: 0  Cost Center: 47050  Function:[LOCATION]Consultant  Company: [COMPANY]  Department: GIT-[ADDRESS]  ZIP: [ADDRESS]  City: [ADDRESS]  Country: [ADDRESS]  Location:[LOCATION] Office:   Expiration date: Not defined     Important: Please indicate in EA14 that it is an external user.     Requestor: [NAME] ([COMPANY]. [LOCATION])     Desired date: Dec 18 2018 12:00AM     Additional information:  NameMailZugänge Witali [EMAIL] Citrix.[LOCATION]BW User (inkl. Entwicklerschlüssel). Zugang BO/BI Launchpad  [NAME] [EMAIL] Citrix.[LOCATION]BW User (inkl. Entwicklerschlüssel). Zugang BO/BI Launchpad  [NAME] [EMAIL] Citrix.[LOCATION]BW User (inkl. Entwicklerschlüssel). Zugang BO/BI Launchpad + lokale und server Lumira Designer Version zum Erstellen und upload von dem Dashboard  [NAME] [EMAIL] Citrix.[LOCATION]BW User (inkl. Entwicklerschlüssel). Zugang BO/BI Launchpad,Support general,General IT Support
+6456,[SERVER] - Missing microcode update,Software,Software
+6495,Light User for external - [TICKET ID] - [USERNAME]. [NAME]Service Request: Light User for external  Create Light user for [USERNAME]     Firstname: [NAME]  Lastname: [NAME]ailaddress: [EMAIL]  Phone: [PHONE]  Cost Center: 47046  Function: Consultant  Company: [COMPANY]  Department: GIT-EST  [ADDRESS]  ZIP: [ADDRESS]  City: [ADDRESS]  Country: [ADDRESS]  Location:[LOCATION] Office:   Expiration date: Not defined     Important: Please indicate in EA14 that it is an external user.     Requestor: [USERNAME] ([COMPANY]. [LOCATION])     Desired date: Jan 15 2019 12:00AM     Additional information:,Support general,General IT Support
+6511,File Share Access - [TICKET ID] - [NAME] ([COMPANY]. ESBA)Service Request: File Share Access     Grant access to file share for the following user:  [NAME] ([COMPANY]. ESBA) (Username: [USERNAME])  Access Type: (RW) Read / Write  File Share:      Hello    I need [NAME] to have the same acces than [NAME] had.    Specially this folder: //[SERVER].[COMPANY]up.ads.dir/RH        Thank you    Cheers    [NAME]               Normal   0         21         false   false   false      ES   X-NONE   X-NONE                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    Requestor: [NAME] ([COMPANY]. ESBA)  Comment:,Fileservice,Storage
+6523,File Share Access - [TICKET ID] - [NAME] ([COMPANY]. [LOCATION])Service Request: File Share Access     Grant access to file share for the following user:  [NAME] ([COMPANY]. [LOCATION]) (Username: )  Access Type: (RW) Read / Write  File Share:  [Image]     Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:,Fileservice,Storage
+6531,Änderung Laufwerk H,Fileservice,Storage
+6532,Basis User - [TICKET ID] - Eisinger. [NAME] ([COMPANY]. [LOCATION])Service Request: Basis User     Create Windows account for internal user  Eisinger. [NAME] ([COMPANY]. [LOCATION])     Firstname:  [NAME]  Lastname:  [NAME]  Cost Center:  174406  Company:  [COMPANY] [ADDRESS] GmbH  Department:  [ADDRESS]  City:  [ADDRESS]  Country:  Germany  Office:       Important: Please set the EA10 to the following value: 13630 (leave blank. when empty)  Please create Exchange and Skype account.  The user needs at least the following access permissions:  (RW) H:/%username%  (RO) J:/Auftrag  (RW) J:/Info  (RW) J:/Transfer  (RO) J:/Vorlagen  Access to [COMPANY] intranet  Access to [SOFTWARE] ([SERVER])  Requestor:  [NAME] ([COMPANY]. [LOCATION])     Desired date:  Jan 10 2019 12:00AM     Additional information:   [ADDRESS].  Bitte asap - Head of [LOCATION] HR,Support general,General IT Support
+6576,configure access to use kes group all usersPlease configure for the mailbox [EMAIL] the right to use the [COMPANY] group all users mail distribution group.  Please forward ticket to BEAS.  Request is appoved!  [NAME],Active Directory,Access & Permissions
+6595,Light User for external - [USERNAME] - [NAME]Service Request: Light User for external  Create Light user for [NAME]     Firstname: [NAME]  Lastname: [NAME]ailaddress: [EMAIL]  Phone: [PHONE]  Cost Center: 44293  Function: IT Consultant  Company: [COMPANY]  Department: [COMPANY]_IT  Street: [ADDRESS]  ZIP: [ADDRESS]  City: [ADDRESS]  Country: [ADDRESS]  Location:[LOCATION] Office:   Expiration date: Not defined     Important: Please indicate in EA14 that it is an external user.     Requestor: [NAME] ([COMPANY]. [LOCATION])     Desired date: Dec 21 2018  7:00AM     Additional information:  User should have[LOCATION]account only and local PC admin to client computers located in the[LOCATION]OU.,Support general,General IT Support
+6623,Impressora Zebra nao está imprimindo.,Computer-Services,Hardware & Peripherals
+6647,Acesso à Pasta de Rede,Fileservice,Storage
+6671,Java Installation on [SERVER],Software,Software
+6718,[SERVER] - Outdated McAfee Agent,Software,Software
+6767,Preciso que libere acesso à pasta J/RH,Fileservice,Storage
+6786,Basis User - [USERNAME] -Service Request: Basis User     Create Windows account for internal user       Firstname:  [NAME]  Lastname:  [NAME]  Cost Center:  22104  Company:    Department:  [COMPANY]-CS  Street:    ZIP:    City:    Country:  [ADDRESS]  Office:       Important: Please set the EA10 to the following value: 8708 (leave blank. when empty)  Please create Exchange and Skype account.  The user needs at least the following access permissions:  (RW) H:/%username%  (RO) J:/Auftrag  (RW) J:/Info  (RW) J:/Transfer  (RO) J:/Vorlagen  Access to [COMPANY] intranet  Access to [SOFTWARE] ([SERVER])  Requestor:  [NAME] ([COMPANY]. [LOCATION])     Desired date:  Jan 16 2019 12:00AM     Additional information:   Bitte [NAME] der E-Mail Gruppe [COMPANY]-CS hinzufügen.  Telefonisch zu erreichen unter [PHONE],Support general,General IT Support
+6818,Missing connection to all securitytools on system [LOCATION]-TMP01,Software,Software
+6836,Impressora Borrando impressões,Computer-Services,Hardware & Peripherals
+6909,User [USERNAME] cannot receive emails from service catalog or SafeNet,Support general,General IT Support
+6928,File Share Access - [TICKET ID] - [NAME] ([COMPANY]. [LOCATION])Service Request: File Share Access     Grant access to file share for the following user:  [USERNAME]. [NAME] ([COMPANY]. [LOCATION]) (Username: [USERNAME])  Access Type: (RW) Read / Write  File Share:  J:/Pflanzenphysiologie     Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:,Fileservice,Storage
+6932,FALHA AO AGENDAR REUNIÃO[LOCATION]SKYPE,O365,Software
+6955,Light User - [USERNAME] - [NAME] ([COMPANY]. [LOCATION])Service Request: Light User  Create Light user for [NAME] ([COMPANY]. [LOCATION])     Firstname: [NAME]  Lastname: [NAME]ailaddress: [EMAIL]  Phone: [PHONE]  Cost Center: 47037  Company: [COMPANY] SE  Department: GIT-[ADDRESS]  ZIP: [ADDRESS]  City: [ADDRESS]  Country: [ADDRESS]  Location:[LOCATION] Office: [LOCATION]. [NAME]     Important: Please set the EA10 to the following value: 4458 (leave blank. when empty)     Desired date: Dec 21 2018 12:00AM     Requestor: [NAME] ([COMPANY]. [LOCATION])     Additional information:  Hallo.  für den folgenden Mitarbeiter bitte den entsprechenden AD Account anlegen:  [NAME] [COMPANY] INTERNATIONAL[LOCATION]GDU[LOCATION]Solutions [NAME][LOCATION]FM/HCM [ADDRESS] [PHONE] (Mobil) Mail: [EMAIL],Support general,General IT Support
+6959,Extraction of users mailbox and OneDrive storage,Support general,General IT Support
+6968,Please correct email address for [NAME]The email address for [NAME] should be [EMAIL] mailto:[EMAIL] like EVERY OTHER [COMPANY] email addressed user requested. It is set to [USERNAME][EMAIL][COMPANY] mailto:[EMAIL][COMPANY] and that is not correct. Again.,Support general,General IT Support
+7022,Remove File Share Access - [TICKET ID] - [USERNAME] ([COMPANY]. [LOCATION])Service Request: Remove File Share Access     Remove file share access for the following user:  [USERNAME] ([COMPANY]. [LOCATION]) (Username: [USERNAME])  File Share:       Requestor: [USERNAME] ([COMPANY]. [LOCATION])  Comment:  Hallo Zusammen. bitte den Zugriff auf Laufwerk J: Groups:  ZET-PW für mich entfernen lassen ! Danke und Gruß,Fileservice,Storage
+7051,No access GTC_SLAR,Fileservice,Storage
+7052,instalar os [COMPANY]ulos de segurança dos bancos Caixa e BB,Software,Software
+7072,Basis User - [TICKET ID] - [USERNAME]. [NAME] ([COMPANY]. [LOCATION])Service Request: Basis User     Create Windows account for internal user  [USERNAME]. [NAME] ([COMPANY]. [LOCATION])     Firstname:  [NAME]  Lastname:  [NAME]  Cost Center:  174454  Company:  [COMPANY] Berlin GmbH  Department:  GTC-[ADDRESS]  ZIP:  [ADDRESS]  City:  [ADDRESS]  Country:  Germany  Office:       Important: Please set the EA10 to the following value: 13601 (leave blank. when empty)  Please create Exchange and Skype account.  The user needs at least the following access permissions:  (RW) H:/%username%  (RO) J:/Auftrag  (RW) J:/Info  (RW) J:/Transfer  (RO) J:/Vorlagen  Access to [COMPANY] intranet  Access to [SOFTWARE] ([SERVER])  Requestor:  [NAME] ([COMPANY]. [LOCATION])     Desired date:  Jan  1 2019 12:00AM     Additional information:   Liebes [COMPANY]-Team.   Laptop. Bildschirm. Tastatur. Telefon. Headset bitte aus Gerätepool Berlin. falls vorhanden  Tastatur und Laptop bitte deutsche Tastatur   Vielen Dank,Support general,General IT Support
+7098,File Share Access - [TICKET ID] - [NAME] ([COMPANY]. [LOCATION])Service Request: File Share Access     Grant access to file share for the following user:  [NAME] ([COMPANY]. [LOCATION]) (Username: [USERNAME])  Access Type: (RW) Read / Write  File Share:      N:/MA55/      please create the folder and give R/W access for this and all subfolders.        Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:,Fileservice,Storage
+7100,Email encryption,Support general,General IT Support
+7160,Team-Mailadresse/Kalender in Outlook einbinden[NAME] liebe [NAME].             wir haben für  unsere Teams-Site eine Team-Mailadresse/-Kalender erstellt ([EMAIL]).  Das funktioniert auch in Teams. der Kalender ist dort eingebunden. Nun würden  wir den Kalender/die Inbox auch gern in Outlook einfügen. Im Gegensatz zu dem  Sharepoint-Sammelkalender habe ich es nicht hinbekommen den in Sharepoint zu  öffnen und via „Verbindung mit Outlook erstellen“ in Outlook einzubinden. Wenn  ich den Kalender im Browser öffne werde ich immer zu outlook.office.com  weitergeleitet wo ich den Kalender zwar sehe aber die Funktion zum Einbinden  steht nicht zur Verfügung.             Meine einzige  Idee nach viel Rumklicken ist die Mailadresse manuell in Outlook. wie ein  reguläres Postfach hinzuzufügen. Dafür fehlt mir aber das Passwort. Habt ihr dazu eine Idee?             Vielen Dank und  Viele Grüße             [NAME],O365,Software
+7164,2 new[LOCATION]pot tag printers to be added to print server,Computer-Services,Hardware & Peripherals
+7165,Acesso pastas e emails Crysmara,Fileservice,Storage
+7186,File Share Access - [TICKET ID] - [NAME] ([COMPANY]. [LOCATION])Service Request: File Share Access     Grant access to file share for the following user:  [NAME] ([COMPANY]. [LOCATION]) (Username: )  Access Type: (RW) Read / Write  File Share:  [URL]     Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:  MA Turetzek Hard- and Software Lieferung ins Erdgeschoss der Villa.   Unsere temporäre Kollegin Birgit Turetzek benötigt vom 01.02. bis 30.04.2019 ein Notebook Leihgerät.[LOCATION]User fürs P01 incl. Logistikberechtigungen. Microsoft Anwendungen wie Outlook. Excel. Word und Zugriff auf das Laufwerk [URL]  Vielen Dank,Fileservice,Storage
+7237,INstalar a Impresso do adm 2 no meu computador,Computer-Services,Hardware & Peripherals
+7244,recover previous version of a file,Fileservice,Storage
+7305,Access on LightHouse,Active Directory,Access & Permissions
+7339,Skype sem acesso.,O365,Software
+7375,Acesso Admin no AD,Active Directory,Access & Permissions
+7379,Light User for external - [TICKET ID] - [NAME]Service Request: Light User for external  Create Light user for [NAME]      Firstname: [NAME]   Lastname: [NAME]ailaddress: [EMAIL]  Phone: 0  Cost Center: 47050  Function:[LOCATION]Consultant  Company: [COMPANY]  Department: GIT-[ADDRESS]  ZIP: [ADDRESS]  City: [ADDRESS]  Country: [ADDRESS]  Location:[LOCATION] Office:   Expiration date: Not defined     Important: Please indicate in EA14 that it is an external user.     Requestor: [NAME] ([COMPANY]. [LOCATION])     Desired date: Dec 18 2018 12:00AM     Additional information:  NameMailZugänge [NAME] [EMAIL] Citrix.[LOCATION]BW User (inkl. Entwicklerschlüssel). Zugang BO/BI Launchpad  [NAME] [EMAIL] Citrix.[LOCATION]BW User (inkl. Entwicklerschlüssel). Zugang BO/BI Launchpad  [NAME] [EMAIL] Citrix.[LOCATION]BW User (inkl. Entwicklerschlüssel). Zugang BO/BI Launchpad + lokale und server Lumira Designer Version zum Erstellen und upload von dem Dashboard  [NAME] [EMAIL] Citrix.[LOCATION]BW User (inkl. Entwicklerschlüssel). Zugang BO/BI Launchpad,Support general,General IT Support
+7380,File Share Access - [TICKET ID] - [USERNAME]. [NAME] ([COMPANY]. [LOCATION])Service Request: File Share Access     Grant access to file share for the following user:  [USERNAME]. [NAME] ([COMPANY]. [LOCATION]) (Username: [USERNAME])  Access Type: (RW) Read / Write  File Share:                     J:/INS-DV              Requestor: [USERNAME] ([COMPANY]. [LOCATION])  Comment:,Fileservice,Storage
+7391,Initiated by GIT: Missing connection to all security tools on [SERVER],Software,Software
+7468,E-mail do sac,Support general,General IT Support
+7480,Aardevo shared drives access,Fileservice,Storage
+7482,North America Portal availibility,Support general,General IT Support
+7500,Password change over VPN,Active Directory,Access & Permissions
+7573,Virus scan requested since out of control action observed,Software,Software
+7579,File Share Access - [TICKET ID] -[LOCATION]ServiceService Request: File Share Access     Grant access to file share for the following user:  [NAME] (Username: [USERNAME])  Access Type: (RO) Read only  File Share:  //[SERVER]/[COMPANY]/[COMPANY] Berichte/     Requestor: [NAME] (EXTERNAL. [LOCATION])  Comment:  Used for exchanging [SOFTWARE] Import files,Fileservice,Storage
+7582,create[LOCATION]entry [SERVER]m.[COMPANY]up.ads.dir A [IP_ADDRESS]create[LOCATION]entry [SERVER]m.[COMPANY]up.ads.dir A [IP_ADDRESS],Support general,General IT Support
+7588,Configuração de pontoConfiguração de ponto top data viggia para guardas noturnos,Software,Software
+7645,A budget file is missing out of my folder and have not been able to find it on the computer,Fileservice,Storage
+7678,Basis User - [TICKET ID] - [NAME] ([COMPANY]. [LOCATION])Service Request: Basis User     Create Windows account for internal user  [NAME] ([COMPANY]. [LOCATION])     Firstname:  [NAME]  Lastname:  [NAME]  Cost Center:  75090  Company:  [COMPANY] SE  Department:  [SERVER]-[ADDRESS]  ZIP:  [ADDRESS]  City:  [ADDRESS]  Country:  Germany  Office:       Important: Please set the EA10 to the following value: 12715 (leave blank. when empty)  Please create Exchange and Skype account.  The user needs at least the following access permissions:  (RW) H:/%username%  (RO) J:/Auftrag  (RW) J:/Info  (RW) J:/Transfer  (RO) J:/Vorlagen  Access to [COMPANY] intranet  Access to [SOFTWARE] ([SERVER])  Requestor:  [NAME] ([COMPANY]. [LOCATION])     Desired date:  Oct 17 2018 12:00AM     Additional information:,Active Directory,Access & Permissions
+7690,No access to sharepoint team website,Software,Software
+7695,usuario no recibe correos masivos,Support general,General IT Support
+7728,Light User for external - [TICKET ID] - [USERNAME]-[NAME] Service Request: Light User for external  Create Light user for [USERNAME]. Firstname: [NAME]  Lastname: [NAME]ailaddress: [EMAIL]  Phone: [PHONE]  Cost Center: 32151  Function: Geschäftsführer  /  Managing director  Company: [COMPANY] GmbH  Department: SB-SP  [ADDRESS]: [ADDRESS]  ZIP: [ADDRESS]  City: [ADDRESS]  Country: [ADDRESS]  Location:[LOCATION] Office:   Expiration date: Feb  4 2020 12:00AM     Important: Please indicate in EA14 that it is an external user.     Requestor: [NAME] ([COMPANY]. [LOCATION])     Desired date: Feb  4 2019 12:00AM     Additional information:  [NAME] wird die Leererkennung im Regal realisieren.,Support general,General IT Support
+7738,Instalação de Impresora,Computer-Services,Hardware & Peripherals
+7758,RE: User credentials for Order [TICKET ID]Thanks –    [NAME]    From: [EMAIL] <[EMAIL]>  Sent: Thursday. October 24. 2019 11:14 AM  To: [NAME] ([COMPANY] [LOCATION]) <[EMAIL]>; [NAME] ([COMPANY]. [LOCATION]) <[EMAIL]>  Subject: User credentials for Order [TICKET ID]      Hello.    with this Email you receive the user credentials for the person  [NAME] which you ordered in the IT-Service catalog.        Accountname: [USERNAME]    [NAME]:[EMAIL]    Password: [PASSWORD]    Please note: The mailbox provisioning is not done yet. this will take several hours.    By the first log in the password must be changed. this could be done in Okta or by the first log in on Windows.    If you need help by the first log in. please contact the [COMPANY] ServiceDesk.      ,Active Directory,Access & Permissions
+7767,Light User for external - [TICKET ID] - [NAME]Service Request: Light User for external  Create Light user for [USERNAME]     Firstname: [NAME]  Lastname: [NAME]ailaddress: [EMAIL]  Phone: [PHONE]  Cost Center: 32151  Function: Projektierung  Company: [COMPANY] Einsteinstr. 8. [ADDRESS]  Department: [ADDRESS]-[ADDRESS]  ZIP: [ADDRESS]  City: [ADDRESS]  Country: [ADDRESS]  Location:[LOCATION] Office:   Expiration date: Not defined     Important: Please indicate in EA14 that it is an external user.     Requestor: [NAME] ([COMPANY]. [LOCATION])     Desired date: Jan  8 2019 12:00AM     Additional information:,Support general,General IT Support
+7780,File Share Access - [TICKET ID] - [NAME] ([COMPANY]. [LOCATION])Service Request: File Share Access     Grant access to file share for the following user:  [NAME] ([COMPANY]. [LOCATION]) (Username: [USERNAME])  Access Type: (RW) Read / Write  File Share:  //[COMPANY]up.ads.dir/[COMPANY]ein01-ems01/[LOCATION]/Groups/ESBA     Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:,Fileservice,Storage
+7787,Light User for external - [TICKET ID] - [NAME]Service Request: Light User for external  Create Light user for [NAME]     Firstname: [NAME]  Lastname: [NAME]ailaddress: [EMAIL]  Phone: [PHONE]  Cost Center: 44288  Function: Lecturer  Company: GI  Department: KW-[ADDRESS] – [ADDRESS] 428 [ADDRESS] – [ADDRESS].  ZIP:[LOCATION][ADDRESS]  City: [ADDRESS]  Country: [ADDRESS]  Location:[LOCATION] Office:   Expiration date: Jan 24 2020  3:00AM     Important: Please indicate in EA14 that it is an external user.     Requestor: [NAME] [ADDRESS] [NAME] ([COMPANY]. [LOCATION])     Desired date: Jan 24 2019  3:00AM     Additional information:,Support general,General IT Support
+7867,Planilha não esta na rede.,O365,Software
+7894,Excel file in Sharepoint corrupted,Software,Software
+7896,change email for user,Support general,General IT Support
+7943,Light User - [USERNAME] - [NAME] ([COMPANY]. [LOCATION])Service Request: Light User  Create Light user for [NAME] ([COMPANY]. [LOCATION])     Firstname: [NAME]  Lastname: [NAME]ailaddress: [EMAIL]  Phone:   Cost Center: 150220  Company: [COMPANY] Services [ADDRESS] GmbH  Department: [ADDRESS]  ZIP: [ADDRESS]  City: [ADDRESS]  Country: [ADDRESS]  Location:[LOCATION] Office:      Important: Please set the EA10 to the following value: 13735 (leave blank. when empty)     Desired date: Feb 11 2019 12:00AM     Requestor: [NAME] ([COMPANY]. [LOCATION])     Additional information:,Support general,General IT Support
+7952,File Share Access - [TICKET ID] - [NAME] ([COMPANY]. [LOCATION])Service Request: File Share Access     Grant access to file share for the following user:  [NAME] ([COMPANY]. [LOCATION]) (Username: [NAME])  Access Type: (RW) Read / Write  File Share:  J:/Topf- und Substratbestellungen     Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:  J:/Topf- und Substratbestellungen,Fileservice,Storage
+7955,ATA activity,Software,Software
+7962,Access to igarage denied,Active Directory,Access & Permissions
+7983,File Share Access - [TICKET ID] - [USERNAME]. [NAME] ([COMPANY]. [LOCATION])Service Request: File Share Access     Grant access to file share for the following user:  [USERNAME]. [NAME] ([COMPANY]. [LOCATION]) (Username: [USERNAME])  Access Type: (RW) Read / Write  File Share:    Groups (J:/)     J:/CH-MAP   J:/CH-MAZ   J:/CH-ZRST   J:/CH-ÖFZ   J:/CH-ChZugang           Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:  Standort:[LOCATION]Container[LOCATION]1OG Raum11,Fileservice,Storage
+8010,Problema com Proxy ao conectar via VPN,Support general,General IT Support
+8015,Entfernen von F1-Duplikaten im Active Directory,Active Directory,Access & Permissions
+8023,Ajuste FoneBoa tarde      Serviço ja ajustado do Fone.      Obrigado,Support general,General IT Support
+8058,Computador com atualizações pendentes,Software,Software
+8146,Acesso a rede,Support general,General IT Support
+8158,File Share Access - [TICKET ID] - [NAME] ([COMPANY]. ESBA)Service Request: File Share Access     Grant access to file share for the following user:  [NAME] ([COMPANY]. ESBA) (Username: [USERNAME])  Access Type: (RW) Read / Write  File Share:      Hello.        I need [NAME] to have access to the rh (//[SERVER]) (L:).    Please contact [NAME] or [NAME] for further information.    Thank you.    [NAME]         Requestor: [NAME] ([COMPANY]. ESBA)  Comment:,Fileservice,Storage
+8165,Configure DFS-RHello.  We will migrate the file server [SERVER] to [SERVER] tomorrow. Can you configure the DFS-R for this new server. please.  Kind Regards,Fileservice,Storage
+8254,Basis User - [TICKET ID] - [NAME]lena ([COMPANY]. [LOCATION])Service Request: Basis User     Create Windows account for internal user  [NAME]lena ([COMPANY]. [LOCATION])     Firstname:  [NAME]  Lastname:  [NAME]  Cost Center:  174443  Company:  [COMPANY] Berlin GmbH  Department:  GTC-[ADDRESS]  ZIP:  [ADDRESS]  City:  [ADDRESS]  Country:  Germany  Office:       Important: Please set the EA10 to the following value: 13589 (leave blank. when empty)  Please create Exchange and Skype account.  The user needs at least the following access permissions:  (RW) H:/%username%  (RO) J:/Auftrag  (RW) J:/Info  (RW) J:/Transfer  (RO) J:/Vorlagen  Access to [COMPANY] intranet  Access to [SOFTWARE] ([SERVER])  Requestor:  [NAME] ([COMPANY]. [LOCATION])     Desired date:  Jan  1 2019 12:00AM     Additional information:   Liebes [COMPANY]-Team.   Laptop. Bildschirm. Tastatur .Telefon. Headset bitte aus Gerätepool Berlin. falls vorhanden  Tastatur und Laptop bitte englische Tastatur  danke,Support general,General IT Support
+8277,Light User for external - [TICKET ID] - [NAME] PaulaService Request: Light User for external  Create Light user for [USERNAME] [NAME] Paula     Firstname: [NAME]  Lastname: [NAME]ailaddress: [EMAIL]  Phone: [PHONE]  Cost Center: 44288  Function: HR ASSISTANT  Company: SETRATA  Department: [COMPANY]_HR-[ADDRESS] [ADDRESS].  ZIP:[LOCATION][ADDRESS]  City: [ADDRESS]  Country: [ADDRESS]  Location:[LOCATION] Office:   Expiration date: Not defined     Important: Please indicate in EA14 that it is an external user.     Requestor: [NAME] ([COMPANY].[LOCATION][LOCATION])     Desired date: Jan 10 2019  3:00AM     Additional information:,Support general,General IT Support
+8297,Emailing to [EMAIL] is not workingWhen I email to the distribution group [EMAIL] no user receives my email and I am not getting a bounce back or error emails.,O365,Software
+8300,Remove and add a name from/to the e-mail group [COMPANY] Everybody,Support general,General IT Support
+8308,Unable to open Excel files from email,O365,Software
+8339,bad address in the email,Support general,General IT Support
+8347,Project online does not work,O365,Software
+8351,Email não está sincronizando no mobileEmail não está sincronizando no mobile,O365,Software
+8397,Skype will not log inMy Skype will not log in today. I have tried restarting. [NAME] and [NAME] are having the same issue. Everyone else around us are not having this issue.,O365,Software
+8409,Basis User - [TICKET ID] - [NAME] ([COMPANY]. [LOCATION])Service Request: Basis User     Create Windows account for internal user  [USERNAME] ([COMPANY]. [LOCATION])     Firstname:  [NAME]  Lastname:  [NAME]  Cost Center:  44257  Company:  [COMPANY] France  Department:  [COMPANY]  Street:  [ADDRESS]  ZIP:  [ADDRESS]  City:  [ADDRESS]  Country:    Office:       Important: Please set the EA10 to the following value: 13744 (leave blank. when empty)  Please create Exchange and Skype account.  The user needs at least the following access permissions:  Access to [SOFTWARE] ([SERVER])  Requestor:  [NAME] ([COMPANY]. [LOCATION])     Desired date:  Feb  1 2019 12:00AM     Additional information:,Support general,General IT Support
+8423,DNS issue in [LOCATION]Hello        We have migrated [SERVER] (file server in Hungary/Gyor) to Windows Server 2016 and to a new hypervisor.        We kept the same settings / configurations / etc.        Problem is that initial installation the ip the server got via[LOCATION]was [IP_ADDRESS] but after reconfiguration we had to switch to Static IP [IP_ADDRESS]. Now the server is unreachable via ping (but you can ping and remote connect to it using its IP address).        Can you please check the[LOCATION]records so that the current Static IP address is [IP_ADDRESS] instead of the old[LOCATION]address ?        Thank you !,Support general,General IT Support
+8458,Basis User - [TICKET ID] -Service Request: Basis User     Create Windows account for internal user       Firstname:  [NAME]  Lastname:  [NAME]  Cost Center:  813330  Company:    Department:  [ADDRESS]-[ADDRESS]:    ZIP:    City:    Country:    Office:       Important: Please set the EA10 to the following value: 13672 (leave blank. when empty)  Please create Exchange and Skype account.  The user needs at least the following access permissions:  Access to [SOFTWARE] ([SERVER])  Requestor:  [NAME] ([COMPANY]. [LOCATION])     Desired date:  Jan 15 2019 12:00AM     Additional information:,Support general,General IT Support
+8471,acesso à pasta no J,Fileservice,Storage
+8479,Liberação acesso a pasta,Fileservice,Storage
+8491,Light User for external - [TICKET ID] - [USERNAME]. [NAME]Service Request: Light User for external  Create Light user for [USERNAME]     Firstname: [NAME]  Lastname: [NAME]ailaddress: [EMAIL]  Phone: [PHONE]  Cost Center: 47037  Function: Externe Beraterin  Company: [COMPANY] Consulting GmbH  Department: GIT-[ADDRESS]  ZIP: [ADDRESS]  City: [ADDRESS]  Country: [ADDRESS]  Location:[LOCATION] Office:   Expiration date: Aug 30 2019 11:00PM     Important: Please indicate in EA14 that it is an external user.     Requestor: [NAME] ([COMPANY]. [LOCATION])     Desired date: Jan 21 2019 12:00AM     Additional information:,Support general,General IT Support
+8509,Initiated by GIT: Missing connection to AV Server on system [SERVER],Software,Software
+8606,Basis User - [TICKET ID] - [USERNAME]. Simon ([COMPANY]. [LOCATION])Service Request: Basis User     Create Windows account for internal user  [USERNAME]. Simon ([COMPANY]. [LOCATION])     Firstname:  [NAME]  Lastname:  [NAME]  Cost Center:  31100  Company:  [COMPANY] SE  Department:  [ADDRESS]  ZIP:  [ADDRESS]  City:  [ADDRESS]  Country:  [ADDRESS]  Office:       Important: Please set the EA10 to the following value: 12474 (leave blank. when empty)  Please create Exchange and Skype account.  The user needs at least the following access permissions:  (RW) H:/%username%  (RO) J:/Auftrag  (RW) J:/Info  (RW) J:/Transfer  (RO) J:/Vorlagen  Access to [COMPANY] intranet  Access to [SOFTWARE] ([SERVER])  Requestor: [NAME] ([COMPANY]. [LOCATION])     Desired date:  Jan  1 2019 12:00AM     Additional information:   Bitte den User Simon [USERNAME] wieder aktivieren.  Danke und Gruß  Ariane Knauth,Support general,General IT Support
+8621,Keine Zugriffsrechte mehr auf eigene SharePoint Datenbank,Support general,General IT Support
+8626,Email lentoBom dia !!!  Meu email está muito lento. quando pesquiso emails anteriores. para abrir os email.  Gostaria por gentileza que verificassem.  Atenciosamente.,O365,Software
+8636,LVS not respondingLVS will not except my password to let me log on. ,Fileservice,Storage
+8650,Light User for external - [TICKET ID] - [NAME]Service Request: Light User for external  Create Light user for [USERNAME]. [NAME]     Firstname: [NAME]  Lastname: [NAME]ailaddress: [EMAIL]  Phone: [PHONE]   Cost Center: 47050  Function: SAP-Systementwickler   Company: [COMPANY] INTERNATIONAL[LOCATION] Department: GIT-[ADDRESS]  ZIP: [ADDRESS]  City: [ADDRESS]  Country: [ADDRESS]  Location:[LOCATION] Office:   Expiration date: Not defined     Important: Please indicate in EA14 that it is an external user.     Requestor: [NAME] ([COMPANY]. [LOCATION])     Desired date: Dec 18 2018 12:00AM     Additional information:  Light User für [NAME][LOCATION]- SolMan Systementwickler,Support general,General IT Support
+8652,files in ... J:/ZRPMEXIM/MB/BS_raw_data ... deleted by mistake ... backup of all file from that directory needed night 3-4.2.2020,Fileservice,Storage
+8653,blocked mailA retired employee is attempted to send emails to the HR team and to [NAME].  Below is the NDR. it looks like MessageLabs has the address blacklisted. can we whitelist it?     ----Original Message-----  From: [EMAIL] <[EMAIL]>   Sent: Wednesday. September 5. 2018 2:34 PM  To: [EMAIL]  Subject: Undeliverable Message           This is an automatically generated Delivery Status Notification.           Delivery to the following recipients failed permanently:        * [EMAIL]     Reason: There was an error delivering your message to [EMAIL].    The server responded with 553 - 553-Sorry. your email address has been blacklisted. Please/r/n553 contact [COMPANY] AG to have yourself removed./r/n,Software,Software
+8655,Login to Citrix for[LOCATION]and [NAME],Software,Software
+8672,Zugriffsberechtigungen IT-Servicedesk Postfach für [NAME],Support general,General IT Support
+8674,Release E-Mail from quarantine,Support general,General IT Support
+8698,File Share Access - [TICKET ID] - [NAME] ([COMPANY]. [LOCATION])Service Request: File Share Access     Grant access to file share for the following user:  [USERNAME]. Benoit ([COMPANY]. [LOCATION]) (Username: [USERNAME])  Access Type: (RW) Read / Write  File Share:      J:/CE-STA/        please create the folder and give R/W access for this and all subfolders.        Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:,Fileservice,Storage
+8741,Kalenderzugriff nicht mehr gegeben,Support general,General IT Support
+8758,Locked out of emailI cant log onto email on phone or the computer.  It asks for sign in but fails,Support general,General IT Support
+8761,Basis User - [TICKET ID] -Service Request: Basis User     Create Windows account for internal user       Firstname:  [NAME]  Lastname:  [USERNAME]  Cost Center:  174447  Company:    Department:  [LOCATION]  Street:    ZIP:    City:    Country:  [ADDRESS]  Office:       Important: Please set the EA10 to the following value: 13720 (leave blank. when empty)  Please create Exchange and Skype account.  The user needs at least the following access permissions:  (RW) H:/%username%  (RO) J:/Auftrag  (RW) J:/Info  (RW) J:/Transfer  (RO) J:/Vorlagen  Access to [COMPANY] intranet  Access to [SOFTWARE] ([SERVER])  Requestor:  [NAME] ([COMPANY]. [LOCATION])     Desired date:  Jan 31 2019 12:00AM     Additional information:   Starter 01.02.2019,Support general,General IT Support
+8766,LIBERAR SENHA INTERNET,Support general,General IT Support
+8769,Basis User - [TICKET ID] - [NAME] ([COMPANY]. [LOCATION])Service Request: Basis User     Create Windows account for internal user  [USERNAME]. Michele ([COMPANY]. [LOCATION])     Firstname:  [NAME]  Lastname:  [NAME]  Cost Center:  174440  Company:  [COMPANY] Berlin GmbH  Department:  [ADDRESS]  ZIP:  [ADDRESS]  City:  [ADDRESS]  Country:  Germany  Office:       Important: Please set the EA10 to the following value: 13651 (leave blank. when empty)  Please create Exchange and Skype account.  The user needs at least the following access permissions:  (RW) H:/%username%  (RO) J:/Auftrag  (RW) J:/Info  (RW) J:/Transfer  (RO) J:/Vorlagen  Access to [COMPANY] intranet  Access to [SOFTWARE] ([SERVER])  Requestor:  [NAME] ([COMPANY]. [LOCATION])     Desired date:  Jan  1 2019 12:00AM     Additional information:   Liebes [COMPANY]-Team.   Laptop. Bildschirm. Tastatur. Telefon. Headset bitte aus Gerätepool Berlin. falls vorhanden  Tastatur und Laptop bitte englische Tastatur,Support general,General IT Support
+8793,Scannen mit [SERVER] nicht möglich für meinen Account,Computer-Services,Hardware & Peripherals
+8799,File Share Access - [TICKET ID] - [NAME] ([COMPANY]. [LOCATION])Service Request: File Share Access     Grant access to file share for the following user:  [NAME] ([COMPANY]. [LOCATION]) (Username: [USERNAME])  Access Type: (RW) Read / Write  File Share:    J:/MarkerDB       The user needs access to the Marker Database.   Thanks        Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:,Fileservice,Storage
+8887,Please change primary email address [NAME]Please change the primary email address for [NAME] to [EMAIL] mailto:[EMAIL]. Thank you.,Support general,General IT Support
+8934,Basis User - [TICKET ID] - [NAME].[NAME]([COMPANY]. [LOCATION])Service Request: Basis User     Create Windows account for internal user  [NAME] ([COMPANY]. [LOCATION])     Firstname:  [NAME]  Lastname:  [NAME]  Cost Center:  44288  Company:  [COMPANY] S.A.  Department:  [COMPANY]_MA-LOG  Street:  [ADDRESS].  ZIP: [LOCATION][ADDRESS]  City:  [ADDRESS]  Country:  [ADDRESS]  Office:       Important: Please set the EA10 to the following value: 11589 (leave blank. when empty)  Please create Exchange and Skype account.  The user needs at least the following access permissions:  Access to [SOFTWARE] ([SERVER])  Requestor:  [NAME] ([COMPANY]. [LOCATION])     Desired date:  Jan 24 2019  3:00AM     Additional information:,Support general,General IT Support
+8957,Power BI Fails to Publish,O365,Software
+8981,Light User for external - [TICKET ID] - [NAME]Service Request: Light User for external  Create Light user for [USERNAME]     Firstname: [NAME]  Lastname: [NAME]ailaddress: [EMAIL]  Phone: [PHONE]  Cost Center: 32151  Function: Projektingenieur  Company: [COMPANY] Einsteinstr. 8. [ADDRESS]  Department: SB-[ADDRESS]  ZIP: [ADDRESS]  City: [ADDRESS]  Country: Germany  Location:[LOCATION] Office:   Expiration date: Not defined     Important: Please indicate in EA14 that it is an external user.     Requestor: [NAME] ([COMPANY]. [LOCATION])     Desired date: Jan  7 2019 12:00AM     Additional information:,Support general,General IT Support
+9016,File Share Access - [TICKET ID] - [NAME] ([COMPANY]. [LOCATION])Service Request: File Share Access     Grant access to file share for the following user:  [NAME] ([COMPANY]. [LOCATION]) (Username: [USERNAME])  Access Type: (RW) Read / Write  File Share:      J:/LOEHNE1J:/ZET-PW    J:/Containe    J:/PW-INSBB         Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:,Fileservice,Storage
+9053,Change meeting options in team meetings,Support general,General IT Support
+9075,Acesso a novo diretório,Fileservice,Storage
+9091,Acesso pastas da rede,Fileservice,Storage
+9128,We need the [NAME] to be connected to the R Drive,Fileservice,Storage
+9133,I am not able to find[LOCATION]on the computer,Support general,General IT Support
+9143,Acesso a pasta da rede,Fileservice,Storage
+9156,Quarantine email,Support general,General IT Support
+9263,File Share Access - [TICKET ID] - [NAME] ([COMPANY]. [LOCATION])Service Request: File Share Access     Grant access to file share for the following user:  [NAME] ([COMPANY]. [LOCATION]) (Username: [USERNAME])  Access Type: (RW) Read / Write  File Share:  J:/CMA     Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:,Fileservice,Storage
+9369,Basis User - [TICKET ID] - [USERNAME]. Ole ([COMPANY]. [LOCATION])Service Request: Basis User     Create Windows account for internal user  [USERNAME]. Ole ([COMPANY]. [LOCATION])     Firstname:  [NAME]  Lastname:  [NAME]  Cost Center:  47069  Company:  [COMPANY] SE  Department:  [ADDRESS]:  [ADDRESS]  City:  [ADDRESS]  Country:  [ADDRESS]  Office:       Important: Please set the EA10 to the following value: 13592 (leave blank. when empty)  Please create Exchange and Skype account.  The user needs at least the following access permissions:  (RW) H:/%username%  (RO) J:/Auftrag  (RW) J:/Info  (RW) J:/Transfer  (RO) J:/Vorlagen  Access to [COMPANY] intranet  Access to [SOFTWARE] ([SERVER])  Requestor: [NAME] ([COMPANY]. [LOCATION])     Desired date:  Dec 21 2018 12:00AM     Additional information:   Das Büro von Herrn Hoffmann wird sich imBürogebäude in der [ADDRESS] befinden (Büro: 1.04). Bitte liefern Sie die Hardware so schnell wie möglich aus.  Vielen Dank!  Für Rückfragen stehe ich gern zur Verfügung.  Beste Grüße [NAME] Tel.: [PHONE],Support general,General IT Support
+9387,Light User for external - [TICKET ID] - [USERNAME]. [NAME]Service Request: Light User for external  Create Light user for [USERNAME]. [NAME]     Firstname: [NAME]  Lastname: [NAME]ailaddress: [EMAIL]  Phone: [PHONE]  Cost Center: 47004  Function: Agentur Polen  Company: BizWebStudio  Department: [ADDRESS]-[ADDRESS]  ZIP: [ADDRESS]  City: [ADDRESS]  Country: [ADDRESS]  Location:[LOCATION] Office:   Expiration date: Jun 29 2019 11:00PM     Important: Please indicate in EA14 that it is an external user.     Requestor: [NAME]. [USERNAME] ([COMPANY]. [LOCATION])     Desired date: Dec 17 2018 12:00AM     Additional information:,Support general,General IT Support
+9454,Qarantine message,Support general,General IT Support
+9474,instalacao do Power BI,O365,Software
+9475,Unable to use Outlook on hotel wifi,Support general,General IT Support
+9476,File Share Access - [TICKET ID] - [NAME] ([COMPANY]. [LOCATION])Service Request: File Share Access     Grant access to file share for the following user:  [NAME] ([COMPANY]. [LOCATION]) (Username: Bemm)  Access Type: (RO) Read only  File Share:  J:/MBDATA/Lab     Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:,Fileservice,Storage
+9480,Light User for external - [TICKET ID] - [USERNAME]. [NAME]Service Request: Light User for external  Create Light user for [USERNAME]. [NAME]     Firstname: [NAME]  Lastname: [NAME]ailaddress: [EMAIL]  Phone: [PHONE]  Cost Center: 47045  Function: [COMPANY][LOCATION]consultant for MM/WM  Company: [COMPANY]  Department: [ADDRESS]  ZIP: [ADDRESS]  City: [ADDRESS]  Country: [ADDRESS]  Location:[LOCATION] Office:   Expiration date: Not defined     Important: Please indicate in EA14 that it is an external user.     Requestor: [NAME] ([COMPANY]. [LOCATION])     Desired date: Jan 10 2019 12:00AM     Additional information:  [COMPANY] is on-boarding the new MM consultant Mrs. [NAME].  Existing MM consultant will be rolling off from [COMPANY] project by March 2019.   Approver = [NAME],Support general,General IT Support
+9522,File Share Access - [TICKET ID] - [NAME] ([COMPANY]. [LOCATION])Service Request: File Share Access     Grant access to file share for the following user:  [NAME] ([COMPANY]. [LOCATION]) (Username: [USERNAME])  Access Type: (RW) Read / Write  File Share:    J:/ZRPMEXIM           Requestor: [NAME] [NAME] ([COMPANY]. [LOCATION])  Comment:  Hallo!  Ich benötige Zugriff auf folgendes Verzeichnis:   J:/ZRPMEXIM  Vielen Dank und Weihnachtsgrüße sendet [NAME],Fileservice,Storage
+9535,OKTABom dia      Gostaria de excluir o okta do meu antigo celular para poder configurar e logar pelo celular novo.      Obrigado,Software,Software
+9550,File Share Access - [TICKET ID] - [NAME] ([COMPANY]D. [LOCATION])Service Request: File Share Access     Grant access to file share for the following user:  [NAME] ([COMPANY]D. [LOCATION]) (Username: [USERNAME])  Access Type: (RW) Read / Write  File Share:  Bitte erteilen Sie [NAME] [NAME] Zugriff auf den Ordner J:/SB-H     Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:  Verrechnung über[LOCATION]31000,Fileservice,Storage
+9554,RDP priviliges needed,Active Directory,Access & Permissions
+9561,Acesso as pastas - Mesmos acessos da [NAME],Fileservice,Storage
+9585,Initiated by [COMPANY][LOCATION]- Vulnerable[LOCATION]on [SERVER] customer.  [COMPANY][LOCATION]tasked [COMPANY] IT to track [COMPANY] systems with identified vulnerabilities and furthermore to initiate mandatory procedures.     This message is just for you information. You will receive further details within a short time.        Kind regards.  [COMPANY] IT Services,Support general,General IT Support
+9616,Basis User - [TICKET ID] -Service Request: Basis User     Create Windows account for internal user       Firstname:  [NAME]  Lastname:  [NAME]  Cost Center:  174454  Company:    Department:  [ADDRESS]  Street:    ZIP:    City:    Country:  [ADDRESS]  Office:       Important: Please set the EA10 to the following value: [USERNAME]@Marco (leave blank. when empty)  Please create Exchange and Skype account.  The user needs at least the following access permissions:  (RW) H:/%username%  (RO) J:/Auftrag  (RW) J:/Info  (RW) J:/Transfer  (RO) J:/Vorlagen  Access to [COMPANY] intranet  Access to [SOFTWARE] ([SERVER])  Requestor:  [NAME] ([COMPANY]. [LOCATION])     Desired date:  Jan 31 2019 12:00AM     Additional information:   Neuer Kollege Startet am 01.02.2019,Support general,General IT Support
+9654,Light User for external - [TICKET ID] - [NAME]Service Request: Light User for external  Create Light user for [NAME]     Firstname: [NAME]  Lastname: [NAME]ailaddress: [EMAIL]  Phone: [PHONE]  Cost Center: 44288  Function: Vigilant  Company: [COMPANY]  Department: [ADDRESS] [ADDRESS] 2 KM – [ADDRESS] Rural.  ZIP:[LOCATION][ADDRESS]  City: [ADDRESS]  Country: [ADDRESS]  Location:[LOCATION] Office:   Expiration date: Not defined     Important: Please indicate in EA14 that it is an external user.     Requestor: [NAME] ([COMPANY]. [LOCATION])     Desired date: Dec 22 2018  3:00AM     Additional information:,Support general,General IT Support
+9692,<J:/CREDITO/[NAME]/__DOCUMENTOS> DE CLIENTES - RENOVAÇÕES/[NAME]/[NAME],Fileservice,Storage
+9695,new[LOCATION]isnt found,Support general,General IT Support
+9697,File Share Access - [TICKET ID] - [NAME] ([COMPANY]. [LOCATION])Service Request: File Share Access     Grant access to file share for the following user:  [USERNAME] ([COMPANY]. [LOCATION]) (Username: [USERNAME])  Access Type: (RW) Read / Write  File Share:    Please provide access to:    J:/SC[LOCATION]/01_ICB_31122018       Thank you!       Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:  Bitte richten Sie [NAME] Zugriff auf folgenden ordner ein: J:/SC[LOCATION]/01_ICB_31122018  Please provide acces to the following folder: J:/SC[LOCATION]/01_ICB_31122018  Thank you!,Fileservice,Storage
+9734,Users [USERNAME] and Yock need help with VPN,Support general,General IT Support
+9789,Restrição de acessoBom dia!              Por gentileza. no grupo J a pasta Relatório - estoque fazer uma restrição de acesso. sendo disponivel apenas para:      - [NAME];    - [NAME];    - [NAME];    - [NAME].        [Image],Active Directory,Access & Permissions
+9791,File Share Access - [TICKET ID] -Service Request: File Share Access     Grant access to file share for the following user:   (Username: )  Access Type: (RW) Read / Write  File Share:    J:/[LOCATION]  J:/Projekte  [LOCATION]Projekt Management Portal TP   Benutzergruppe Project_Manager_TP       Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:,Fileservice,Storage
+9792,Light User - [USERNAME] -Service Request: Light User  Create Light user for      Firstname: [NAME]  Lastname: [NAME]  Cost Center: 47046  Company: [COMPANY] India Private Limited  Department: GIT-[ADDRESS]  ZIP: [ADDRESS]  City: [ADDRESS]  Country: Germany  Office:      Important: Please set the EA10 to the following value: [EMAIL] (leave blank. when empty)     Desired date: Aug 30 2018 12:00AM     Requestor: [NAME] ([COMPANY]. [LOCATION])     Additional information:,Active Directory,Access & Permissions
+9846,Configuração de ScannerConfiguração de scanner na rede [COMPANY].,Computer-Services,Hardware & Peripherals
+9887,File Share Access - [TICKET ID] -Service Request: File Share Access     Grant access to file share for the following user:   (Username: [USERNAME])  Access Type: (RW) Read / Write  File Share:    J:/[COMPANY]   J:/ALS coordination   J:/Scan   Zugriff auf Drucker [SERVER]   Zugriff Intranet           Requestor: [NAME]e ([COMPANY]. [LOCATION])  Comment:  Büro[LOCATION]1.91 Arbeitsplatz an Schrankseite (zZt. [NAME]) für Herrn Lotze vorbereiten. Frau Wießner zieht dann an den Tisch quer um. Bitte Equipment aus vorhandenen 2 Bildschirmen von [NAME] auf Herrn Lotze umbuchen. Dockingstation bereits vorhanden. Bitte Info über PC-Nr. damit ich noch Zusatzsoftware bestellen kann.,Fileservice,Storage
+9889,Instalação Programa Zebra Design,Computer-Services,Hardware & Peripherals
+9934,File Share Access - [TICKET ID] - [NAME] ([COMPANY]. BRLM)Service Request: File Share Access     Grant access to file share for the following user:  [NAME] ([COMPANY]. BRLM) (Username: [USERNAME])  Access Type: (RW) Read / Write  File Share:      N:/[SERVER]/[USERNAME]        R/W including all subfolders.         Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:,Fileservice,Storage
+9936,Light User for external - [TICKET ID] - [NAME]Service Request: Light User for external  Create Light user for [USERNAME]     Firstname: [NAME]  Lastname: [NAME]ailaddress: [EMAIL]  Phone: [PHONE]  Cost Center: 47004  Function: Agentur  Company: Welocalize  Department: GMC-[ADDRESS]  ZIP: [ADDRESS]  City: [ADDRESS]  Country: [ADDRESS]  Location:[LOCATION] Office:   Expiration date: Jun 29 2019 11:00PM     Important: Please indicate in EA14 that it is an external user.     Requestor: [NAME]. [USERNAME] ([COMPANY]. [LOCATION])     Desired date: Dec 13 2018 12:00AM     Additional information:,Support general,General IT Support
+9986, Site[LOCATION]não abre a vários dias - utilizando a ferramenta com o roteador do celularA vários dias a ferramenta da[LOCATION]não carrega em nenhum provedor - nem Chrome nem o Explorer.    Suporte da feramenta acionado e foi identificada lentidão ou demora de resposta no acesso da internet da [COMPANY].    Já estamos a mais de uma semana com o problema.    Para usar a ferramenta tenho que utilizar o celular corporativo como roteador. porém fico sem acesso do email e outras informações de rede quando faço isso.    Solicitamos reparo no serviço de internet do escritório.,Support general,General IT Support
+10002,File Share Access - [TICKET ID] - [NAME] ([COMPANY]. [LOCATION])Service Request: File Share Access     Grant access to file share for the following user:  [USERNAME]. [NAME] ([COMPANY]. [LOCATION]) (Username: [USERNAME])  Access Type: (RW) Read / Write  File Share:    J:/Receivables report    for the following entities     [COMPANY] [ADDRESS]   [COMPANY] Momont   [COMPANY] Momont Recherche   Razes Hybrides   [COMPANY] Mais France   [COMPANY] France   [COMPANY] Benelux   [COMPANY] Potato   [COMPANY] Scandinavia   [COMPANY] Suisse   [COMPANY] Türk   [COMPANY] Semillas   [COMPANY] UK   [COMPANY] Italy        Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:,Fileservice,Storage
+10028,instalação da imprssora,Computer-Services,Hardware & Peripherals
+10060,Out of office notice on [EMAIL] email,Support general,General IT Support
+10077,Access to K drive in Center St. location fails[NAME] reports that at Station in town. access to the K drive is not working: they cant access or save files (multiple users).  Would like to troubleshoot this error soon.,Fileservice,Storage
+10091,Abteilungswechsel Postfachzugang [NAME] Für [NAME] Zugang entfernen.,Support general,General IT Support
+10095,Citrix reciver takes very long to open,Software,Software
+10177,Zugriffsrechte auf Shared Mailbox entziehen,Support general,General IT Support
+10178,Intranet Profile Update Page,Active Directory,Access & Permissions
+10198,No funciona SkypeBuenas tardes.  Me dejo de funcionar el Slype desde el viernes.  Gracias.,O365,Software
+10249,SEM ACESSO A[LOCATION]GRUPO J,Fileservice,Storage
+10270,Initiated by GIT: Missing connection to all securitytools on system [LOCATION]-TMP03,Software,Software
+10280,Printer at my desk is hesitating again & I have lost Google,Computer-Services,Hardware & Peripherals
+10296,Basis User - [TICKET ID] - [NAME] ([COMPANY]. [LOCATION])Service Request: Basis User     Create Windows account for internal user  [NAME] ([COMPANY]. [LOCATION])     Firstname:  [NAME]  Lastname:  [NAME]  Cost Center:  41601  Company:  [COMPANY] SE  Department:  GGR-[ADDRESS]  ZIP:  [ADDRESS]  City:  [ADDRESS]  Country:  [ADDRESS]  Office:       Important: Please set the EA10 to the following value: 13415 (leave blank. when empty)  Please create Exchange and Skype account.  The user needs at least the following access permissions:  (RW) H:/%username%  (RO) J:/Auftrag  (RW) J:/Info  (RW) J:/Transfer  (RO) J:/Vorlagen  Access to [COMPANY] intranet  Access to [SOFTWARE] ([SERVER])  Requestor: [NAME] ([COMPANY]. [LOCATION])     Desired date:  Jan  2 2019 12:00AM     Additional information:   [NAME] beginnt seine Arbeit erst am 02.01.19. Lieferungend avor bitte an [NAME] oder [NAME] [NAME]ke,Support general,General IT Support
+10374,File Share Access - [TICKET ID] - [USERNAME]. [NAME] ([COMPANY]. [LOCATION])Service Request: File Share Access     Grant access to file share for the following user:  [USERNAME]. Gerrit ([COMPANY]. [LOCATION]) (Username: [USERNAME])  Access Type: (RW) Read / Write  File Share:  J:/Raumbuchungen     Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:,Fileservice,Storage
+10382,Light User for external - [TICKET ID] - Service Request: Light User for external  Create Light user for [USERNAME]     Firstname: [NAME]  Lastname: [NAME]ailaddress: [EMAIL]                                         Phone: [PHONE]                                              Cost Center: 32151  Function: Support  Company: [COMPANY] Einsteinstr. 8. [ADDRESS]  Department: SB-[ADDRESS]  ZIP: [ADDRESS]  City: [ADDRESS]  Country: [ADDRESS]  Location:[LOCATION] Office:   Expiration date: Not defined     Important: Please indicate in EA14 that it is an external user.     Requestor: [NAME] ([COMPANY]. [LOCATION])     Desired date: Jan  8 2019 12:00AM     Additional information:,Support general,General IT Support
+10403,Light User for external - [TICKET ID] - [NAME]. [NAME]Service Request: Light User for external  Create Light user for [NAME]. [NAME]     Firstname: [NAME]  Lastname: [NAME]ailaddress: [EMAIL]  Phone: [PHONE]  Cost Center: 47037  Function: [COMPANY][LOCATION]consultant for FI/CO  Company: [COMPANY] do [ADDRESS] Ltda.  Department: GIT-[ADDRESS]  ZIP: [ADDRESS]  City: [ADDRESS]  Country: [ADDRESS]  Location:[LOCATION] Office:   Expiration date: Not defined     Important: Please indicate in EA14 that it is an external user.     Requestor: [NAME] ([COMPANY]. [LOCATION])     Desired date: Dec 16 2018 12:00AM     Additional information:  New[LOCATION]Consultant [NAME] [NAME]. She will work together with [NAME] da Costa in [ADDRESS].,Support general,General IT Support
+10406,ActiveDirectory Sites and Services needs to be adjusted for [LOCATION],Software,Software
+10413,File Share Access - [TICKET ID] - [NAME] ([COMPANY]. [LOCATION])Service Request: File Share Access     Grant access to file share for the following user:  [NAME] ([COMPANY]. [LOCATION]) (Username: [USERNAME])  Access Type: (RW) Read / Write  File Share:      J:/[SERVER]       Normal   0         21         false   false   false      DE   X-NONE   X-NONE                                             MicrosoftInternetExplorer4                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:,Fileservice,Storage
+10454,File Share Access - [TICKET ID] - [NAME]. [NAME] ([COMPANY]. [LOCATION])Service Request: File Share Access     Grant access to file share for the following user:  Voss. [NAME] ([COMPANY]. [LOCATION]) (Username: [USERNAME])  Access Type: (RW) Read / Write  File Share:    J:/Wertprüfungen       Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:,Fileservice,Storage
+10455,COMPUTADOR[LOCATION]DESLIGANDO SOZINHO,Computer-Services,Hardware & Peripherals
+10471,CONFIGURAÇÃO DA IMPRESSORA - DIGITALIZAR[LOCATION]E-MAIL,Computer-Services,Hardware & Peripherals
+10474,Change of character on user principal name,Active Directory,Access & Permissions
+10485,Basis User - [TICKET ID] - [NAME] ([COMPANY]. [LOCATION])Service Request: Basis User     Create Windows account for internal user  [NAME]nza ([COMPANY]. [LOCATION])     Firstname:  [NAME]  Lastname:  [NAME]  Cost Center:  174454  Company:  [COMPANY] [ADDRESS] GmbH  Department:  GTC-[ADDRESS]  ZIP:  [ADDRESS]  City:  [ADDRESS]  Country:  Germany  Office:       Important: Please set the EA10 to the following value: 13588 (leave blank. when empty)  Please create Exchange and Skype account.  The user needs at least the following access permissions:  (RW) H:/%username%  (RO) J:/Auftrag  (RW) J:/Info  (RW) J:/Transfer  (RO) J:/Vorlagen  Access to [COMPANY] intranet  Access to [SOFTWARE] ([SERVER])  Requestor:  [NAME] ([COMPANY]. [LOCATION])     Desired date:  Dec 31 2018 12:00AM     Additional information:,Support general,General IT Support
+10523,Initiated by [COMPANY][LOCATION]- Missing Windows Updates on [LOCATION]-MON01,Software,Software
+10532,Externe/ interne Mails kommen nicht durch,Support general,General IT Support
+10535,Problemas acesso VPN,Support general,General IT Support
+10581,[COMPANY] Logo on email signatures is not appropriately sized on return emails,Support general,General IT Support
+10600,Basis User - [TICKET ID] -Service Request: Basis User     Create Windows account for internal user       Firstname:  [NAME]  Lastname:  [NAME]  Cost Center:  22502  Company:    Department:  [LOCATION]  Street:    ZIP:    City:    Country:  [ADDRESS]  Office:       Important: Please set the EA10 to the following value: 13706 (leave blank. when empty)  Please create Exchange and Skype account.  The user needs at least the following access permissions:  (RW) H:/%username%  (RO) J:/Auftrag  (RW) J:/Info  (RW) J:/Transfer  (RO) J:/Vorlagen  Access to [COMPANY] intranet  Access to [SOFTWARE] ([SERVER])  Requestor: [NAME] ([COMPANY]. [LOCATION])     Desired date:  Jan 21 2019 12:00AM     Additional information:,Support general,General IT Support
+10644,File Share Access - [TICKET ID] - [NAME] ([COMPANY]. [LOCATION])Service Request: File Share Access     Grant access to file share for the following user:  [NAME] ([COMPANY]. [LOCATION]) (Username: [USERNAME])  Access Type: (RW) Read / Write  File Share:    Outlook Verteiler [COMPANY] aktualisieren und [NAME] hinzufügen       Verteiler [COMPANY]-BS und [COMPANY] aktualisieren und [NAME] entfernen        Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:  Abteilungswechsel!,Fileservice,Storage
+10651,Colocar aviso de ausencia temporaria no email de [NAME],Support general,General IT Support
+10670,Problems with external guest user due to email adress clash,Support general,General IT Support
+10735,Erro ao enviar arquivo pelo E-CAC,Software,Software
+10745,Konto wird immer wieder gesperrt,Active Directory,Access & Permissions
+10791,Golive Crop Manager - intern kein Zugriff,Fileservice,Storage
+10818,Permitir acesso a pasta da rede,Fileservice,Storage
+10824,Remove File Share Access - [TICKET ID] - [USERNAME]. [NAME] ([COMPANY]. [LOCATION])Service Request: Remove File Share Access     Remove file share access for the following user:  [USERNAME] ([COMPANY]. [LOCATION]) (Username: [USERNAME])  File Share:  J:/SB-BD     Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:,Fileservice,Storage
+10886,Scan Mail - [NAME],Support general,General IT Support
+10887,Alterações em lista e-mail,Support general,General IT Support
+10966,Basis User - [TICKET ID] - [NAME] ([COMPANY]. [LOCATION])Service Request: Basis User     Create Windows account for internal user  [NAME] ([COMPANY]. [LOCATION])     Firstname:  [NAME]  Lastname:  [NAME]  Cost Center:  174417  Company:  [COMPANY] Berlin GmbH  Department:  GFP-[ADDRESS]  ZIP:  [ADDRESS]  City:  [ADDRESS]  Country:  Germany  Office:       Important: Please set the EA10 to the following value: 13604 (leave blank. when empty)  Please create Exchange and Skype account.  The user needs at least the following access permissions:  (RW) H:/%username%  (RO) J:/Auftrag  (RW) J:/Info  (RW) J:/Transfer  (RO) J:/Vorlagen  Access to [COMPANY] intranet  Access to [SOFTWARE] ([SERVER])  Requestor:  [NAME] ([COMPANY]. [LOCATION])     Desired date:  Jan 15 2019 12:00AM     Additional information:   Liebes [COMPANY]-Team.   Laptop. Bildschirm. Tastatur .Telefon. Headset bitte aus Gerätepool Berlin. falls vorhanden  Tastatur und Laptop bitte deutsche Tastatur  danke,Support general,General IT Support
+10968,In UK wird Browserversion von E-Mails Salesforce intern geblockt,Support general,General IT Support
+10981,Access to N:/MA Stations,Fileservice,Storage
+10982,Update Power BI,O365,Software
+10993,File Share Access - [TICKET ID] - [NAME]OliverService Request: File Share Access     Grant access to file share for the following user:  [NAME]Oliver (Username: [USERNAME])  Access Type: (RW) Read / Write  File Share:  J:/MA-BD     Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:,Fileservice,Storage
+10996,McAfee Endpoint Security on [SERVER],Software,Software
+11009,Wireless driver for [NAME]When he unplugs and reconnects her laptop. it doesnt connect - I suspect its a driver issue. Can anyone help please    [NAME]BA. PMP. CISSP      Head of IT  [COMPANY] Services North America  Phone [PHONE]         Mobile [PHONE]  [EMAIL]<mailto:[EMAIL]>            [URL]>    ,Computer-Services,Hardware & Peripherals
+11038,Suporte com impressora,Computer-Services,Hardware & Peripherals
+11074,[SERVER] on [SERVER] says offline,Computer-Services,Hardware & Peripherals
+11092,Failure to connect to J: drive. U: drive. and X: drive,Fileservice,Storage
+11138,access to s3 bucket,Software,Software
+11150,Acesso [NAME],Active Directory,Access & Permissions
+11156,Basis User - [USERNAME] - [USERNAME]. [NAME] ([COMPANY]. [LOCATION])Service Request: Basis User     Create Windows account for internal user  [USERNAME] ([COMPANY]. [LOCATION])     Firstname:  [NAME]  Lastname:  [NAME]  Cost Center:  44262  Company:  [COMPANY] Sp. z o.o.  Department:  KW-[ADDRESS]  ZIP:  [ADDRESS]  City:  [ADDRESS]  Country:    Office:  [LOCATION]. *not selected*     Important: Please set the EA10 to the following value: 9851 (leave blank. when empty)  Please create Exchange and Skype account.  The user needs at least the following access permissions:  Access to [SOFTWARE] ([SERVER])  Requestor:  [NAME] ([COMPANY]. [LOCATION])     Desired date:  Jan  2 2019 12:00AM     Additional information:,Support general,General IT Support
+11214,Light User for external - [TICKET ID] - [USERNAME]. [NAME]Service Request: Light User for external  Create Light user for [USERNAME]. [NAME]      Firstname: [NAME]   Lastname: [NAME]ailaddress: [EMAIL]  Phone: 0  Cost Center: 47050  Function:[LOCATION]Consultant  Company: [COMPANY]  Department: GIT-[ADDRESS]  ZIP: [ADDRESS]  City: [ADDRESS]  Country: [ADDRESS]  Location:[LOCATION] Office:   Expiration date: Not defined     Important: Please indicate in EA14 that it is an external user.     Requestor: [NAME] ([COMPANY]. [LOCATION])     Desired date: Dec 18 2018 12:00AM     Additional information:  NameMailZugänge Witali [EMAIL] Citrix.[LOCATION]BW User (inkl. Entwicklerschlüssel). Zugang BO/BI Launchpad  [NAME] [EMAIL] Citrix.[LOCATION]BW User (inkl. Entwicklerschlüssel). Zugang BO/BI Launchpad  [NAME] [EMAIL] Citrix.[LOCATION]BW User (inkl. Entwicklerschlüssel). Zugang BO/BI Launchpad + lokale und server Lumira Designer Version zum Erstellen und upload von dem Dashboard  [NAME] [EMAIL] Citrix.[LOCATION]BW User (inkl. Entwicklerschlüssel). Zugang BO/BI Launchpad,Support general,General IT Support
+11258,Instalação de impressora  sharp 2640,Computer-Services,Hardware & Peripherals
+11281,Acesso a VPN,Support general,General IT Support
+11304,Light User for external - [TICKET ID] - [NAME]Service Request: Light User for external  Create Light user for [USERNAME]     Firstname: [NAME]  Lastname: [NAME]ailaddress: [EMAIL]   Phone: [PHONE]   Cost Center: 47046  Function: Development Lead & Integration Manager for[LOCATION] Company: [COMPANY][LOCATION] Department: GIT-[ADDRESS]  [ADDRESS]  ZIP: [ADDRESS]  City: [ADDRESS]  Country: [ADDRESS]  Location:[LOCATION] Office:   Expiration date: Not defined     Important: Please indicate in EA14 that it is an external user.     Requestor: [NAME] ([COMPANY]. [LOCATION])     Desired date: Jan  9 2019 12:00AM     Additional information:,Support general,General IT Support
+11375,Basis User - [TICKET ID] - [USERNAME] ([COMPANY])Service Request: Basis User     Create Windows account for internal user  [USERNAME] ([COMPANY])     Firstname:  [NAME]  Lastname:  [NAME]  Cost Center:  958302  Company:  [COMPANY][LOCATION] Department:  CE-PRL-[ADDRESS]-[ADDRESS]  ZIP:  [ADDRESS]  City:  [ADDRESS]  Country:  Germany  Office:       Important: Please set the EA10 to the following value: 8340 (leave blank. when empty)  Please create Exchange and Skype account.  The user needs at least the following access permissions:  (RW) H:/%username%  (RO) J:/Auftrag  (RW) J:/Info  (RW) J:/Transfer  (RO) J:/Vorlagen  Access to [COMPANY] intranet  Access to [SOFTWARE] ([SERVER])  Requestor:  [NAME] ([COMPANY])     Desired date:  Jan  1 2019 12:00AM     Additional information:,Support general,General IT Support
+11383,Initiated by [COMPANY][LOCATION]- Vulnerable SQL-Server on [SERVER],Software,Software
+11400,duplicate emails sentWe have two separate reports of duplicate messages being received by users.  Both [NAME] and [NAME] appear to have sent duplicate messages when they did not (send items only shows one copy).  Please investigate the issue and determine the cause of this problem.  See below snips for examples as well as the attached emails.  [Image]  [Image],O365,Software
+11403,Synchronisierung Sharepoint funktioniert nicht,Software,Software
+11419,E-mail Desconectado,Support general,General IT Support
+11437,[SERVER] - McAfee Agent issue,Software,Software
+11455,T20200124.0018 - Update outlook mailgroup [NAME],Support general,General IT Support
+11462,Liberar acessos pasta Tesouraria,Fileservice,Storage
+11479,Initiated by GIT: Missing connection to AV on system [SERVER],Software,Software
+11480,No internet access,Support general,General IT Support
+11510,Ads Slide in from the side and need to be stopped.,O365,Software
+11536,Basis User for external - [TICKET ID] - [NAME]Service Request: Basis User for external     Create Windows account for external user  [NAME]. [NAME]     Firstname: [NAME]  Lastname: [NAME]ailaddress: [EMAIL]  Phone: [PHONE]  Cost Center: 44288  Function: Receptionist  Company: [COMPANY]  Department: [ADDRESS] [ADDRESS].  ZIP: [ADDRESS]  City: [ADDRESS] - MG  Country: [ADDRESS]  Location:[LOCATION] Office:   Expiration date: Not defined     Important: Please indicate in EA14 that it is an external user.     Requestor: [NAME] ([COMPANY]. [LOCATION])     Desired date: Dec 18 2018  3:00AM     Additional information:  I already requested user for her before. but her informations was missing on HCM. Now. she have register on HCM. So. please proceed with her new user with exchange account and [COMPANY] will delete her old user. Thanks.,Support general,General IT Support
+11546,Initiated by GIT: Missing connection to AV. Directory and inventory-Vendor on system [SERVER],Software,Software
+11551,Externen Kontakt im AD anlegen,Active Directory,Access & Permissions
+11552,Initiated by GIT: Missing connection to AV and still Windows 7 on system [SERVER],Software,Software
+11559,setup phone for email.phone contacts.okta.,Support general,General IT Support
+11562,Solicito arquivo de backup do arquivo,Fileservice,Storage
+12152,Guest wireless issues,Support general,General IT Support
+13717,File Share Access - [TICKET ID] - Portes [NAME] ([COMPANY]. [LOCATION])Service Request: File Share Access     Grant access to file share for the following user:  Portes [NAME] ([COMPANY]. [LOCATION]) (Username: [USERNAME])  Access Type: (RW) Read / Write  File Share:      N:/[SERVER]/STA-PGRO        R/W including all subfolders.         Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:,Fileservice,Storage
+13719,Change Erstellung - Freigabe für Emailverteiler Standort Deutschland,Support general,General IT Support
+13724,Install printer driver,Computer-Services,Hardware & Peripherals
+13754,initiated by[LOCATION]: Question of the status of inactive systems,Software,Software
+13756,[SERVER],Software,Software
+13762,Acesso pasta J: LaboratórioBoa tarde.      Por favor liberar meu acesso a pasta J: Laboratório.    Atenciosamente.,Fileservice,Storage
+13763,Basis User - [USERNAME] - [NAME]. [NAME] ([COMPANY]. [LOCATION])Service Request: Basis User     Create Windows account for internal user  [USERNAME]. [NAME] ([COMPANY]. [LOCATION])     Firstname:  [NAME]  Lastname:  [NAME]  Cost Center:  44278  Company:  [COMPANY] Momont Recherche  Department:  [ADDRESS]  City:  [ADDRESS]  Country:    Office:       Important: Please set the EA10 to the following value: 11140 (leave blank. when empty)  Please create Exchange and Skype account.  The user needs at least the following access permissions:  Access to [SOFTWARE] ([SERVER])  Requestor:  [NAME] ([COMPANY]. [LOCATION])     Desired date:  Jan 10 2019 12:00AM     Additional information:,Support general,General IT Support
+13764,Unable to access required training website.Hello.  We got notice of training due by the end of June and our normal login credentials were supposed to work.  However. when I tried to login the site would not accept my login credentials for some reason.  Can you look at this to see why I am not able to login?  I was working from home at the time and connected via[LOCATION]when I tried to take the training. The[LOCATION]is provided here:  [URL]  Thanks  [NAME],Active Directory,Access & Permissions
+13809,File Share Access - [TICKET ID] - [USERNAME] ([COMPANY]. [LOCATION])Service Request: File Share Access     Grant access to file share for the following user:  [USERNAME] ([COMPANY]. [LOCATION]) (Username: [USERNAME])  Access Type: (RW) Read / Write  File Share:    bitte auf folgenden Verzeichnissen Zugriff einrichten   [SERVER]   [SERVER]   [SERVER]   [SERVER]   [SERVER]   Sorten       Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:,Fileservice,Storage
+13877,Okta is locked to previous phone Hello. my Okta is locked to my previous iPhone. (The phone is long gone) and I am unable to check my email anymore on my new iPhone. ([NAME] had the same issue),Software,Software
+13881,File Share Access - [TICKET ID] - [NAME] ([COMPANY]. [LOCATION])Service Request: File Share Access     Grant access to file share for the following user:  [NAME] ([COMPANY]. [LOCATION]) (Username: [USERNAME])  Access Type: (RW) Read / Write  File Share:  J:/Topf- und Substratbestellungen     Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:  J:/Topf- und Substratbestellungen,Fileservice,Storage
+13919,The user [NAME] @[URL] domain mailbox,Support general,General IT Support
+13926,Acesso ao e-mail marketing e comunicação,Support general,General IT Support
+13984,File Share Access - [TICKET ID] - [NAME] ([COMPANY]. [LOCATION])Service Request: File Share Access     Grant access to file share for the following user:  [NAME] ([COMPANY]. [LOCATION]) (Username: )  Access Type: (RW) Read / Write  File Share:    J:/CHR   J:/CHR-GLOBE   J:/CHR-H   J:/VORLAGEN       Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:  [ADDRESS] [NAME].  Bitte asap - Head of [LOCATION] HR,Fileservice,Storage
+13992,login problemdear all.   i tried to login with [NAME] account and i receive this message:     [Image],Software,Software
+13997,Microsoft office error,O365,Software
+14010,Light User for external - [TICKET ID] - [USERNAME]. [NAME]Service Request: Light User for external  Create Light user for [USERNAME]     Firstname: [NAME]  Lastname: [NAME]ailaddress: [EMAIL]  Phone: [PHONE]  Cost Center: 32151  Function: Service Manager Service & Support  Company: [COMPANY] Einsteinstr. 8. [ADDRESS]  Department: [ADDRESS]  ZIP: [ADDRESS]  City: [ADDRESS]  Country: [ADDRESS]  Location:[LOCATION] Office:   Expiration date: Not defined     Important: Please indicate in EA14 that it is an external user.     Requestor: [NAME] ([COMPANY]. [LOCATION])     Desired date: Jan  7 2019 12:00AM     Additional information:,Support general,General IT Support
+14017,Create new DG in[LOCATION]OUPlease create a new Distribution Group that I can add and remove users in AD. It should be called [SERVER] and the email address should be the same.,Active Directory,Access & Permissions
+14110,Basis User - [TICKET ID] -Service Request: Basis User    Create Windows account for internal user     Firstname: [NAME]  Lastname: [NAME]  Cost Center: 44268  Company:   Department: [COMPANY]_MA  [ADDRESS]:   ZIP:   City:   Country:   Office:     Important: Please set the EA10 to the following value: 13721 (leave blank. when empty)    Please create Exchange and Skype account.    The user needs at least the following access permissions:  Access to [SOFTWARE] ([SERVER])    Requestor: [NAME] ([COMPANY]. [LOCATION])    Desired date: Jan 21 2019 12:00AM    Additional information:,Support general,General IT Support
+14130,Impressora com defeito,Computer-Services,Hardware & Peripherals
+14145,File Share Access - [TICKET ID] - [USERNAME]. Adrian ([COMPANY]. [LOCATION])Service Request: File Share Access     Grant access to file share for the following user:  [USERNAME]. ([COMPANY]. [LOCATION]) (Username: [USERNAME])  Access Type: (RW) Read / Write  File Share:  J:/PSM-Tool     Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:,Fileservice,Storage
+14184,Keine automatische Neuverbindung von Microsoft Applikationen nach Beendung der[LOCATION]Verbindung,O365,Software
+14236,Erro pacote office,O365,Software
+14256,sem acesso a gropo j,Fileservice,Storage
+14291,Light User for external - [TICKET ID] - [USERNAME]Service Request: Light User for external  Create Light user for [USERNAME]     Firstname: [NAME]  Lastname: [NAME]ailaddress: [EMAIL]  Phone: [PHONE]  Cost Center: 47046  Function: [COMPANY][LOCATION]consultant for service desk (dispatching)  Company: [COMPANY] Limited  Department: GIT-EST  [ADDRESS]  ZIP: [ADDRESS]  City: [ADDRESS]  Country: Germany  Location:[LOCATION] Office:   Expiration date: Not defined     Important: Please indicate in EA14 that it is an external user.     Requestor: [NAME] ([COMPANY]. [LOCATION])     Desired date: Jan 10 2019 12:00AM     Additional information:  3 new [COMPANY] service desk consultants replacing present service desk consultants [NAME] and [NAME] who will move to security[LOCATION]team. as they have upgraded their skill sets and they can help existing team.  Approver = [NAME],Support general,General IT Support
+14302,File Share Access - [TICKET ID] - [NAME]lena ([COMPANY]. [LOCATION])Service Request: File Share Access     Grant access to file share for the following user:  [NAME]lena ([COMPANY]. [LOCATION]) (Username: [USERNAME])  Access Type: (RW) Read / Write  File Share:      give [NAME] access to           Groups ( J:)[LOCATION]        Requestor: [NAME] ([COMPANY]. [LOCATION])  Comment:  please give her as soon as possible access,Fileservice,Storage
+14312,Zugriff Postfach hinzufügen / entfernen,Support general,General IT Support

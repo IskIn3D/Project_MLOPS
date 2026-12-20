@@ -109,35 +109,40 @@ def test_predict_success_with_fake_model(monkeypatch):
 
 
 def test_predict_rejects_empty_text():
-    install_fake_model()
+    with TestClient(main.app) as client:
+        response = client.post(
+            "/predict",
+            json={"text": "   "},
+        )
 
-    try:
-        with TestClient(main.app) as client:
-            response = client.post(
-                "/predict",
-                json={"text": ""},
-            )
+    assert response.status_code == 422
 
-        assert response.status_code == 422
-
-    finally:
-        remove_fake_model()
+    errors = response.json()["detail"]
+    assert len(errors) == 1
+    assert errors[0]["type"] == "string_too_short"
+    assert errors[0]["loc"] == ["body", "text"]
+    assert "input" not in errors[0]
+    assert "ctx" not in errors[0]
 
 
 def test_predict_rejects_extra_fields():
-    install_fake_model()
+    sensitive_value = "test-sensitive-value-12345"
 
-    try:
-        with TestClient(main.app) as client:
-            response = client.post(
-                "/predict",
-                json={
-                    "text": "My computer does not start",
-                    "unexpected": "value",
-                },
-            )
+    with TestClient(main.app) as client:
+        response = client.post(
+            "/predict",
+            json={
+                "text": "My computer does not start",
+                "unexpected": sensitive_value,
+            },
+        )
 
-        assert response.status_code == 422
+    assert response.status_code == 422
 
-    finally:
-        remove_fake_model()
+    errors = response.json()["detail"]
+    assert len(errors) == 1
+    assert errors[0]["type"] == "extra_forbidden"
+    assert errors[0]["loc"] == ["body", "unexpected"]
+    assert "input" not in errors[0]
+    assert "ctx" not in errors[0]
+    assert sensitive_value not in response.text

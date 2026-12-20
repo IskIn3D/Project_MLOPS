@@ -1,5 +1,8 @@
 __pycache__
-__pycache__/*
+__pycache__/
+.env
+.env.*
+!.env.example
 
 # Локальное хранилище MLflow
 mlflow.db
@@ -8,3 +11,22 @@ mlflow.db-wal
 mlflow.db-shm
 mlruns/
 mlartifacts/
+
+# Airflow local runtime
+logs/
+airflow.db
+airflow.db-shm
+airflow.db-wal
+
+# Секреты и локальные файлы
+secret.txt
+
+# Артефакты выполнения Airflow
+artifacts/airflow/
+
+# Python и тестовое окружение
+.pytest_cache/
+.venv/
+venv/
+*.py[cod]
+*.egg-info/

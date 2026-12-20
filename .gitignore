@@ -1,2 +1,10 @@
 __pycache__
 __pycache__/*
+
+# Локальное хранилище MLflow
+mlflow.db
+mlflow.db-journal
+mlflow.db-wal
+mlflow.db-shm
+mlruns/
+mlartifacts/

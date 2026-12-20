@@ -1,0 +1,18 @@
+{
+  "experiment_name": "helpdesk_ticket_classification",
+  "tracking_uri": "sqlite:///C:/Users/Yurikov/Desktop/Studing/MLOps/Project/mlflow.db",
+  "metrics_sha256": "664476ce4d065f9e160942c268674180995bc2b7af5d28bc6555fff3eaf36aeb",
+  "quality_gate_threshold": 0.75,
+  "results": {
+    "baseline": {
+      "status": "SKIPPED",
+      "run_id": "2acb4fae50c646a3a858644d46d935ff",
+      "registered_model": "helpdesk_baseline"
+    },
+    "candidate": {
+      "status": "SKIPPED",
+      "run_id": "b7c3bffbca58496989f1378d5f6a84c4",
+      "registered_model": "helpdesk_candidate"
+    }
+  }
+}

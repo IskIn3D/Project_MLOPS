@@ -1,0 +1,333 @@
+{
+    "manifest_version": "1.0",
+    "created_at_utc": "2026-12-20T03:32:23.701947+00:00",
+    "project": {
+        "name": "helpdesk-ticket-classifier",
+        "task": "multiclass_text_classification",
+        "primary_metric": "macro_f1",
+        "quality_gate_threshold": 0.75
+    },
+    "git": {
+        "commit": "71b3389e3997868ff0b81d4b6165fc5f95a483ef",
+        "branch": "main",
+        "tag": null,
+        "working_tree_clean": true,
+        "status_porcelain": ""
+    },
+    "runtime": {
+        "python_version": "3.14.3",
+        "python_executable": "C:\\Project\\Python\\Python314\\python.exe",
+        "platform": "Windows-10-10.0.19045-SP0",
+        "packages": {
+            "numpy": "2.4.3",
+            "pandas": "2.3.3",
+            "scikit-learn": "1.8.0",
+            "joblib": "1.5.3",
+            "pytest": "9.2.0",
+            "mlflow": null,
+            "apache-airflow": null
+        }
+    },
+    "experiment": {
+        "training_command": "python pipeline/train_models.py",
+        "seed": 17,
+        "dataset_version": "cleaned_v1",
+        "eval_version": "eval_v1",
+        "metrics_file": {
+            "path": "artifacts/evaluation/eval_metrics.json",
+            "size_bytes": 6132,
+            "sha256": "664476ce4d065f9e160942c268674180995bc2b7af5d28bc6555fff3eaf36aeb"
+        },
+        "models": {
+            "baseline": {
+                "path": "artifacts/models/baseline.joblib",
+                "size_bytes": 242889,
+                "sha256": "acac713b45ef65c4e332b69ddbc0bde32de37b8da77dfe76f3ec036c34017dc4",
+                "parameters": {
+                    "tfidf_ngram_range": [
+                        1,
+                        1
+                    ],
+                    "tfidf_sublinear_tf": true,
+                    "classifier": "MultinomialNB",
+                    "classifier_parameters": {
+                        "alpha": 1.0,
+                        "class_prior": null,
+                        "fit_prior": true,
+                        "force_alpha": true
+                    }
+                }
+            },
+            "candidate": {
+                "path": "artifacts/models/candidate.joblib",
+                "size_bytes": 542404,
+                "sha256": "9d27240d9d0d52febb51ceb89ab9e5cc7f2f942a0db3f08b511e47669d449d13",
+                "parameters": {
+                    "tfidf_ngram_range": [
+                        1,
+                        2
+                    ],
+                    "tfidf_sublinear_tf": true,
+                    "classifier": "LogisticRegression",
+                    "classifier_parameters": {
+                        "C": 1.0,
+                        "class_weight": null,
+                        "dual": false,
+                        "fit_intercept": true,
+                        "intercept_scaling": 1,
+                        "l1_ratio": 0.0,
+                        "max_iter": 2000,
+                        "n_jobs": null,
+                        "penalty": "deprecated",
+                        "random_state": 17,
+                        "solver": "lbfgs",
+                        "tol": 0.0001,
+                        "verbose": 0,
+                        "warm_start": false
+                    }
+                }
+            }
+        },
+        "evaluation_metrics": {
+            "baseline": {
+                "macro_f1": 0.275824,
+                "accuracy": 0.333333,
+                "correct": 5,
+                "total": 15,
+                "confusion_matrix": [
+                    [
+                        0,
+                        1,
+                        0,
+                        2,
+                        0
+                    ],
+                    [
+                        0,
+                        2,
+                        0,
+                        1,
+                        0
+                    ],
+                    [
+                        0,
+                        0,
+                        0,
+                        3,
+                        0
+                    ],
+                    [
+                        0,
+                        1,
+                        0,
+                        2,
+                        0
+                    ],
+                    [
+                        0,
+                        0,
+                        0,
+                        2,
+                        1
+                    ]
+                ],
+                "classification_report": {
+                    "Access & Permissions": {
+                        "precision": 0.0,
+                        "recall": 0.0,
+                        "f1-score": 0.0,
+                        "support": 3.0
+                    },
+                    "General IT Support": {
+                        "precision": 0.5,
+                        "recall": 0.6666666666666666,
+                        "f1-score": 0.5714285714285714,
+                        "support": 3.0
+                    },
+                    "Hardware & Peripherals": {
+                        "precision": 0.0,
+                        "recall": 0.0,
+                        "f1-score": 0.0,
+                        "support": 3.0
+                    },
+                    "Software": {
+                        "precision": 0.2,
+                        "recall": 0.6666666666666666,
+                        "f1-score": 0.3076923076923077,
+                        "support": 3.0
+                    },
+                    "Storage": {
+                        "precision": 1.0,
+                        "recall": 0.3333333333333333,
+                        "f1-score": 0.5,
+                        "support": 3.0
+                    },
+                    "accuracy": 0.3333333333333333,
+                    "macro avg": {
+                        "precision": 0.33999999999999997,
+                        "recall": 0.3333333333333333,
+                        "f1-score": 0.27582417582417584,
+                        "support": 15.0
+                    },
+                    "weighted avg": {
+                        "precision": 0.33999999999999997,
+                        "recall": 0.3333333333333333,
+                        "f1-score": 0.2758241758241758,
+                        "support": 15.0
+                    }
+                },
+                "model_path": "artifacts\\models\\baseline.joblib",
+                "parameters": {
+                    "tfidf_ngram_range": [
+                        1,
+                        1
+                    ],
+                    "tfidf_sublinear_tf": true,
+                    "classifier": "MultinomialNB",
+                    "classifier_parameters": {
+                        "alpha": 1.0,
+                        "class_prior": null,
+                        "fit_prior": true,
+                        "force_alpha": true
+                    }
+                }
+            },
+            "candidate": {
+                "macro_f1": 0.598889,
+                "accuracy": 0.6,
+                "correct": 9,
+                "total": 15,
+                "confusion_matrix": [
+                    [
+                        1,
+                        1,
+                        0,
+                        1,
+                        0
+                    ],
+                    [
+                        0,
+                        3,
+                        0,
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        0,
+                        1,
+                        2,
+                        0
+                    ],
+                    [
+                        0,
+                        1,
+                        0,
+                        2,
+                        0
+                    ],
+                    [
+                        0,
+                        0,
+                        0,
+                        1,
+                        2
+                    ]
+                ],
+                "classification_report": {
+                    "Access & Permissions": {
+                        "precision": 1.0,
+                        "recall": 0.3333333333333333,
+                        "f1-score": 0.5,
+                        "support": 3.0
+                    },
+                    "General IT Support": {
+                        "precision": 0.6,
+                        "recall": 1.0,
+                        "f1-score": 0.75,
+                        "support": 3.0
+                    },
+                    "Hardware & Peripherals": {
+                        "precision": 1.0,
+                        "recall": 0.3333333333333333,
+                        "f1-score": 0.5,
+                        "support": 3.0
+                    },
+                    "Software": {
+                        "precision": 0.3333333333333333,
+                        "recall": 0.6666666666666666,
+                        "f1-score": 0.4444444444444444,
+                        "support": 3.0
+                    },
+                    "Storage": {
+                        "precision": 1.0,
+                        "recall": 0.6666666666666666,
+                        "f1-score": 0.8,
+                        "support": 3.0
+                    },
+                    "accuracy": 0.6,
+                    "macro avg": {
+                        "precision": 0.7866666666666667,
+                        "recall": 0.5999999999999999,
+                        "f1-score": 0.5988888888888889,
+                        "support": 15.0
+                    },
+                    "weighted avg": {
+                        "precision": 0.7866666666666667,
+                        "recall": 0.6,
+                        "f1-score": 0.5988888888888889,
+                        "support": 15.0
+                    }
+                },
+                "model_path": "artifacts\\models\\candidate.joblib",
+                "parameters": {
+                    "tfidf_ngram_range": [
+                        1,
+                        2
+                    ],
+                    "tfidf_sublinear_tf": true,
+                    "classifier": "LogisticRegression",
+                    "classifier_parameters": {
+                        "C": 1.0,
+                        "class_weight": null,
+                        "dual": false,
+                        "fit_intercept": true,
+                        "intercept_scaling": 1,
+                        "l1_ratio": 0.0,
+                        "max_iter": 2000,
+                        "n_jobs": null,
+                        "penalty": "deprecated",
+                        "random_state": 17,
+                        "solver": "lbfgs",
+                        "tol": 0.0001,
+                        "verbose": 0,
+                        "warm_start": false
+                    }
+                }
+            }
+        },
+        "quality_gate": {
+            "metric": "macro_f1",
+            "metric_path": "models.candidate.macro_f1",
+            "threshold": 0.75,
+            "report_path": "artifacts/quality_gate/quality_gate_report.json",
+            "note": "Решение о выпуске принимает отдельный скрипт quality_gate.py. eval_v1 содержит 15 примеров и является небольшим проверочным бенчмарком. Перед выпуском необходима независимая оценка на контрольной выборке."
+        }
+    },
+    "data": {
+        "train": {
+            "path": "data/processed/train.csv",
+            "size_bytes": 176789,
+            "sha256": "ad4a9f2b02887e761fd414d4c4062ab33a0b274bccbda0d4e462ce8b187ae723"
+        },
+        "eval": {
+            "path": "data/eval/eval_v1.csv",
+            "size_bytes": 4077,
+            "sha256": "675b671b9bed16ed8a9f9327c60cd6bce585feca9e1bfa9b5d4a2a4559eeb652"
+        }
+    },
+    "limitations": [
+        "eval_v1 содержит 15 примеров и используется как небольшой проверочный бенчмарк, а не как достаточная независимая оценка качества для окончательного выпуска.",
+        "Манифест фиксирует состояние файлов и окружения на момент создания, но сам по себе не гарантирует побитовую воспроизводимость обучения."
+    ]
+}

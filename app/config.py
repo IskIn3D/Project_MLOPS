@@ -1,0 +1,22 @@
+from pathlib import Path
+import os
+
+
+ROOT_DIR = Path(__file__).resolve().parents[1]
+
+MODEL_NAME = os.getenv("MODEL_NAME", "candidate")
+
+MODEL_PATH = ROOT_DIR / "artifacts" / "models" / f"{MODEL_NAME}.joblib"
+METRICS_PATH = ROOT_DIR / "artifacts" / "evaluation" / "eval_metrics.json"
+QUALITY_GATE_PATH = (
+    ROOT_DIR / "artifacts" / "quality_gate" / "quality_gate_report.json"
+)
+LINEAGE_PATH = ROOT_DIR / "artifacts" / "lineage" / "run_manifest.json"
+
+EXPECTED_QUALITY_GATE_THRESHOLD = 0.75
+
+APP_NAME = "Helpdesk Ticket Classifier API"
+APP_VERSION = "0.1.0"
+
+MAX_TEXT_LENGTH = 10_000
+MIN_TEXT_LENGTH = 1

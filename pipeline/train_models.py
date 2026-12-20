@@ -1,5 +1,8 @@
 from __future__ import annotations
 
+import subprocess
+import sys
+
 import hashlib
 import json
 import platform
@@ -129,8 +132,6 @@ def main() -> None:
         }
         joblib.dump(model, MODEL_DIR / f"{model_name}.joblib")
 
-    candidate_f1 = results["candidate"]["macro_f1"]
-    gate_passed = candidate_f1 >= QUALITY_GATE_THRESHOLD
     output = {
         "run_timestamp_utc": datetime.now(timezone.utc).isoformat(),
         "dataset_version": DATASET_VERSION,
@@ -142,12 +143,17 @@ def main() -> None:
         "eval_rows": int(len(evaluation)),
         "classes": classes,
         "input_sha256": {"train.csv": sha256(TRAIN_PATH), "eval_v1.csv": sha256(EVAL_PATH)},
-        "quality_gate": {
+        "quality_gate_config": {
             "metric": "macro_f1",
+            "metric_path": "models.candidate.macro_f1",
             "threshold": QUALITY_GATE_THRESHOLD,
-            "candidate_value": candidate_f1,
-            "status": "PASSED" if gate_passed else "BLOCKED",
-            "note": "Набор eval_v1, состоящий из 15 строк, представляет собой небольшой проверочный бенчмарк; перед выпуском необходимо выполнить проверку на нетронутом контрольном наборе из 537 строк.",
+            "report_path": "artifacts/quality_gate/quality_gate_report.json",
+            "note": (
+                "Решение о выпуске принимает отдельный скрипт quality_gate.py. "
+                "eval_v1 содержит 15 примеров и является небольшим проверочным "
+                "бенчмарком. Перед выпуском необходима независимая оценка "
+                "на контрольной выборке."
+            ),
         },
         "models": results,
     }
@@ -161,12 +167,42 @@ def main() -> None:
         "expected_category", "predicted_category", "confidence"
     ]).to_csv(EVAL_DIR / "error_analysis.csv", index=False)
 
+        # Запускаем отдельный Quality Gate после формирования метрик.
+    gate_command = [
+        sys.executable,
+        str(ROOT / "pipeline" / "quality_gate.py"),
+        "--metrics-file",
+        str(EVAL_DIR / "eval_metrics.json"),
+        "--metric-path",
+        "models.candidate.macro_f1",
+        "--threshold",
+        str(QUALITY_GATE_THRESHOLD),
+        "--model-name",
+        "candidate_v1",
+        "--output",
+        str(ROOT / "artifacts" / "quality_gate" / "quality_gate_report.json"),
+    ]
+
+    gate_result = subprocess.run(
+        gate_command,
+        cwd=ROOT,
+        check=False,
+    )
+
+    if gate_result.returncode == 0:
+        gate_status = "PASSED"
+    elif gate_result.returncode == 2:
+        gate_status = "BLOCKED"
+    else:
+        raise SystemExit(gate_result.returncode)
+
     print(json.dumps({
         "baseline_macro_f1": results["baseline"]["macro_f1"],
-        "candidate_macro_f1": candidate_f1,
+        "candidate_macro_f1": results["candidate"]["macro_f1"],
         "baseline_accuracy": results["baseline"]["accuracy"],
         "candidate_accuracy": results["candidate"]["accuracy"],
-        "quality_gate": output["quality_gate"],
+        "quality_gate_status": gate_status,
+        "quality_gate_report": str(ROOT / "artifacts" / "quality_gate" / "quality_gate_report.json"),
         "error_rows": len(error_rows),
         "metrics_path": str(EVAL_DIR / "eval_metrics.json"),
         "predictions_path": str(EVAL_DIR / "eval_predictions.csv"),

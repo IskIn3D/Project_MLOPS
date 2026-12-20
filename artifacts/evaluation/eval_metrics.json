@@ -1,5 +1,5 @@
 {
-  "run_timestamp_utc": "2026-12-18T18:59:34.312751+00:00",
+  "run_timestamp_utc": "2026-12-20T03:09:06.805356+00:00",
   "dataset_version": "cleaned_v1",
   "eval_version": "eval_v1",
   "seed": 17,
@@ -18,12 +18,12 @@
     "train.csv": "ad4a9f2b02887e761fd414d4c4062ab33a0b274bccbda0d4e462ce8b187ae723",
     "eval_v1.csv": "675b671b9bed16ed8a9f9327c60cd6bce585feca9e1bfa9b5d4a2a4559eeb652"
   },
-  "quality_gate": {
+  "quality_gate_config": {
     "metric": "macro_f1",
+    "metric_path": "models.candidate.macro_f1",
     "threshold": 0.75,
-    "candidate_value": 0.598889,
-    "status": "BLOCKED",
-    "note": "Набор eval_v1, состоящий из 15 строк, представляет собой небольшой проверочный бенчмарк; перед выпуском необходимо выполнить проверку на нетронутом контрольном наборе из 537 строк."
+    "report_path": "artifacts/quality_gate/quality_gate_report.json",
+    "note": "Решение о выпуске принимает отдельный скрипт quality_gate.py. eval_v1 содержит 15 примеров и является небольшим проверочным бенчмарком. Перед выпуском необходима независимая оценка на контрольной выборке."
   },
   "models": {
     "baseline": {

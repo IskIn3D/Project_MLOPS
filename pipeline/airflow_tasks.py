@@ -256,9 +256,31 @@ def publish(run_id: str, validation: dict[str, Any]) -> dict[str, Any]:
     if manifest_path.is_file():
         with manifest_path.open(encoding="utf-8") as stream:
             existing = json.load(stream)
-        if existing.get("model_sha256") == validation["model_sha256"] and existing.get("metrics_sha256") == validation["metrics_sha256"]:
+        expected_model_path = (
+            f"artifacts/releases/{release_id}/candidate.joblib"
+        )
+        released_model_path = release_dir / "candidate.joblib"
+
+        if (
+            existing.get("model_sha256") == validation["model_sha256"]
+            and existing.get("metrics_sha256") == validation["metrics_sha256"]
+        ):
+            if existing.get("model_path") != expected_model_path:
+                raise RuntimeError(
+                    "Путь к модели в манифесте релиза некорректен."
+                )
+            if (
+                not released_model_path.is_file()
+                or _sha256(released_model_path) != existing.get("model_sha256")
+            ):
+                raise RuntimeError(
+                    "Файл существующего релиза отсутствует или повреждён."
+                )
             return existing
-        raise FileExistsError(f"Для {release_id} уже существует выпуск с другими контрольными суммами.")
+        raise FileExistsError(
+            f"Для {release_id} уже существует выпуск с другими контрольными суммами."
+        )
+
     RELEASES_DIR.mkdir(parents=True, exist_ok=True)
     staging = RELEASES_DIR / f".{release_id}.staging"
     if staging.exists():

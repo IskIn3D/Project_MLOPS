@@ -160,3 +160,87 @@ def test_validate_records_blocked_decision_for_run_specific_metrics(tmp_path, mo
     assert result["status"] == "BLOCKED"
     assert result["metric_value"] == 0.6
     assert (tmp_path / result["report_path"]).is_file()
+
+
+def test_publish_rejects_corrupted_existing_release(tmp_path, monkeypatch):
+    _configure(monkeypatch, tmp_path)
+
+    model = tmp_path / "artifacts/airflow/runs/run-3/results/candidate.joblib"
+    model.parent.mkdir(parents=True)
+    model.write_bytes(b"original-model")
+
+    validation = {
+        "run_id": "run-3",
+        "status": "PASSED",
+        "model_path": str(model.relative_to(tmp_path)),
+        "model_sha256": tasks._sha256(model),
+        "metrics_sha256": "c" * 64,
+        "metric_value": 0.8,
+        "threshold": 0.75,
+    }
+
+    release = tasks.publish("run-3", validation)
+    released_model = tmp_path / release["model_path"]
+    released_model.write_bytes(b"corrupted-model")
+
+    with pytest.raises(RuntimeError):
+        tasks.publish("run-3", validation)
+
+
+def test_publish_rejects_existing_release_with_different_manifest(
+    tmp_path, monkeypatch
+):
+    _configure(monkeypatch, tmp_path)
+
+    model = tmp_path / "artifacts/airflow/runs/run-4/results/candidate.joblib"
+    model.parent.mkdir(parents=True)
+    model.write_bytes(b"model")
+
+    validation = {
+        "run_id": "run-4",
+        "status": "PASSED",
+        "model_path": str(model.relative_to(tmp_path)),
+        "model_sha256": tasks._sha256(model),
+        "metrics_sha256": "d" * 64,
+        "metric_value": 0.8,
+        "threshold": 0.75,
+    }
+
+    release = tasks.publish("run-4", validation)
+    manifest_path = tmp_path / "artifacts/releases/run-4/release_manifest.json"
+
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    manifest["metrics_sha256"] = "e" * 64
+    manifest_path.write_text(json.dumps(manifest), encoding="utf-8")
+
+    with pytest.raises(FileExistsError):
+        tasks.publish("run-4", validation)
+
+
+def test_publish_cleans_staging_after_failure(tmp_path, monkeypatch):
+    _configure(monkeypatch, tmp_path)
+
+    model = tmp_path / "artifacts/airflow/runs/run-5/results/candidate.joblib"
+    model.parent.mkdir(parents=True)
+    model.write_bytes(b"model")
+
+    validation = {
+        "run_id": "run-5",
+        "status": "PASSED",
+        "model_path": str(model.relative_to(tmp_path)),
+        "model_sha256": tasks._sha256(model),
+        "metrics_sha256": "f" * 64,
+        "metric_value": 0.8,
+        "threshold": 0.75,
+    }
+
+    def fail_write(*args, **kwargs):
+        raise OSError("Искусственная ошибка записи")
+
+    monkeypatch.setattr(tasks, "_json_write_atomic", fail_write)
+
+    with pytest.raises(OSError):
+        tasks.publish("run-5", validation)
+
+    staging_dirs = list(tasks.RELEASES_DIR.glob("*.staging"))
+    assert staging_dirs == []

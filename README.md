@@ -133,23 +133,100 @@ API проверяет входной текст, ограничивает ег�
 
 ## 10. Запуск проекта
 
-Необходимы Python и Docker Desktop с Docker Compose.
+### 10.1. Требования
 
-Установка зависимостей для локальной работы:
+Для запуска проекта необходимы:
 
-```bash
-python -m venv .venv
-.venv\Scripts\activate
-pip install -r requirements.txt
-```
+- Git;
+- Python с поддержкой используемых зависимостей;
+- Docker Desktop с Docker Compose;
+- доступ к интернету для загрузки Docker-образов и Python-пакетов.
 
-Перед запуском контейнеров настройте переменные окружения на основе `.env.example`.
-
-Запуск сервисов:
+### 10.2. Получение проекта
 
 ```bash
-docker compose up -d --build
+git clone https://github.com/IskIn3D/Project_MLOPS.git
+cd Project_MLOPS
 ```
+
+### 10.3. Настройка переменных окружения
+
+Создать локальный файл `.env` на основе шаблона:
+
+```cmd
+copy .env.example .env
+notepad .env
+```
+
+Заполнить переменные:
+
+```dotenv
+AIRFLOW_ADMIN_CREDENTIALS=admin:admin
+AIRFLOW_JWT_SECRET=<сгенерированный-секрет>
+POSTGRES_PASSWORD=<надёжный-пароль>
+```
+
+`AIRFLOW_ADMIN_CREDENTIALS` задаёт пользователя и роль Airflow Simple Auth Manager. Пароль пользователя генерируется Airflow автоматически. Его можно получить из файла:
+
+```bash
+docker compose exec airflow-apiserver cat /opt/airflow/logs/simple_auth_manager_passwords.json.generated
+```
+
+Файл `.env` содержит секреты и не должен добавляться в Git.
+
+### 10.4. Запуск Docker-инфраструктуры
+
+Сборка образов:
+
+```bash
+docker compose build
+```
+
+Запуск PostgreSQL:
+
+```bash
+docker compose up -d postgres
+```
+
+Инициализация базы данных Airflow:
+
+```bash
+docker compose run --rm airflow-init
+```
+
+Запуск API и компонентов Airflow:
+
+```bash
+docker compose up -d api airflow-apiserver airflow-scheduler airflow-dag-processor airflow-triggerer
+```
+
+Проверка состояния контейнеров:
+
+```bash
+docker compose ps
+```
+
+Основные адреса сервисов:
+
+| Компонент | Адрес |
+|---|---|
+| REST API | http://localhost:8000 |
+| Swagger UI | http://localhost:8000/docs |
+| Airflow UI | http://localhost:8080 |
+
+Для запуска ML-конвейера через Airflow:
+
+1. Открыть Airflow UI: http://localhost:8080.
+2. Войти под пользователем `admin`, используя автоматически сгенерированный пароль из файла `simple_auth_manager_passwords.json.generated`.
+3. Найти DAG `helpdesk_ml_pipeline`.
+4. При необходимости снять паузу с DAG.
+5. Нажать Trigger DAG для запуска конвейера.
+
+Конвейер выполняет задачи в следующем порядке:
+
+`prepare → evaluate → validate → publish`.
+
+Результаты выполнения и состояние задач доступны в интерфейсе Airflow.
 
 Проверка API:
 
@@ -158,37 +235,112 @@ curl http://localhost:8000/health
 curl http://localhost:8000/version
 ```
 
-Открыть Swagger UI:
+### 10.5. Запуск MLflow
 
-`http://localhost:8000/docs`
+Создание виртуального окружения и установка зависимостей:
 
-Проверка тестов:
+```bash
+python -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt
+```
+
+Запуск регистрации моделей и метрик:
+
+```bash
+python -m pipeline.run_mlflow_experiment
+```
+
+Скрипт регистрирует baseline и candidate в эксперименте `helpdesk_ticket_classification`, сохраняет Runs и версии моделей в Model Registry. Отчёт выполнения записывается в `artifacts/mlflow/mlflow_runs.json`.
+
+Для принудительного создания новых Runs и версий моделей:
+
+```bash
+python -m pipeline.run_mlflow_experiment --force
+```
+
+Запуск интерфейса MLflow в отдельном терминале:
+
+```bash
+mlflow server --backend-store-uri sqlite:///mlflow.db --host 127.0.0.1 --port 5000
+```
+
+Интерфейс доступен по адресу http://127.0.0.1:5000.
+
+Локальная база `mlflow.db` создаётся при первом запуске. История экспериментов и зарегистрированные версии моделей не хранятся в Git и формируются заново при развёртывании чистого клона.
+
+### 10.6. Запуск тестов
 
 ```bash
 python -m pytest -q
 ```
 
-## 11. Проверка качества и релизов
+### 10.7. Остановка сервисов
 
-Quality Gate можно запустить отдельно:
+Остановка контейнеров:
+
+```bash
+docker compose down
+```
+
+Команда сохраняет Docker volumes с данными PostgreSQL и Airflow. Для полного удаления данных вместе с volumes используется `docker compose down -v`; это приведёт к потере истории Airflow и данных PostgreSQL.
+
+## 11. Проверка качества и управление релизами
+
+### 11.1. Отдельный запуск Quality Gate
+
+Проверка качества модели может выполняться независимо от Airflow:
 
 ```bash
 python -m pipeline.quality_gate --metrics-file artifacts/evaluation/eval_metrics.json --metric-path models.candidate.macro_f1 --threshold 0.70 --model-name candidate --output artifacts/quality_gate/quality_gate_report.json
 ```
 
-Управление релизами реализовано в `pipeline/release_management.py`.
+В качестве основной метрики используется Macro F1. Порог допуска к публикации — `0.70`.
 
-Airflow используется для запуска полного конвейера, включая проверку качества и публикацию.
+Результат проверки сохраняется в `artifacts/quality_gate/quality_gate_report.json`.
+
+### 11.2. Управление релизами
+
+Управление публикацией, проверкой целостности и откатом моделей реализовано в `pipeline/release_management.py` и интегрировано с задачей `publish` в Airflow.
+
+Артефакты релизов сохраняются в `artifacts/releases/`.
+
+Публикация модели разрешается только при успешном прохождении Quality Gate и проверок целостности артефактов.
+
+### 11.3. Полный конвейер
+
+Полный цикл обработки запускается через Airflow DAG `helpdesk_ml_pipeline`.
+
+Последовательность задач:
+
+`prepare → evaluate → validate → publish`.
+
+Состояние выполнения, журналы задач и результат публикации доступны в Airflow UI.
 
 ## 12. Тестирование и CI
 
-Автоматические тесты покрывают подготовку данных, проверки качества, работу API, загрузку модели, мониторинг, Airflow и управление релизами.
+Автоматические тесты покрывают:
+
+- подготовку и проверку данных;
+- вычисление метрик и Quality Gate;
+- загрузку модели и REST API;
+- мониторинг предсказаний;
+- задачи Airflow;
+- управление релизами и проверку целостности артефактов.
+
+Локальный запуск тестов:
+
+```bash
+python -m pytest -q
+```
 
 В GitHub Actions настроен CI workflow:
 
 `.github/workflows/ci.yml`
 
-Последний подтверждённый локальный результат: **76 passed, 2 warnings**. Успешное выполнение CI также подтверждено в GitHub Actions.
+Workflow выполняет автоматические проверки при изменениях в репозитории. Актуальный статус проверок и история запусков доступны во вкладке Actions репозитория.
+
+На момент подготовки документации последний подтверждённый локальный результат: **76 passed, 2 warnings**.
 
 ## 13. Структура проекта
 
@@ -229,3 +381,5 @@ GitHub: https://github.com/IskIn3D/Project_MLOPS
 Спецификация проекта: `project_specification.md`.
 
 Паспорт модели: `MODEL_CARD.md`.
+
+Паспорт проекта: `project_passport.md`.

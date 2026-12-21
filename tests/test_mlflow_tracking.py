@@ -170,7 +170,7 @@ def test_log_model_and_registry(mlflow_environment):
         model_data=model_data,
         metrics_sha256=metrics_sha256,
         manifest=manifest,
-        threshold=0.75,
+        threshold=0.70,
     )
 
     assert first_result["status"] == "CREATED"
@@ -198,7 +198,7 @@ def test_log_model_and_registry(mlflow_environment):
         model_data=model_data,
         metrics_sha256=metrics_sha256,
         manifest=manifest,
-        threshold=0.75,
+        threshold=0.70,
     )
 
     assert second_result["status"] == "SKIPPED"

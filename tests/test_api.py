@@ -42,7 +42,7 @@ def install_fake_model():
         model_version="test-version-001",
         classes=FakeModel.classes_,
         macro_f1=0.90,
-        threshold=0.75,
+        threshold=0.70,
     )
     main.app_state.model_error = None
 
@@ -98,7 +98,7 @@ def test_predict_success_with_fake_model(monkeypatch):
         model_version="test-version-001",
         classes=FakeModel.classes_,
         macro_f1=0.90,
-        threshold=0.75,
+        threshold=0.70,
     )
 
     monkeypatch.setattr(

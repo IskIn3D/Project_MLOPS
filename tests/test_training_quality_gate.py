@@ -78,7 +78,7 @@ def test_training_blocks_model_below_threshold(tmp_path: Path) -> None:
 
     candidate_f1 = metrics["models"]["candidate"]["macro_f1"]
 
-    assert candidate_f1 < 0.75
+    assert candidate_f1 < 0.70
     assert report["decision"] == "BLOCKED"
     assert report["publish_allowed"] is False
     assert report["metric_path"] == "models.candidate.macro_f1"
@@ -122,7 +122,7 @@ def test_quality_gate_allows_model_above_threshold(tmp_path: Path) -> None:
         "--metric-path",
         "models.candidate.macro_f1",
         "--threshold",
-        "0.75",
+        "0.70",
         "--model-name",
         "integration_test_model",
         "--output",

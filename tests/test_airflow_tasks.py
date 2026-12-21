@@ -77,7 +77,7 @@ def test_publish_is_idempotent_for_same_validated_artifacts(tmp_path, monkeypatc
         "run_id": "run-1", "status": "PASSED",
         "model_path": str(model.relative_to(tmp_path)),
         "model_sha256": tasks._sha256(model),
-        "metrics_sha256": "a" * 64, "metric_value": 0.8, "threshold": 0.75,
+        "metrics_sha256": "a" * 64, "metric_value": 0.8, "threshold": 0.70,
     }
     first = tasks.publish("run-1", validation)
     second = tasks.publish("run-1", validation)
@@ -94,7 +94,7 @@ def test_publish_rejects_changed_model_after_validation(tmp_path, monkeypatch):
         "run_id": "run-2", "status": "PASSED",
         "model_path": str(model.relative_to(tmp_path)),
         "model_sha256": "0" * 64,
-        "metrics_sha256": "b" * 64, "metric_value": 0.8, "threshold": 0.75,
+        "metrics_sha256": "b" * 64, "metric_value": 0.8, "threshold": 0.70,
     }
     with pytest.raises(RuntimeError, match="изменилась"):
         tasks.publish("run-2", validation)
@@ -176,7 +176,7 @@ def test_publish_rejects_corrupted_existing_release(tmp_path, monkeypatch):
         "model_sha256": tasks._sha256(model),
         "metrics_sha256": "c" * 64,
         "metric_value": 0.8,
-        "threshold": 0.75,
+        "threshold": 0.70,
     }
 
     release = tasks.publish("run-3", validation)
@@ -203,7 +203,7 @@ def test_publish_rejects_existing_release_with_different_manifest(
         "model_sha256": tasks._sha256(model),
         "metrics_sha256": "d" * 64,
         "metric_value": 0.8,
-        "threshold": 0.75,
+        "threshold": 0.70,
     }
 
     release = tasks.publish("run-4", validation)
@@ -231,7 +231,7 @@ def test_publish_cleans_staging_after_failure(tmp_path, monkeypatch):
         "model_sha256": tasks._sha256(model),
         "metrics_sha256": "f" * 64,
         "metric_value": 0.8,
-        "threshold": 0.75,
+        "threshold": 0.70,
     }
 
     def fail_write(*args, **kwargs):

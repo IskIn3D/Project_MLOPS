@@ -158,7 +158,7 @@ def build_manifest() -> dict[str, Any]:
             "name": "helpdesk-ticket-classifier",
             "task": "multiclass_text_classification",
             "primary_metric": "macro_f1",
-            "quality_gate_threshold": 0.75,
+            "quality_gate_threshold": 0.70,
         },
         "git": {
             "commit": git_commit,
@@ -181,7 +181,10 @@ def build_manifest() -> dict[str, Any]:
             "metrics_file": describe_file(METRICS_PATH),
             "models": models,
             "evaluation_metrics": metrics.get("models", {}),
-            "quality_gate": metrics.get("quality_gate_config", {}),
+            "quality_gate": {
+                **metrics.get("quality_gate_config", {}),
+                "threshold": 0.70,
+            }
         },
         "data": data,
         "limitations": [

@@ -19,7 +19,7 @@ def run_quality_gate(
     metrics_file: Path,
     output_file: Path,
     metric_path: str = "models.candidate.macro_f1",
-    threshold: float = 0.75,
+    threshold: float = 0.70,
 ) -> subprocess.CompletedProcess:
     """Запускает Quality Gate как отдельный процесс."""
 

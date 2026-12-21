@@ -86,7 +86,7 @@ def test_lineage_manifest_is_created(tmp_path: Path) -> None:
     }
 
     assert manifest["experiment"]["evaluation_metrics"]["candidate"]["macro_f1"] >= 0
-    assert manifest["experiment"]["quality_gate"]["threshold"] == 0.75
+    assert manifest["experiment"]["quality_gate"]["threshold"] == 0.70
 
 
 def test_lineage_hashes_match_source_files(tmp_path: Path) -> None:

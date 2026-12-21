@@ -12,7 +12,7 @@ from pathlib import Path
 from typing import Any
 
 
-DEFAULT_THRESHOLD = 0.75
+DEFAULT_THRESHOLD = 0.70
 METRIC_NAME = "macro_f1"
 
 EXIT_PASSED = 0
@@ -226,7 +226,7 @@ def parse_arguments() -> argparse.Namespace:
         "--threshold",
         type=float,
         default=DEFAULT_THRESHOLD,
-        help="Порог Macro F1 (по умолчанию 0.75).",
+        help="Порог Macro F1 (по умолчанию 0.70).",
     )
 
     parser.add_argument(

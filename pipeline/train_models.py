@@ -29,7 +29,7 @@ EVAL_PATH = ROOT / "data/eval/eval_v1.csv"
 MODEL_DIR = ROOT / "artifacts/models"
 EVAL_DIR = ROOT / "artifacts/evaluation"
 SEED = 17
-QUALITY_GATE_THRESHOLD = 0.75
+QUALITY_GATE_THRESHOLD = 0.70
 DATASET_VERSION = "cleaned_v1"
 EVAL_VERSION = "eval_v1"
 

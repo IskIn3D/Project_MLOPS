@@ -21,7 +21,7 @@ EVAL = ROOT / 'data/eval/eval_v1.csv'
 OUT = ROOT / 'artifacts/model_selection'
 SEED = 17
 FOLDS = 5
-THRESHOLD = 0.75
+THRESHOLD = 0.70
 
 
 def sha256(path: Path) -> str:

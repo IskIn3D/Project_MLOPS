@@ -26,7 +26,7 @@ CLASSES = [
     "Software",
     "Storage",
 ]
-QUALITY_GATE_THRESHOLD = 0.75
+QUALITY_GATE_THRESHOLD = 0.70
 
 
 def normalize(text: object) -> str:

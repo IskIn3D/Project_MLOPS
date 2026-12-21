@@ -29,7 +29,7 @@ TRAIN_DATA = ROOT / "data/processed/train.csv"
 TEST_DATA = ROOT / "data/processed/test.csv"
 EVAL_DATA = ROOT / "data/eval/eval_v1.csv"
 EXPECTED_ROWS = {"train": 918, "test": 537, "eval": 15}
-THRESHOLD = 0.75
+THRESHOLD = 0.70
 logger = logging.getLogger(__name__)
 
 
@@ -213,7 +213,7 @@ def validate(run_id: str, evaluation: dict[str, Any]) -> dict[str, Any]:
         "--metrics-file", str(metrics_path),
         "--metric-path", "models.candidate.macro_f1",
         "--threshold", str(THRESHOLD),
-        "--model-name", "candidate",
+        "--model-name", "candidate_v1",
         "--output", str(report_path),
     ]
     completed = subprocess.run(

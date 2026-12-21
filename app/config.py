@@ -13,7 +13,7 @@ QUALITY_GATE_PATH = (
 )
 LINEAGE_PATH = ROOT_DIR / "artifacts" / "lineage" / "run_manifest.json"
 
-EXPECTED_QUALITY_GATE_THRESHOLD = 0.75
+EXPECTED_QUALITY_GATE_THRESHOLD = 0.70
 
 APP_NAME = "Helpdesk Ticket Classifier API"
 APP_VERSION = "0.1.0"

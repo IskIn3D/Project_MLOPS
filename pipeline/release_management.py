@@ -1,0 +1,153 @@
+
+from __future__ import annotations
+
+import hashlib
+import json
+import os
+import re
+from pathlib import Path
+from typing import Any
+
+from app import config
+
+
+ROOT = config.ROOT_DIR
+RELEASES_DIR = ROOT / "artifacts" / "releases"
+ACTIVE_RELEASE_PATH = RELEASES_DIR / "active_release.json"
+
+
+class ReleaseError(Exception):
+    """Ошибка управления релизами."""
+
+
+def sha256_file(path: Path) -> str:
+    if not path.is_file():
+        raise ReleaseError("Файл модели релиза не найден.")
+
+    digest = hashlib.sha256()
+
+    with path.open("rb") as file:
+        for chunk in iter(lambda: file.read(1024 * 1024), b""):
+            digest.update(chunk)
+
+    return digest.hexdigest()
+
+
+def read_json(path: Path) -> dict[str, Any]:
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        raise ReleaseError(f"Не удалось прочитать {path.name}.") from exc
+
+    if not isinstance(data, dict):
+        raise ReleaseError(f"Некорректный JSON: {path.name}")
+
+    return data
+
+
+def write_json_atomic(path: Path, data: dict[str, Any]) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+
+    temporary = path.with_suffix(path.suffix + ".tmp")
+
+    temporary.write_text(
+        json.dumps(data, ensure_ascii=False, indent=4) + "\n",
+        encoding="utf-8",
+    )
+
+    os.replace(temporary, path)
+
+
+def validate_release(release_id: str) -> dict[str, Any]:
+    if not re.fullmatch(r"[a-zA-Z0-9_-]+", release_id):
+        raise ReleaseError("Недопустимый идентификатор релиза.")
+
+    release_dir = RELEASES_DIR / release_id
+    manifest = read_json(release_dir / "release_manifest.json")
+
+    if manifest.get("release_id") != release_id:
+        raise ReleaseError("Идентификатор релиза не совпадает с манифестом.")
+
+    expected_path = (
+        f"artifacts/releases/{release_id}/candidate.joblib"
+    )
+
+    if manifest.get("model_path") != expected_path:
+        raise ReleaseError("Некорректный путь к модели релиза.")
+
+    if manifest.get("quality_gate") != "PASSED":
+        raise ReleaseError("Релиз не прошёл Quality Gate.")
+
+    threshold = manifest.get("threshold")
+    macro_f1 = manifest.get("macro_f1")
+
+    if (
+        not isinstance(threshold, (int, float))
+        or isinstance(threshold, bool)
+        or float(threshold) != config.EXPECTED_QUALITY_GATE_THRESHOLD
+    ):
+        raise ReleaseError("Некорректный порог Quality Gate.")
+
+    if (
+        not isinstance(macro_f1, (int, float))
+        or isinstance(macro_f1, bool)
+        or float(macro_f1) < float(threshold)
+    ):
+        raise ReleaseError("Релиз не достиг требуемого Macro F1.")
+
+    model_path = release_dir / "candidate.joblib"
+
+    if sha256_file(model_path) != manifest.get("model_sha256"):
+        raise ReleaseError("SHA-256 модели релиза не совпадает.")
+
+    return manifest
+
+
+def get_active_release() -> str | None:
+    if not ACTIVE_RELEASE_PATH.is_file():
+        return None
+
+    state = read_json(ACTIVE_RELEASE_PATH)
+    return state.get("active_release_id")
+
+
+def activate_release(release_id: str) -> dict[str, Any]:
+    validate_release(release_id)
+
+    previous = get_active_release()
+
+    if previous == release_id:
+        return read_json(ACTIVE_RELEASE_PATH)
+
+    state = {
+        "active_release_id": release_id,
+        "previous_release_id": previous,
+    }
+
+    write_json_atomic(ACTIVE_RELEASE_PATH, state)
+
+    return state
+
+
+def rollback_release() -> dict[str, Any]:
+    if not ACTIVE_RELEASE_PATH.is_file():
+        raise ReleaseError("Нет активного релиза для отката.")
+
+    state = read_json(ACTIVE_RELEASE_PATH)
+
+    current = state.get("active_release_id")
+    previous = state.get("previous_release_id")
+
+    if not previous:
+        raise ReleaseError("Нет предыдущего релиза для отката.")
+
+    validate_release(previous)
+
+    new_state = {
+        "active_release_id": previous,
+        "previous_release_id": current,
+    }
+
+    write_json_atomic(ACTIVE_RELEASE_PATH, new_state)
+
+    return new_state

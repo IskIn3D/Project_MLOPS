@@ -1,0 +1,31 @@
+{
+    "release_id": "rollback-demo-20261221-01",
+    "status": "EXPERIMENTAL",
+    "quality_gate": "PASSED",
+    "threshold": 0.7,
+    "macro_f1": 0.739048,
+    "model_name": "candidate",
+    "model_path": "artifacts/releases/rollback-demo-20261221-01/candidate.joblib",
+    "metrics_path": "artifacts/releases/rollback-demo-20261221-01/eval_metrics.json",
+    "quality_gate_report_path": "artifacts/releases/rollback-demo-20261221-01/quality_gate_report.json",
+    "lineage_path": "artifacts/releases/rollback-demo-20261221-01/run_manifest.json",
+    "model_sha256": "57d71cb38382bab7c4c794b67aa6556f125fd9497572a9e0c7ddfb3f7f4e2150",
+    "metrics_sha256": "a156e8e7308da45845f873d36ba26760141a50210583f98128febf42cb53438e",
+    "quality_gate_report_sha256": "8e3c43204fa43650885e0cfd7c984cd6c696e494626ad35bf810e2bfdba91a9d",
+    "lineage_sha256": "34086e2f267ecaeef7c203a562cc0bf2c9892f89b6cb1da26ecd4782ce8770cc",
+    "dataset_version": "cleaned_v1",
+    "eval_version": "eval_v1",
+    "holdout_metrics_path": "artifacts/releases/rollback-demo-20261221-01/holdout_metrics.json",
+    "holdout_metrics_sha256": "3adf1ab15a1c89240c18e89e2475561ba9065fded63286cd2b3cbfc61b5d3ebc",
+    "holdout": {
+        "version": "cleaned_holdout_v1",
+        "rows": 537,
+        "macro_f1": 0.759545,
+        "accuracy": 0.791434,
+        "leakage_check": "PASSED",
+        "model_sha256": "57d71cb38382bab7c4c794b67aa6556f125fd9497572a9e0c7ddfb3f7f4e2150",
+        "metrics_sha256": "3adf1ab15a1c89240c18e89e2475561ba9065fded63286cd2b3cbfc61b5d3ebc"
+    },
+    "git_commit": "cb8fa725528de102f2a2c2a778be58a8d7b81718",
+    "created_at_utc": "2026-12-21T18:25:31.522730+00:00"
+}

@@ -68,12 +68,17 @@ def validate_release(release_id: str) -> dict[str, Any]:
     if manifest.get("release_id") != release_id:
         raise ReleaseError("Идентификатор релиза не совпадает с манифестом.")
 
-    expected_path = (
-        f"artifacts/releases/{release_id}/candidate.joblib"
-    )
+    expected_paths = {
+        "model_path": f"artifacts/releases/{release_id}/candidate.joblib",
+        "metrics_path": f"artifacts/releases/{release_id}/eval_metrics.json",
+        "quality_gate_report_path": (
+            f"artifacts/releases/{release_id}/quality_gate_report.json"
+        ),
+    }
 
-    if manifest.get("model_path") != expected_path:
-        raise ReleaseError("Некорректный путь к модели релиза.")
+    for key, expected_path in expected_paths.items():
+        if manifest.get(key) != expected_path:
+            raise ReleaseError(f"Некорректный путь артефакта: {key}.")
 
     if manifest.get("quality_gate") != "PASSED":
         raise ReleaseError("Релиз не прошёл Quality Gate.")
@@ -96,12 +101,60 @@ def validate_release(release_id: str) -> dict[str, Any]:
         raise ReleaseError("Релиз не достиг требуемого Macro F1.")
 
     model_path = release_dir / "candidate.joblib"
+    metrics_path = release_dir / "eval_metrics.json"
+    report_path = release_dir / "quality_gate_report.json"
 
     if sha256_file(model_path) != manifest.get("model_sha256"):
         raise ReleaseError("SHA-256 модели релиза не совпадает.")
 
-    return manifest
+    if sha256_file(metrics_path) != manifest.get("metrics_sha256"):
+        raise ReleaseError("SHA-256 метрик релиза не совпадает.")
 
+    if (
+        sha256_file(report_path)
+        != manifest.get("quality_gate_report_sha256")
+    ):
+        raise ReleaseError("SHA-256 отчёта Quality Gate не совпадает.")
+
+    metrics = read_json(metrics_path)
+    report = read_json(report_path)
+
+    try:
+        metrics_f1 = metrics["models"]["candidate"]["macro_f1"]
+    except (KeyError, TypeError):
+        raise ReleaseError("В метриках отсутствует Macro F1 модели candidate.")
+
+    if (
+        not isinstance(metrics_f1, (int, float))
+        or isinstance(metrics_f1, bool)
+        or float(metrics_f1) != float(macro_f1)
+    ):
+        raise ReleaseError("Macro F1 в метриках не совпадает с манифестом.")
+
+    if report.get("decision") != "PASSED":
+        raise ReleaseError("Отчёт Quality Gate не подтверждает прохождение.")
+
+    if report.get("source_sha256") != manifest.get("metrics_sha256"):
+        raise ReleaseError("Отчёт Quality Gate относится к другим метрикам.")
+
+    report_metric = report.get("metric_value")
+    report_threshold = report.get("threshold")
+
+    if (
+        not isinstance(report_metric, (int, float))
+        or isinstance(report_metric, bool)
+        or float(report_metric) != float(macro_f1)
+    ):
+        raise ReleaseError("Macro F1 в отчёте не совпадает с манифестом.")
+
+    if (
+        not isinstance(report_threshold, (int, float))
+        or isinstance(report_threshold, bool)
+        or float(report_threshold) != float(threshold)
+    ):
+        raise ReleaseError("Порог в отчёте не совпадает с манифестом.")
+
+    return manifest
 
 def get_active_release() -> str | None:
     if not ACTIVE_RELEASE_PATH.is_file():

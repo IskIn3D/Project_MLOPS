@@ -21,13 +21,50 @@ def release_environment(tmp_path, monkeypatch):
         model = directory / "candidate.joblib"
         model.write_bytes(f"model-{release_id}".encode())
 
+        metrics = directory / "eval_metrics.json"
+        metrics.write_text(
+            json.dumps({
+                "models": {
+                    "candidate": {
+                        "macro_f1": macro_f1,
+                    }
+                }
+            }),
+            encoding="utf-8",
+        )
+
+        metrics_sha256 = hashlib.sha256(
+            metrics.read_bytes()
+        ).hexdigest()
+
+        report = directory / "quality_gate_report.json"
+        report.write_text(
+            json.dumps({
+                "decision": "PASSED",
+                "source_sha256": metrics_sha256,
+                "metric_value": macro_f1,
+                "threshold": 0.70,
+            }),
+            encoding="utf-8",
+        )
+
         manifest = {
             "release_id": release_id,
             "model_path": (
                 f"artifacts/releases/{release_id}/candidate.joblib"
             ),
+            "metrics_path": (
+                f"artifacts/releases/{release_id}/eval_metrics.json"
+            ),
+            "quality_gate_report_path": (
+                f"artifacts/releases/{release_id}/quality_gate_report.json"
+            ),
             "model_sha256": hashlib.sha256(
                 model.read_bytes()
+            ).hexdigest(),
+            "metrics_sha256": metrics_sha256,
+            "quality_gate_report_sha256": hashlib.sha256(
+                report.read_bytes()
             ).hexdigest(),
             "quality_gate": "PASSED",
             "threshold": 0.70,
@@ -127,3 +164,37 @@ def test_release_below_threshold_cannot_be_activated(release_environment):
 def test_invalid_release_id_is_rejected(release_environment):
     with pytest.raises(releases.ReleaseError, match="идентификатор"):
         releases.activate_release("../release-1")
+
+
+def test_corrupted_metrics_cannot_be_activated(release_environment):
+    release_environment("release-1")
+
+    metrics_path = (
+        releases.RELEASES_DIR
+        / "release-1"
+        / "eval_metrics.json"
+    )
+    metrics_path.write_text('{"corrupted": true}', encoding="utf-8")
+
+    with pytest.raises(releases.ReleaseError, match="SHA-256 метрик"):
+        releases.activate_release("release-1")
+
+
+def test_corrupted_quality_gate_report_cannot_be_activated(
+    release_environment,
+):
+    release_environment("release-1")
+
+    report_path = (
+        releases.RELEASES_DIR
+        / "release-1"
+        / "quality_gate_report.json"
+    )
+    report_path.write_text('{"decision": "BLOCKED"}', encoding="utf-8")
+
+    with pytest.raises(
+        releases.ReleaseError,
+        match="SHA-256 отчёта Quality Gate",
+    ):
+        releases.activate_release("release-1")
+        

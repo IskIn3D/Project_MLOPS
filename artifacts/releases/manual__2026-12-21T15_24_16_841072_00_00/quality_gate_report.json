@@ -1,0 +1,12 @@
+{
+    "model_name": "candidate_v1",
+    "metric_name": "macro_f1",
+    "metric_path": "models.candidate.macro_f1",
+    "metric_value": 0.739048,
+    "threshold": 0.7,
+    "comparison": ">=",
+    "decision": "PASSED",
+    "publish_allowed": true,
+    "source_file": "/opt/airflow/project/artifacts/airflow/runs/manual__2026-12-21T15_24_16_841072_00_00/results/eval_metrics.json",
+    "source_sha256": "a156e8e7308da45845f873d36ba26760141a50210583f98128febf42cb53438e"
+}

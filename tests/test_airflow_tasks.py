@@ -32,6 +32,27 @@ def _configure(monkeypatch, root: Path) -> None:
     monkeypatch.setattr(tasks, "TEST_DATA", root / "data/processed/test.csv")
     monkeypatch.setattr(tasks, "EVAL_DATA", root / "data/eval/eval_v1.csv")
 
+    monkeypatch.setattr(
+        tasks.release_management,
+        "RELEASES_DIR",
+        root / "artifacts/releases",
+    )
+    monkeypatch.setattr(
+        tasks.release_management,
+        "ACTIVE_RELEASE_PATH",
+        root / "artifacts/releases/active_release.json",
+    )
+    monkeypatch.setattr(
+        tasks.config,
+        "LINEAGE_PATH",
+        root / "artifacts/test_run_manifest.json",
+    )
+    monkeypatch.setattr(
+        tasks.config,
+        "HOLDOUT_METRICS_PATH",
+        root / "artifacts/test_holdout_metrics.json",
+    )
+
 
 
 def _make_publish_validation(
@@ -48,8 +69,17 @@ def _make_publish_validation(
     metrics_path = run_dir / "eval_metrics.json"
     metrics_path.write_text(
         json.dumps({
+            "quality_gate_config": {
+                "metric": "macro_f1",
+                "threshold": 0.70,
+            },
             "classes": ["Software"],
-            "models": {"candidate": {"macro_f1": 0.8}},
+            "models": {
+                "candidate": {
+                    "macro_f1": 0.8,
+                    "accuracy": 0.8,
+                }
+            },
         }),
         encoding="utf-8",
     )
@@ -57,26 +87,70 @@ def _make_publish_validation(
     model_hash = tasks._sha256(model_path)
     metrics_hash = tasks._sha256(metrics_path)
 
+    lineage_data = {
+        "manifest_version": "1.0",
+        "project": {
+            "name": "helpdesk-ticket-classifier",
+            "primary_metric": "macro_f1",
+            "quality_gate_threshold": 0.70,
+        },
+        "git": {"commit": "test-commit"},
+        "runtime": {
+            "python_version": "3.14.0",
+            "packages": {"scikit-learn": "test-version"},
+        },
+        "experiment": {
+            "models": {
+                "candidate": {"sha256": model_hash},
+            },
+            "metrics_file": {"sha256": metrics_hash},
+        },
+    }
+
     lineage_path = run_dir / "run_manifest.json"
     lineage_path.write_text(
         json.dumps({
-            "manifest_version": "1.0",
+            **lineage_data,
             "run_id": run_id,
             "release_id": tasks._slug(run_id),
-            "git": {
-                "commit": "test-commit",
-            },
-            "runtime": {
-                "python_version": "3.14.0",
-                "packages": {
-                    "scikit-learn": "test-version",
-                },
-            },
             "artifacts": {
                 "model_sha256": model_hash,
                 "metrics_sha256": metrics_hash,
             },
         }),
+        encoding="utf-8",
+    )
+
+    tasks.config.LINEAGE_PATH.write_text(
+        json.dumps(lineage_data),
+        encoding="utf-8",
+    )
+
+    holdout = {
+        "holdout_version": "test-holdout-v1",
+        "holdout_rows": 100,
+        "leakage_check": {
+            "status": "PASSED",
+            "holdout_train_normalized_text_overlap": 0,
+            "holdout_eval_normalized_text_overlap": 0,
+        },
+        "quality_gate": {
+            "metric": "macro_f1",
+            "threshold": 0.70,
+            "candidate_value": 0.82,
+            "status": "PASSED",
+        },
+        "models": {
+            "candidate": {
+                "macro_f1": 0.82,
+                "accuracy": 0.84,
+                "model_sha256": model_hash,
+            }
+        },
+    }
+
+    tasks.config.HOLDOUT_METRICS_PATH.write_text(
+        json.dumps(holdout),
         encoding="utf-8",
     )
 
@@ -88,6 +162,9 @@ def _make_publish_validation(
     report_path.write_text(
         json.dumps({
             "decision": "PASSED",
+            "publish_allowed": True,
+            "comparison": ">=",
+            "metric_name": "macro_f1",
             "source_sha256": metrics_hash,
             "metric_value": 0.8,
             "threshold": 0.70,
@@ -106,7 +183,6 @@ def _make_publish_validation(
         "metric_value": 0.8,
         "threshold": 0.70,
     }
-
 
 
 def test_prepare_checks_inputs_without_modifying_them(tmp_path, monkeypatch):
@@ -167,49 +243,99 @@ def test_publish_rejects_changed_model_after_validation(tmp_path, monkeypatch):
         tasks.publish("run-2", validation)
 
 
-def test_evaluate_uses_isolated_workspace_and_preserves_shared_artifacts(tmp_path, monkeypatch):
+def test_evaluate_reuses_approved_model_and_preserves_shared_artifacts(
+    tmp_path, monkeypatch
+):
     _configure(monkeypatch, tmp_path)
     _write_inputs(tmp_path)
-    (tmp_path / "pipeline").mkdir()
-    (tmp_path / "pipeline/train_models.py").write_text("# fake trainer", encoding="utf-8")
-    (tmp_path / "pipeline/quality_gate.py").write_text("# fake gate", encoding="utf-8")
-    shared_model = tmp_path / "artifacts/models/candidate.joblib"
-    shared_model.parent.mkdir(parents=True)
-    shared_model.write_bytes(b"shared-model-must-not-change")
-    shared_metrics = tmp_path / "artifacts/evaluation/eval_metrics.json"
-    shared_metrics.parent.mkdir(parents=True)
-    shared_metrics.write_text('{"keep": true}', encoding="utf-8")
-    shared_model_hash = tasks._sha256(shared_model)
-    shared_metrics_hash = tasks._sha256(shared_metrics)
 
-    tasks.prepare("manual__isolated")
+    artifacts = tmp_path / "artifacts"
+    model_path = artifacts / "models/candidate.joblib"
+    metrics_path = artifacts / "evaluation/eval_metrics.json"
+    holdout_path = (
+        artifacts / "holdout_evaluation/holdout_metrics.json"
+    )
+
+    model_path.parent.mkdir(parents=True)
+    metrics_path.parent.mkdir(parents=True)
+    holdout_path.parent.mkdir(parents=True)
+
+    model_path.write_bytes(b"approved-candidate-model")
+
+    train_hash = tasks._sha256(tasks.TRAIN_DATA)
+    test_hash = tasks._sha256(tasks.TEST_DATA)
+    eval_hash = tasks._sha256(tasks.EVAL_DATA)
+    model_hash = tasks._sha256(model_path)
+
+    metrics = {
+        "input_sha256": {
+            "train.csv": train_hash,
+            "eval_v1.csv": eval_hash,
+        },
+        "models": {
+            "candidate": {
+                "macro_f1": 0.739048,
+                "accuracy": 0.733333,
+            }
+        },
+    }
+    metrics_path.write_text(
+        json.dumps(metrics),
+        encoding="utf-8",
+    )
+
+    holdout = {
+        "input_sha256": {
+            "train.csv": train_hash,
+            "test.csv": test_hash,
+            "eval_v1.csv": eval_hash,
+        },
+        "leakage_check": {"status": "PASSED"},
+        "quality_gate": {
+            "metric": "macro_f1",
+            "threshold": 0.70,
+            "status": "PASSED",
+        },
+        "models": {
+            "candidate": {
+                "model_sha256": model_hash,
+            }
+        },
+    }
+    holdout_path.write_text(
+        json.dumps(holdout),
+        encoding="utf-8",
+    )
+
+    original_model_hash = tasks._sha256(model_path)
+    original_metrics_hash = tasks._sha256(metrics_path)
+
+    tasks.prepare("manual__approved")
 
     def fake_run(command, cwd, **kwargs):
-        if command[:3] == ["git", "rev-parse", "HEAD"]:
-            return type(
-                "Completed",
-                (),
-                {"returncode": 0, "stdout": "test-git-commit\n"},
-            )()
-        workspace = Path(cwd)
-        metrics_file = workspace / "artifacts/evaluation/eval_metrics.json"
-        model_file = workspace / "artifacts/models/candidate.joblib"
-        train_hash = tasks._sha256(workspace / "data/processed/train.csv")
-        eval_hash = tasks._sha256(workspace / "data/eval/eval_v1.csv")
-        model_file.write_bytes(b"run-specific-candidate")
-        metrics_file.write_text(json.dumps({
-            "input_sha256": {"train.csv": train_hash, "eval_v1.csv": eval_hash},
-            "models": {"candidate": {"macro_f1": 0.6, "accuracy": 0.6}},
-        }), encoding="utf-8")
-        return type("Completed", (), {"returncode": 2})()
+        assert command[:3] == ["git", "rev-parse", "HEAD"]
+        return type(
+            "Completed",
+            (),
+            {"returncode": 0, "stdout": "test-git-commit\n"},
+        )()
 
     monkeypatch.setattr(tasks.subprocess, "run", fake_run)
-    result = tasks.evaluate("manual__isolated")
+
+    result = tasks.evaluate("manual__approved")
+
     assert result["status"] == "EVALUATED"
-    assert result["macro_f1"] == 0.6
-    assert tasks._sha256(shared_model) == shared_model_hash
-    assert tasks._sha256(shared_metrics) == shared_metrics_hash
-    assert (tmp_path / result["model_path"]).read_bytes() == b"run-specific-candidate"
+    assert result["macro_f1"] == 0.739048
+    assert result["accuracy"] == 0.733333
+
+    copied_model = tmp_path / result["model_path"]
+    copied_metrics = tmp_path / result["metrics_path"]
+
+    assert copied_model.read_bytes() == b"approved-candidate-model"
+    assert json.loads(copied_metrics.read_text(encoding="utf-8")) == metrics
+
+    assert tasks._sha256(model_path) == original_model_hash
+    assert tasks._sha256(metrics_path) == original_metrics_hash
 
     lineage_path = (
         tasks.RUNS_DIR
@@ -217,11 +343,9 @@ def test_evaluate_uses_isolated_workspace_and_preserves_shared_artifacts(tmp_pat
         / "results"
         / "run_manifest.json"
     )
-    assert lineage_path.exists()
+    assert lineage_path.is_file()
 
     lineage = json.loads(lineage_path.read_text(encoding="utf-8"))
-    assert lineage["manifest_version"] == "1.0"
-    assert lineage["run_id"] == result["run_id"]
     assert lineage["git"]["commit"] == "test-git-commit"
     assert lineage["artifacts"]["model_sha256"] == result["model_sha256"]
     assert lineage["artifacts"]["metrics_sha256"] == result["metrics_sha256"]
@@ -248,6 +372,35 @@ def test_validate_records_blocked_decision_for_run_specific_metrics(tmp_path, mo
     assert result["status"] == "BLOCKED"
     assert result["metric_value"] == 0.6
     assert (tmp_path / result["report_path"]).is_file()
+
+
+def test_validate_rejects_changed_model_after_evaluate(tmp_path, monkeypatch):
+    _configure(monkeypatch, tmp_path)
+
+    metrics_path = (
+        tmp_path / "artifacts/airflow/runs/run-changed/results/eval_metrics.json"
+    )
+    metrics_path.parent.mkdir(parents=True)
+    metrics_path.write_text(
+        json.dumps({"models": {"candidate": {"macro_f1": 0.75}}}),
+        encoding="utf-8",
+    )
+
+    model_path = metrics_path.parent / "candidate.joblib"
+    model_path.write_bytes(b"original-model")
+
+    evaluation = {
+        "run_id": "run-changed",
+        "metrics_path": str(metrics_path.relative_to(tmp_path)),
+        "metrics_sha256": tasks._sha256(metrics_path),
+        "model_path": str(model_path.relative_to(tmp_path)),
+        "model_sha256": tasks._sha256(model_path),
+    }
+
+    model_path.write_bytes(b"changed-model")
+
+    with pytest.raises(RuntimeError, match="Модель отсутствует или изменилась"):
+        tasks.validate("run-changed", evaluation)
 
 
 def test_publish_rejects_corrupted_existing_release(tmp_path, monkeypatch):
@@ -278,7 +431,7 @@ def test_publish_rejects_existing_release_with_different_manifest(
     manifest["metrics_sha256"] = "e" * 64
     manifest_path.write_text(json.dumps(manifest), encoding="utf-8")
 
-    with pytest.raises(FileExistsError):
+    with pytest.raises(RuntimeError, match="повреждён"):
         tasks.publish("run-4", validation)
 
 
@@ -296,3 +449,71 @@ def test_publish_cleans_staging_after_failure(tmp_path, monkeypatch):
 
     staging_dirs = list(tasks.RELEASES_DIR.glob("*.staging"))
     assert staging_dirs == []
+
+
+
+def test_evaluate_rejects_model_not_matching_holdout(
+    tmp_path, monkeypatch
+):
+    _configure(monkeypatch, tmp_path)
+    _write_inputs(tmp_path)
+
+    artifacts = tmp_path / "artifacts"
+    model_path = artifacts / "models/candidate.joblib"
+    metrics_path = artifacts / "evaluation/eval_metrics.json"
+    holdout_path = (
+        artifacts / "holdout_evaluation/holdout_metrics.json"
+    )
+
+    model_path.parent.mkdir(parents=True)
+    metrics_path.parent.mkdir(parents=True)
+    holdout_path.parent.mkdir(parents=True)
+
+    model_path.write_bytes(b"changed-model")
+
+    train_hash = tasks._sha256(tasks.TRAIN_DATA)
+    test_hash = tasks._sha256(tasks.TEST_DATA)
+    eval_hash = tasks._sha256(tasks.EVAL_DATA)
+
+    metrics_path.write_text(
+        json.dumps({
+            "input_sha256": {
+                "train.csv": train_hash,
+                "eval_v1.csv": eval_hash,
+            },
+            "models": {
+                "candidate": {
+                    "macro_f1": 0.739048,
+                    "accuracy": 0.733333,
+                }
+            },
+        }),
+        encoding="utf-8",
+    )
+
+    holdout_path.write_text(
+        json.dumps({
+            "input_sha256": {
+                "train.csv": train_hash,
+                "test.csv": test_hash,
+                "eval_v1.csv": eval_hash,
+            },
+            "leakage_check": {"status": "PASSED"},
+            "quality_gate": {
+                "metric": "macro_f1",
+                "threshold": 0.70,
+                "status": "PASSED",
+            },
+            "models": {
+                "candidate": {
+                    "model_sha256": "0" * 64,
+                }
+            },
+        }),
+        encoding="utf-8",
+    )
+
+    tasks.prepare("manual__changed_model")
+
+    with pytest.raises(RuntimeError, match="SHA-256 модели"):
+        tasks.evaluate("manual__changed_model")

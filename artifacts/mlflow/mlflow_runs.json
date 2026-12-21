@@ -1,18 +1,24 @@
 {
   "experiment_name": "helpdesk_ticket_classification",
   "tracking_uri": "sqlite:///C:/Users/Yurikov/Desktop/Studing/MLOps/Project/mlflow.db",
-  "metrics_sha256": "664476ce4d065f9e160942c268674180995bc2b7af5d28bc6555fff3eaf36aeb",
-  "quality_gate_threshold": 0.75,
+  "metrics_sha256": "a156e8e7308da45845f873d36ba26760141a50210583f98128febf42cb53438e",
+  "quality_gate_threshold": 0.7,
   "results": {
     "baseline": {
-      "status": "SKIPPED",
-      "run_id": "2acb4fae50c646a3a858644d46d935ff",
-      "registered_model": "helpdesk_baseline"
+      "status": "CREATED",
+      "run_id": "dba52671e03f4593af85096f237ca51b",
+      "model_uri": "models:/m-ad0c98fd4f7048e098a6fed3912afec5",
+      "registered_model": "helpdesk_baseline",
+      "macro_f1": "0.275824",
+      "quality_gate": "BLOCKED"
     },
     "candidate": {
-      "status": "SKIPPED",
-      "run_id": "b7c3bffbca58496989f1378d5f6a84c4",
-      "registered_model": "helpdesk_candidate"
+      "status": "CREATED",
+      "run_id": "2d789a9fa6144295afbef4b6e2b250ba",
+      "model_uri": "models:/m-7a4a15c2dfc04151a7e7bf3189b31907",
+      "registered_model": "helpdesk_candidate",
+      "macro_f1": "0.739048",
+      "quality_gate": "PASSED"
     }
   }
 }

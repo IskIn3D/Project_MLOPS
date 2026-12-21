@@ -41,6 +41,8 @@ def release_environment(tmp_path, monkeypatch):
         report.write_text(
             json.dumps({
                 "decision": "PASSED",
+                "publish_allowed": True,
+                "comparison": ">=",
                 "source_sha256": metrics_sha256,
                 "metric_value": macro_f1,
                 "threshold": 0.70,
@@ -103,6 +105,123 @@ def release_environment(tmp_path, monkeypatch):
         )
 
     return create_release
+
+
+@pytest.fixture
+def source_artifacts(tmp_path, monkeypatch):
+    source_dir = tmp_path / "source"
+    source_dir.mkdir()
+
+    model_path = source_dir / "candidate.joblib"
+    model_path.write_bytes(b"test-model")
+
+    metrics_path = source_dir / "eval_metrics.json"
+    metrics_path.write_text(
+        json.dumps({
+            "quality_gate_config": {
+                "threshold": 0.70,
+                "metric": "macro_f1",
+            },
+            "models": {
+                "candidate": {
+                    "macro_f1": 0.80,
+                }
+            },
+            "dataset_version": "test_dataset",
+            "eval_version": "test_eval",
+        }),
+        encoding="utf-8",
+    )
+
+    model_hash = hashlib.sha256(model_path.read_bytes()).hexdigest()
+    metrics_hash = hashlib.sha256(metrics_path.read_bytes()).hexdigest()
+
+    holdout_path = source_dir / "holdout_metrics.json"
+    holdout_path.write_text(
+        json.dumps({
+            "holdout_version": "test_holdout",
+            "holdout_rows": 100,
+            "leakage_check": {
+                "holdout_train_normalized_text_overlap": 0,
+                "holdout_eval_normalized_text_overlap": 0,
+                "status": "PASSED",
+            },
+            "quality_gate": {
+                "metric": "macro_f1",
+                "threshold": 0.70,
+                "candidate_value": 0.82,
+                "status": "PASSED",
+            },
+            "models": {
+                "candidate": {
+                    "macro_f1": 0.82,
+                    "accuracy": 0.84,
+                    "model_sha256": model_hash,
+                },
+            },
+        }),
+        encoding="utf-8",
+    )
+
+    report_path = source_dir / "quality_gate_report.json"
+    report_path.write_text(
+        json.dumps({
+            "decision": "PASSED",
+            "publish_allowed": True,
+            "comparison": ">=",
+            "threshold": 0.70,
+            "metric_name": "macro_f1",
+            "metric_value": 0.80,
+            "source_sha256": metrics_hash,
+        }),
+        encoding="utf-8",
+    )
+
+    lineage_path = source_dir / "run_manifest.json"
+    lineage_path.write_text(
+        json.dumps({
+            "manifest_version": "1.0",
+            "project": {
+                "name": "helpdesk-ticket-classifier",
+                "primary_metric": "macro_f1",
+                "quality_gate_threshold": 0.70,
+            },
+            "git": {
+                "commit": "test-commit",
+            },
+            "runtime": {
+                "python_version": "3.14.3",
+                "packages": {
+                    "scikit-learn": "1.8.0",
+                },
+            },
+            "experiment": {
+                "models": {
+                    "candidate": {
+                        "sha256": model_hash,
+                    },
+                },
+                "metrics_file": {
+                    "sha256": metrics_hash,
+                },
+            },
+        }),
+        encoding="utf-8",
+    )
+
+    monkeypatch.setattr(releases.config, "HOLDOUT_METRICS_PATH", holdout_path)
+    monkeypatch.setattr(releases.config, "MODEL_PATH", model_path)
+    monkeypatch.setattr(releases.config, "METRICS_PATH", metrics_path)
+    monkeypatch.setattr(releases.config, "QUALITY_GATE_PATH", report_path)
+    monkeypatch.setattr(releases.config, "LINEAGE_PATH", lineage_path)
+
+    return {
+        "model": model_path,
+        "metrics": metrics_path,
+        "report": report_path,
+        "lineage": lineage_path,
+        "holdout": holdout_path,
+    }
 
 
 def test_activate_release(release_environment):
@@ -242,3 +361,133 @@ def test_corrupted_lineage_cannot_be_activated(release_environment):
         releases.activate_release(release_id)
 
     assert releases.get_active_release() is None
+
+
+def test_create_release_success(source_artifacts, tmp_path, monkeypatch):
+    release_dir = tmp_path / "releases"
+    monkeypatch.setattr(releases, "RELEASES_DIR", release_dir)
+
+    result = releases.create_release("release-test")
+
+    assert result["release_id"] == "release-test"
+    assert result["quality_gate"] == "PASSED"
+    assert result["threshold"] == 0.70
+    assert result["macro_f1"] == 0.80
+    assert result["status"] == "EXPERIMENTAL"
+
+    release_path = release_dir / "release-test"
+
+    assert (release_path / "candidate.joblib").is_file()
+    assert (release_path / "eval_metrics.json").is_file()
+    assert (release_path / "quality_gate_report.json").is_file()
+    assert (release_path / "run_manifest.json").is_file()
+    assert (release_path / "release_manifest.json").is_file()
+
+
+def test_create_release_rejects_blocked_publication(
+    source_artifacts,
+    tmp_path,
+    monkeypatch,
+):
+    monkeypatch.setattr(
+        releases,
+        "RELEASES_DIR",
+        tmp_path / "releases",
+    )
+
+    report_path = source_artifacts["report"]
+    report = json.loads(report_path.read_text(encoding="utf-8"))
+    report["publish_allowed"] = False
+    report_path.write_text(json.dumps(report), encoding="utf-8")
+
+    with pytest.raises(releases.ReleaseError, match="запрещена"):
+        releases.create_release("release-blocked")
+
+
+def test_create_release_rejects_low_macro_f1(
+    source_artifacts,
+    tmp_path,
+    monkeypatch,
+):
+    monkeypatch.setattr(
+        releases,
+        "RELEASES_DIR",
+        tmp_path / "releases",
+    )
+
+    metrics_path = source_artifacts["metrics"]
+    metrics = json.loads(metrics_path.read_text(encoding="utf-8"))
+    metrics["models"]["candidate"]["macro_f1"] = 0.60
+    metrics_path.write_text(json.dumps(metrics), encoding="utf-8")
+
+    with pytest.raises(releases.ReleaseError, match="не достигла"):
+        releases.create_release("release-low-score")
+
+
+def test_create_release_rejects_hash_mismatch(
+    source_artifacts,
+    tmp_path,
+    monkeypatch,
+):
+    monkeypatch.setattr(
+        releases,
+        "RELEASES_DIR",
+        tmp_path / "releases",
+    )
+
+    model_path = source_artifacts["model"]
+    model_path.write_bytes(b"modified-model")
+
+    with pytest.raises(releases.ReleaseError, match="lineage"):
+        releases.create_release("release-corrupted")
+
+
+def test_create_release_rejects_duplicate_id(
+    source_artifacts,
+    tmp_path,
+    monkeypatch,
+):
+    release_dir = tmp_path / "releases"
+    monkeypatch.setattr(releases, "RELEASES_DIR", release_dir)
+
+    releases.create_release("release-duplicate")
+
+    with pytest.raises(releases.ReleaseError, match="уже существует"):
+        releases.create_release("release-duplicate")
+
+def test_tampered_holdout_cannot_be_validated(
+    source_artifacts,
+    tmp_path,
+    monkeypatch,
+):
+    monkeypatch.setattr(
+        releases,
+        "RELEASES_DIR",
+        tmp_path / "releases",
+    )
+
+    releases.create_release("release-test")
+
+    holdout_path = (
+        tmp_path
+        / "releases"
+        / "release-test"
+        / "holdout_metrics.json"
+    )
+
+    holdout = json.loads(
+        holdout_path.read_text(encoding="utf-8")
+    )
+
+    holdout["models"]["candidate"]["accuracy"] = 0.99
+
+    holdout_path.write_text(
+        json.dumps(holdout, ensure_ascii=False, indent=4) + "\n",
+        encoding="utf-8",
+    )
+
+    with pytest.raises(
+        releases.ReleaseError,
+        match="SHA-256 holdout",
+    ):
+        releases.validate_release("release-test")

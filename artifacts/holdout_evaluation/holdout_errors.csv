@@ -181,164 +181,115 @@ baseline,10601,Adicionar usuário ao servidor[LOCATION]para o MarketingAdicionar
 baseline,11019,Instalar impressoraBoa tarde.  Gostaria de instalar em meu computador uma impressora.  Impressora RENA. [COMPANY]elo Enveloper imager 2.5.  É uma impressora para imprimir em pacotinhos de sementes.      Obrigado!,Hardware & Peripherals,Software,0.389904
 baseline,11410,Leaving Employee - [TICKET ID] - [NAME] (AMA. [LOCATION])Service Request: Leaving Employee     The user [NAME] (AMA. [LOCATION]) (Username: [USERNAME]) is going to leave [COMPANY] on Aug  9 2018 12:00AM.     The following IT services have to be canceled:  - Delete Windows account (Active Directory)  - Delete E-Mail account (Exchange)  - Return Hardware  - Return mobile device  - Delete[NAME]account  - Disable[LOCATION]access  - Disable Citrix access  - Disable file access  - Withdraw Adobe licenses     Requestor: Kleineheinrich. Constanze (AMA. [LOCATION])  Leaving date: Aug  9 2018 12:00AM  Comment:,Access & Permissions,General IT Support,0.772519
 baseline,14088,change email addressPlease change email address to [EMAIL] mailto:[EMAIL].,Software,General IT Support,0.793418
-candidate,128,[TICKET ID] - A Support Ticket was forwarded to your role  - Zugriff auf die Shared Mailbox [EMAIL],Software,General IT Support,0.600273
-candidate,353,[TICKET ID] - A Support Ticket was forwarded to your role  - Leaving Employee - [TICKET ID] - [NAME] (External. [LOCATION]),General IT Support,Software,0.383344
-candidate,456,[TICKET ID] - A Support Ticket was forwarded to your role  - Erstellung von generischen Email-Adressen für[LOCATION]Procurement,Software,General IT Support,0.495378
-candidate,468,[TICKET ID] - A Support Ticket was forwarded to your role  - Change of User and E-mail Address,Software,General IT Support,0.428341
-candidate,585,[TICKET ID] - A Support Ticket was forwarded to your role  - please create shared mailbox.,Software,General IT Support,0.753109
-candidate,587,[TICKET ID] - A Support Ticket was forwarded to your role  - Employee Management general/shared team mail box,Software,General IT Support,0.444261
-candidate,593,[TICKET ID] - A Support Ticket was forwarded to your role  - Nacharbeiten TCK85637 - File Access,Storage,Software,0.573456
-candidate,594,[TICKET ID] - A Support Ticket was forwarded to your role  - Remove attachements from E-Mails from external,Software,General IT Support,0.506021
-candidate,614,[TICKET ID] - A Support Ticket was forwarded to your role  - link for activating SaveNet  MobilePass App,General IT Support,Software,0.559613
-candidate,632,[TICKET ID] - A Support Ticket was forwarded to your role  - Shared email address request,Software,General IT Support,0.523758
-candidate,653,[TICKET ID] - A Support Ticket was forwarded to your role  - Zugriff auf Shared Mailbox,Software,General IT Support,0.526457
-candidate,672,[TICKET ID] - A Support Ticket was forwarded to your role  - Anpassung der shared Mailbox: [SERVER],Software,General IT Support,0.531588
-candidate,700,[TICKET ID] - A Support Ticket was forwarded to your role  - Einstellungsänderung für eMail-Adresse [EMAIL],Software,General IT Support,0.461804
-candidate,705,[TICKET ID] - New Support Ticket received  - Pushmail[LOCATION]Verify for authentification does not work -,Software,General IT Support,0.532578
-candidate,707,[TICKET ID] - New Support Ticket received  - Kein Zugriff: Shared Mailbox - [EMAIL] - Ref.[LOCATION]--> [TICKET ID],Software,General IT Support,0.634826
-candidate,722,[TICKET ID] - New Support Ticket received  - emails sent from GTC-TR mailbox appear in personal sent items instead GTC-TR sent items,Software,General IT Support,0.426601
-candidate,751,[TICKET ID] - A Support Ticket was forwarded to your role  - Zugriff auf shared Mailbox bitte löschen,Software,General IT Support,0.499195
-candidate,774,[TICKET ID] - Reminder of paused Support Ticket  - Initiated by [COMPANY][LOCATION]- Vulnerable Office on [ADDRESS]-[ADDRESS],General IT Support,Software,0.472427
-candidate,782,[TICKET ID] - New Support Ticket received  - espelhamento de usuario,Access & Permissions,Software,0.416406
-candidate,788,[TICKET ID] - A Support Ticket was forwarded to your role  - [NAME] AD account keeps getting disabled,Access & Permissions,Software,0.489537
-candidate,793,[TICKET ID] - A Support Ticket was forwarded to you  - Basis User - [USERNAME] - [NAME] ([COMPANY]. [LOCATION]),Access & Permissions,General IT Support,0.648094
-candidate,798,[TICKET ID] - A Support Ticket was forwarded to your role  - Problemas en scanner compartido,Hardware & Peripherals,Software,0.606865
-candidate,806,[TICKET ID] - New Support Ticket received  - 3rd Party Consultant Access Denied,Access & Permissions,General IT Support,0.384681
-candidate,807,[TICKET ID] - A Support Ticket was forwarded to you  - Security Tools Aktualisierung und Entfernung der Festplatten Verschlüsselung auf den Systemen [SERVER]. [SERVER] und [SERVER],General IT Support,Software,0.4192
-candidate,808,[TICKET ID] - New Support Ticket received  - Printer doesn`t work correctly,Hardware & Peripherals,General IT Support,0.365857
-candidate,811,[TICKET ID] - New Support Ticket received  - T18  update,Software,General IT Support,0.452182
-candidate,817,[TICKET ID] - A Support Ticket was forwarded to you  - Security Tools Aktualisierung und Entfernung der Festplatten Verschlüsselung auf den Systemen [SERVER],General IT Support,Software,0.448757
-candidate,822,[TICKET ID] - New Support Ticket received  - Habilitar Base Discovery,Software,General IT Support,0.385629
-candidate,823,[TICKET ID] - New Support Ticket received  - no puede imprimir,Hardware & Peripherals,Software,0.483206
-candidate,825,[TICKET ID] - New Support Ticket received  - cuenta bloqueada,Access & Permissions,General IT Support,0.463359
-candidate,828,[TICKET ID] - New Support Ticket received  - Certificado [NAME],Software,General IT Support,0.451495
-candidate,829,[PASSWORD] - New Support Ticket received  - password reset,Access & Permissions,General IT Support,0.319533
-candidate,830,[TICKET ID] - New Support Ticket received  - Setup BB on mobile phone.,General IT Support,Software,0.443871
-candidate,839,[TICKET ID] - New information received on closed ticket  - Atualizar o programa Receira BX,Software,General IT Support,0.439038
-candidate,845,[TICKET ID] - New Support Ticket received  - unlock my personal external[LOCATION]drive,Hardware & Peripherals,General IT Support,0.434702
-candidate,859,[TICKET ID] - New Support Ticket received  - My computer is not connecting to the network when it is out of the docking station.,Hardware & Peripherals,General IT Support,0.398099
-candidate,876,[TICKET ID] - New Support Ticket received  - Computer [NAME],Hardware & Peripherals,General IT Support,0.577622
-candidate,904,[TICKET ID] - New Support Ticket received  - missing folders on J drive,Storage,Software,0.413327
-candidate,906,[TICKET ID] - New Support Ticket received  - Configuração sistema,Software,General IT Support,0.402224
-candidate,917,[TICKET ID] - New Support Ticket received  - Instalación de impresora multifuncional Longavi,Hardware & Peripherals,Software,0.383757
-candidate,920,[TICKET ID] - New Support Ticket received  - reconfiguración de mi teléfono corporativo.,General IT Support,Software,0.395406
-candidate,922,[TICKET ID] - A Support Ticket was forwarded to your role  - Access to Bloomington Fileserver not possible from [LOCATION],General IT Support,Software,0.496366
-candidate,927,[TICKET ID] - New Support Ticket received  - Fuser error on [SERVER],Hardware & Peripherals,Software,0.634491
-candidate,936,[TICKET ID] - New Support Ticket received  - Can not delete a file in Access so I can update inventory,General IT Support,Software,0.362391
-candidate,938,[TICKET ID] - New Support Ticket received  - IPad Pro,General IT Support,Software,0.428435
-candidate,944,[TICKET ID] - New Support Ticket received  - New devices installed cant install apps,General IT Support,Software,0.400434
-candidate,951,[TICKET ID] - New Support Ticket received  - external e-mails not being received,Software,General IT Support,0.4728
-candidate,954,[TICKET ID] - New Support Ticket received  - Please give me permission on the J drive INS-ZR to delete files so that I can append queries in Access,Storage,Software,0.313404
-candidate,960,[TICKET ID] - New Support Ticket received  - instalacion de impresoras [SERVER] y 03,Hardware & Peripherals,Software,0.527185
-candidate,962,[TICKET ID] - New Support Ticket received  - Configuración perfil [NAME],Access & Permissions,General IT Support,0.576517
-candidate,965,[TICKET ID] - New Support Ticket received  - instalacion de impresora [SERVER],Hardware & Peripherals,Software,0.46149
-candidate,969,[TICKET ID] - New Support Ticket received  - Proxy Error,General IT Support,Software,0.435173
-candidate,970,[TICKET ID] - New Support Ticket received  - [NAME] MS Account Login failure,Access & Permissions,Software,0.476216
-candidate,975,[TICKET ID] - New Support Ticket received  - Printing error,Hardware & Peripherals,Software,0.454886
-candidate,979,[TICKET ID] - New Support Ticket received  - New account,Access & Permissions,General IT Support,0.47961
-candidate,993,[TICKET ID] - New Support Ticket received  - Install program and new printer drivers,Hardware & Peripherals,Software,0.347113
-candidate,994,[TICKET ID] - New Support Ticket received  - Imprersora Brother remolacha 01_ arroja error . en visor dice sustitui piezas y abajo dive tambor,Hardware & Peripherals,Software,0.403247
-candidate,995,[TICKET ID] - New Support Ticket received  - instalar impressora,Hardware & Peripherals,Software,0.364441
-candidate,1010,[TICKET ID] - New Support Ticket received  - [NAME]. [NAME] experiencing no Outlook. no Internet,Software,General IT Support,0.431813
-candidate,1013,[TICKET ID] - New Support Ticket received  - XFlow not displaying invoices  that I am trying to code,Software,General IT Support,0.436791
-candidate,1014,[TICKET ID] - New Support Ticket received  - Update names on the Shakopee Copier,Hardware & Peripherals,Software,0.398765
-candidate,1023,[TICKET ID] - New Support Ticket received  - New Email Address,Access & Permissions,General IT Support,0.63273
-candidate,1025,[TICKET ID] - New Support Ticket received  - Deactivate email address: [EMAIL],Access & Permissions,General IT Support,0.6382
-candidate,1028,[TICKET ID] - A Support Ticket was forwarded to your role  - Initiated by [COMPANY][LOCATION]- Vulnerable Google Chrome on [SERVER],General IT Support,Software,0.607598
-candidate,1030,[TICKET ID] - New Support Ticket received  - R Drive Permission,Storage,Software,0.393534
-candidate,1046,[TICKET ID] - A Support Ticket was forwarded to your role  - VM for Bank program,General IT Support,Software,0.614777
-candidate,1049,[TICKET ID] - A Support Ticket was forwarded to you  - Ingreso a J desde notebook,Storage,Software,0.387532
-candidate,1059,[TICKET ID] - New Support Ticket received  - Instalar scanner,Hardware & Peripherals,Software,0.497696
-candidate,1061,[TICKET ID] - New Support Ticket received  - Telefone está mudo,General IT Support,Software,0.47722
-candidate,1063,[TICKET ID] - Reminder of paused Support Ticket  - Initiated by [COMPANY][LOCATION]- Vulnerable[LOCATION]on [SERVER],General IT Support,Software,0.519309
-candidate,1080,[TICKET ID] - New Support Ticket received  - Problems with Outlook,Software,General IT Support,0.417507
-candidate,1082,[TICKET ID] - New Support Ticket received  - Bloqueio e cancelamento de usuário - [NAME] [NAME],Access & Permissions,General IT Support,0.290092
-candidate,1084,[TICKET ID] - New Support Ticket received  - Problema no Telefone,General IT Support,Software,0.437301
-candidate,1090,[TICKET ID] - New Support Ticket received  - Access to LVS,Storage,Software,0.365459
-candidate,1092,[TICKET ID] - A Support Ticket was forwarded to you  - Fones de Ouvido,General IT Support,Software,0.490615
-candidate,1094,[TICKET ID] - New Support Ticket received  - liberar meu acesso,Access & Permissions,General IT Support,0.379455
-candidate,1095,[TICKET ID] - New Support Ticket received  - Erro de Impressão,Hardware & Peripherals,Software,0.452033
-candidate,1113,[TICKET ID] - A Support Ticket was forwarded to you  - Initiated by [COMPANY][LOCATION]- Vulnerable Intel[LOCATION]on [SERVER],General IT Support,Software,0.463195
-candidate,1114,[TICKET ID] - A Support Ticket was forwarded to your role  - Initiated by [COMPANY][LOCATION]- Vulnerable Intel[LOCATION]on [SERVER],General IT Support,Software,0.519275
-candidate,1115,[TICKET ID] - Reminder of paused Support Ticket  - Initiated by [COMPANY][LOCATION]- Vulnerable Intel[LOCATION]on [SERVER],General IT Support,Software,0.557382
-candidate,1116,[TICKET ID] - New Support Ticket received  - instalação de aplicativos no celular,General IT Support,Software,0.474237
-candidate,1121,[TICKET ID] - New Support Ticket received  - Alteração de Aprovação,General IT Support,Software,0.460531
-candidate,1123,[TICKET ID] - New Support Ticket received  - Duplicação de tela,General IT Support,Software,0.485481
-candidate,1128,[TICKET ID] - New Support Ticket received  - Acesso na Pasta J:/REPOSITORIO e instalação do programa DANFEview,Storage,Software,0.422484
-candidate,1155,[TICKET ID] - New Support Ticket received  - Create user. corporate access and email account for new employee [USERNAME].[LOCATION]ID n° 13413,Access & Permissions,General IT Support,0.40517
-candidate,1156,[TICKET ID] - A Support Ticket was forwarded to you  - Impresoras mal funcionamiento,Hardware & Peripherals,Software,0.453612
-candidate,1168,[TICKET ID] - A Support Ticket was forwarded to you  - RES: Order Provisioned: #[TICKET ID] - Install request for Soares. [NAME],General IT Support,Software,0.3765
-candidate,1169,[TICKET ID] - A Support Ticket was forwarded to your role  - Initiated by [COMPANY][LOCATION]- Vulnerable Teamviewer on [SERVER],General IT Support,Software,0.597246
-candidate,1173,[TICKET ID] - A Support Ticket was forwarded to your role  - new phone,General IT Support,Software,0.519802
-candidate,1177,[TICKET ID] - New Support Ticket received  - usuario bloqueado,Access & Permissions,General IT Support,0.420409
-candidate,1184,[TICKET ID] - New Support Ticket received  - Update Rstudio,Software,General IT Support,0.411399
-candidate,1197,[TICKET ID] - New Support Ticket received  - trouble connecting to network printer,Hardware & Peripherals,Software,0.319844
-candidate,1199,[TICKET ID] - New Support Ticket received  - Liberar acesso,Access & Permissions,General IT Support,0.463271
-candidate,1201,[TICKET ID] - New Support Ticket received  - BitLocker lockout notice - [NAME],Software,General IT Support,0.438152
-candidate,1202,[TICKET ID] - A Support Ticket was forwarded to your role  - LH - [SERVER] OS Updates,General IT Support,Software,0.482204
-candidate,1209,[TICKET ID] - New Support Ticket received  - instalar impressora e acesso ao discoverer,Hardware & Peripherals,Software,0.427328
-candidate,1212,[TICKET ID] - A Support Ticket was forwarded to you  - Zugriff eMail Postfach,Software,General IT Support,0.442306
-candidate,1217,[TICKET ID] - New Support Ticket received  - Add member to [COMPANY] Leadership Team email distribution list,Software,General IT Support,0.512696
-candidate,1223,[TICKET ID] - New Support Ticket received  - Conference Call,Software,General IT Support,0.439128
-candidate,1232,[TICKET ID] - New Support Ticket received  - instalacion de impresora parral,Hardware & Peripherals,Software,0.4483
-candidate,1243,[TICKET ID] - New Support Ticket received  - Contacts are gone on iPhone 5,General IT Support,Software,0.439899
-candidate,1245,[TICKET ID] - New Support Ticket received  - Recuperar crapetas y archivos de computador,Storage,Software,0.417985
-candidate,1256,[TICKET ID] - A Support Ticket was forwarded to your role  -  Cambios de PC [NAME] y [NAME] oficina a Original,General IT Support,Software,0.531006
-candidate,1258,[TICKET ID] - New Support Ticket received  - Problemas para conectar a la red [COMPANY]ernal,General IT Support,Software,0.385417
-candidate,1262,[TICKET ID] - A Support Ticket was forwarded to your role  -[LOCATION]login request,Storage,Software,0.583273
-candidate,1265,[TICKET ID] - New Support Ticket received  - Cancelamento Usuário e Acessos [NAME],Access & Permissions,General IT Support,0.344449
-candidate,1269,[TICKET ID] - A Support Ticket was forwarded to you  - problem with[LOCATION]on new device [SERVER],General IT Support,Software,0.37714
-candidate,1275,[TICKET ID] - New Support Ticket received  - Install of scanner driver to potting room computer,Hardware & Peripherals,Software,0.354741
-candidate,1280,[TICKET ID] - New Support Ticket received  - scanning problems,Hardware & Peripherals,General IT Support,0.421959
-candidate,1295,[TICKET ID] - New Support Ticket received  - actualizar controlador de impresora,Hardware & Peripherals,Software,0.353828
-candidate,1303,[TICKET ID] - New Support Ticket received  - Cannot print to new copier in KIM,Hardware & Peripherals,Software,0.391975
-candidate,1309,[TICKET ID] - New Support Ticket received  - BD[LOCATION]Computer,Storage,General IT Support,0.577954
-candidate,1310,[TICKET ID] - New Support Ticket received  - Problemas con la impresora de etiquetas,Hardware & Peripherals,Software,0.4005
-candidate,1317,[TICKET ID] - A Support Ticket was forwarded to your role  - Acesso a pasta Z (Obers),Storage,Software,0.409609
-candidate,1318,[TICKET ID] - New Support Ticket received  - When connect through VPN. cannot access R: drive normally. only through IP,Storage,General IT Support,0.418994
-candidate,1323,[TICKET ID] - New Support Ticket received  - REINSTALACION DE ESCANER,Hardware & Peripherals,General IT Support,0.400944
-candidate,1332,[TICKET ID] - New Support Ticket received  - instalacion impresora parral,Hardware & Peripherals,Software,0.460282
-candidate,1360,[TICKET ID] - A Support Ticket was forwarded to your role  - Instalação Impressora,Hardware & Peripherals,Software,0.509527
-candidate,1364,[TICKET ID] - New Support Ticket received  - [NAME] verify for everything,Software,General IT Support,0.389159
-candidate,1365,[TICKET ID] - New Support Ticket received  - Install new printer in [NAME]s office,Hardware & Peripherals,Software,0.309623
-candidate,1379,[TICKET ID] - New Support Ticket received  - New installation of Blackberry work apps,General IT Support,Software,0.401626
-candidate,1399,[TICKET ID] - New Support Ticket received  - Cadastrar usuário + compra de equipamento -[LOCATION]13494 - [NAME],Access & Permissions,General IT Support,0.299389
-candidate,1400,[TICKET ID] - New Support Ticket received  - [NAME] não consegue acessar seu computador,Access & Permissions,General IT Support,0.417769
-candidate,1404,Acessos[LOCATION]para time TI [ADDRESS] America,Access & Permissions,General IT Support,0.38655
-candidate,1406,Check[LOCATION]for One Drive ([SERVER]-TEST),Access & Permissions,General IT Support,0.369744
-candidate,1412,Delete the system,Access & Permissions,General IT Support,0.351537
-candidate,1417,Missing[LOCATION]GPO for [LOCATION]/[ADDRESS],Access & Permissions,General IT Support,0.381598
-candidate,1419,Neuer Nutzer f�r Email User Gruppe,Software,General IT Support,0.498919
-candidate,1420,Please create new OU West,Access & Permissions,General IT Support,0.42384
-candidate,1423,SR272002 Marriage and changed name requested for: [NAME] ([COMPANY]; [NAME]),Access & Permissions,General IT Support,0.435744
-candidate,1430,[TICKET ID] - Configure Windows account and additional services for [NAME] ([COMPANY]; [LOCATION]) (Order Request ID [TICKET ID]),Access & Permissions,General IT Support,0.486863
-candidate,1432,Union Equipos al Dominio,Access & Permissions,Software,0.32339
-candidate,1434,User locked out,Access & Permissions,General IT Support,0.322429
-candidate,1441,[COMPANY]ify[LOCATION][SERVER],Access & Permissions,General IT Support,0.611137
-candidate,1442,new computer,Access & Permissions,General IT Support,0.505547
-candidate,1443,new folder at [SERVER],Storage,General IT Support,0.320153
-candidate,1447,usu�rio��bloqueado,Access & Permissions,Software,0.358223
-candidate,2118,VPN - [TICKET ID] - [NAME]. [NAME] ([COMPANY]. [LOCATION])Service Request:[LOCATION]    Grant access to[LOCATION]for the following user:  [USERNAME] [NAME]. [NAME] ([COMPANY]. [LOCATION])  (Username:  [USERNAME])     Token:   - Software Token    Desired date:  Oct  6 2018  5:00AM     Requestor: [NAME] ([COMPANY]. [LOCATION])     Comment:,General IT Support,Storage,0.416806
-candidate,2618,Basis User - [TICKET ID] - [NAME] ([COMPANY]. [LOCATION])Service Request: Basis User     Create Windows account for internal user  [NAME] ([COMPANY]. [LOCATION])     Firstname:  [NAME]  Lastname:  Nadj  Cost Center:  44265  Company:  [COMPANY] Seme YU D.O.O.  Department:  [COMPANY]_MA-[ADDRESS]  ZIP:  [ADDRESS]  City:  [ADDRESS]  Country:  [ADDRESS]  Office:       Important: Please set the EA10 to the following value: 13315 (leave blank. when empty)  Please create Exchange and Skype account.  The user needs at least the following access permissions:  Access to [SOFTWARE] ([SERVER])  Requestor:  [NAME] (EXTERNAL. [LOCATION])     Desired date:  Sep  3 2018 12:00AM     Additional information:  [LOCATION]Emloyee!  !!!! She also need mobile device accounts only - for A6 and iPad with [COMPANY] CRM. but this options are not existing in the Matrix shop!!!!,Access & Permissions,General IT Support,0.837905
-candidate,3772,[NAME] PC locked out[NAME] has been traveling for yield trial harvest.  He will be in [NAME] the 5th. 7 am local.        Please call him to reset his account?        [PHONE]    or [NAME] extension [PHONE],Software,General IT Support,0.372304
-candidate,4140,Cancelamento Usuário e Acessos [NAME]Por gentileza efetuar o cancelamento do usuário de [NAME].  Obrigada!,Access & Permissions,Software,0.272213
-candidate,4239,Excel sheet remains open even after being closedProtoplast_Exp_Plan_2018 says that I ([NAME]) have it open when I do not and prevents other people from editing the document.   Please fix this. Thanks.,Software,General IT Support,0.343159
-candidate,4280,The following system must be set to End Of Life in Nexthink:  [SERVER]  -Automated ticket creation-The following system must be set to End Of Life in Nexthink:  [SERVER],General IT Support,Software,0.343978
-candidate,4306,Basis User - [TICKET ID] -Service Request: Basis User     Create Windows account for internal user       Firstname:  [NAME]  Lastname:  [NAME]  Cost Center:  44251  Company:  [COMPANY]  Department:  [COMPANY]OP  Street:  [ADDRESS]  ZIP:  [ADDRESS]  City:  [ADDRESS]  Country:  [ADDRESS]  Office:       Important: Please set the EA10 to the following value: [EMAIL] (leave blank. when empty)  Please create Exchange and Skype account.  The user needs at least the following access permissions:  Access to [SOFTWARE] ([SERVER])  Requestor:  [NAME] ([COMPANY]. [LOCATION])     Desired date:  Sep 19 2018  7:00AM     Additional information:   Please setup[LOCATION]user starts today.  Old ticket [TICKET ID].,Access & Permissions,General IT Support,0.857723
-candidate,4468,Unable to obtain[LOCATION]QR code[NAME] is not able to get a QR code to set up the[LOCATION]Verify App on his phone. When he goes to his settings on the [COMPANY] Okta page. the Extra Verification simply says[LOCATION]Enabled but his mobile device need the QR code to activate. Please provide assistance.,Software,General IT Support,0.391662
-candidate,5316,Cancelamento Usuário e Acessos [NAME]. Por gentileza efetuar o cancelamento do usuário de [NAME].  Obrigada!,Access & Permissions,Software,0.272213
-candidate,5807,reserva[LOCATION]FAvor fazer uma reserva no[LOCATION]para o relogio de ponto. MAC:        [MAC_ADDRESS]     IP na realidade eu não sei. Ou é [IP_ADDRESS] ou [IP_ADDRESS],General IT Support,Software,0.331679
-candidate,5854,Abertura de PastaBom dia!      Por gentileza. criar uma pasta Relatório estoque dentro do Grupos J selecionar opção Laboratório e liberar o acesso para todos do ticket.,Storage,Software,0.307337
-candidate,5984,Cancelamento Usuário e Acessos [NAME]Por gentileza cancelar o usuário da [NAME] e criar o aliás no e-mail para [NAME] (segue anexo autorização).  Obrigada!,Access & Permissions,General IT Support,0.275587
-candidate,6336,Basis User - [TICKET ID] - [NAME] ([COMPANY] [LOCATION])Service Request: Basis User     Create Windows account for internal user  [NAME] ([COMPANY] [LOCATION])     Firstname:  [NAME]  Lastname:  [NAME]  Cost Center:  44251  Company:  [COMPANY] Inc.  Department:  [COMPANY]OP  Street:  [ADDRESS]  ZIP:  [ADDRESS]  City:  [ADDRESS]  Country:  [ADDRESS]  Office:       Important: Please set the EA10 to the following value: 13401 (leave blank. when empty)  Please create Exchange and Skype account.  The user needs at least the following access permissions:  Access to [SOFTWARE] ([SERVER])  Requestor:  [NAME] ([COMPANY]. [LOCATION])     Desired date:  Sep 25 2018  7:00AM     Additional information:   Please set primary email to be [EMAIL],Access & Permissions,General IT Support,0.864897
-candidate,6698,Light User - [USERNAME] -Service Request: Light User  Create Light user for      Firstname: [NAME]  Lastname: [NAME]  Cost Center: 47046  Company: [COMPANY] Consulting   Department: GIT-EST  [ADDRESS]  ZIP: [ADDRESS]  City: [ADDRESS]  Country: Germany  Office:      Important: Please set the EA10 to the following value: [EMAIL]  (leave blank. when empty)     Desired date: Sep  4 2018 12:00AM     Requestor: [NAME] ([COMPANY]. [LOCATION])     Additional information:  Bitte auf die Kostenstelle 44220 buchen.,Access & Permissions,General IT Support,0.749171
-candidate,8278,Adding a name to the Shakopee Employees Distribution List.Please add [NAME] to the Shakopee Employees Distribution List.,Software,General IT Support,0.309713
-candidate,8406,Basis User - [TICKET ID] - [NAME] ([COMPANY]. [LOCATION])Service Request: Basis User     Create Windows account for internal user  [USERNAME] [NAME] ([COMPANY]. [LOCATION])     Firstname:  [NAME]  Lastname:  [NAME]  Cost Center:  174440  Company:  [COMPANY] [ADDRESS] GmbH  Department:  [ADDRESS]  ZIP:  [ADDRESS]  City:  [ADDRESS]  Country:  Germany  Office:       Important: Please set the EA10 to the following value: 13306 (leave blank. when empty)  Please create Exchange and Skype account.  The user needs at least the following access permissions:  (RW) H:/%username%  (RO) J:/Auftrag  (RW) J:/Info  (RW) J:/Transfer  (RO) J:/Vorlagen  Access to [COMPANY] intranet  Access to [SOFTWARE] ([SERVER])  Requestor:  [NAME] ([COMPANY]. [LOCATION])     Desired date:  Sep  3 2018 12:00AM     Additional information:,Access & Permissions,General IT Support,0.868188
-candidate,8682,Basis User - [TICKET ID] - [NAME] ([COMPANY]. [LOCATION])Service Request: Basis User     Create Windows account for internal user  [NAME] ([COMPANY]. [LOCATION])     Firstname:  [NAME]  Lastname:  [NAME]  Cost Center:  22006  Company:  [COMPANY] SE  Department:  RD-[ADDRESS]  ZIP:  [ADDRESS]  City:  [ADDRESS]  Country:  [ADDRESS]  Office:       Important: Please set the EA10 to the following value: 13424 (leave blank. when empty)  Please create Exchange and Skype account.  The user needs at least the following access permissions:  (RW) H:/%username%  (RO) J:/Auftrag  (RW) J:/Info  (RW) J:/Transfer  (RO) J:/Vorlagen  Access to [COMPANY] intranet  Access to [SOFTWARE] ([SERVER])  Requestor:  [NAME] ([COMPANY]. [LOCATION])     Desired date:  Oct  5 2018 12:00AM     Additional information:,Access & Permissions,General IT Support,0.863125
-candidate,8825,Einrichtung des [COMPANY] Kalenders auf einem privaten NotebookEinrichtung des [COMPANY] Kalenders auf einem privaten Notebook  Verantwortliche Person: [NAME],Software,General IT Support,0.310412
-candidate,8978,shared folders access issue@BeaS. for Fernando. see email in the journal.  Thanks.  [NAME]  head of IT. SC-W,Software,General IT Support,0.36532
-candidate,8983,reserva DHCPPoderia fazer uma reserva no DHCP? [LOCATION][MAC_ADDRESS]  é uma impressora.,General IT Support,Hardware & Peripherals,0.284719
-candidate,10194,R Drive cannot rename or delete folder and missing data when copyingWhen navigating to R:/Research/18 Data/18APH/2018APH reading files by date  Once of the tasks is to copy the previous folder. and rename it to the next date. However After [NAME] copies the folder and tried to rename it she receives the following error and cannot rename the folder. She then tries to delete the copied folder and received the second error below. Other users do not have this issue. just [NAME].           [Image]  [Image],Storage,Software,0.382093
-candidate,10550,Setup [URL] emailHello [NAME].  Please setup the following users the same way that [NAME] was setup for [URL] emails.  Where the emails are delivered to the portal and the user can receive a notification via Flow.  See attached email for reference.  Please let me know if you have any questions.,Software,General IT Support,0.459041
-candidate,10601,Adicionar usuário ao servidor[LOCATION]para o MarketingAdicionar usuário ao servidor[LOCATION]para o Marketing,General IT Support,Software,0.320674
-candidate,14088,change email addressPlease change email address to [EMAIL] mailto:[EMAIL].,Software,General IT Support,0.57729
+candidate,128,[TICKET ID] - A Support Ticket was forwarded to your role  - Zugriff auf die Shared Mailbox [EMAIL],Software,General IT Support,0.570612
+candidate,348,conta de serviço o365Olá.  Gostaria de solicitar a criação de uma conta de serviço no O365 para que usassemos nas impressoras. para que elas façam o scan to email.  Aproveitando. pode acrescentar nesse ticket se precisa ser feito alguma alteração na impressora em si.  Como: servidro SMTP. servidor DNS. SSL. email usado. etc.,Software,Hardware & Peripherals,0.51307
+candidate,353,[TICKET ID] - A Support Ticket was forwarded to your role  - Leaving Employee - [TICKET ID] - [NAME] (External. [LOCATION]),General IT Support,Access & Permissions,0.479419
+candidate,456,[TICKET ID] - A Support Ticket was forwarded to your role  - Erstellung von generischen Email-Adressen für[LOCATION]Procurement,Software,General IT Support,0.455597
+candidate,457,[TICKET ID] - A Support Ticket was forwarded to your role  - Leaving Employee - [TICKET ID] - [NAME] ([COMPANY]. [LOCATION]),General IT Support,Access & Permissions,0.496991
+candidate,468,[TICKET ID] - A Support Ticket was forwarded to your role  - Change of User and E-mail Address,Software,General IT Support,0.392683
+candidate,585,[TICKET ID] - A Support Ticket was forwarded to your role  - please create shared mailbox.,Software,General IT Support,0.690386
+candidate,593,[TICKET ID] - A Support Ticket was forwarded to your role  - Nacharbeiten TCK85637 - File Access,Storage,Software,0.513379
+candidate,594,[TICKET ID] - A Support Ticket was forwarded to your role  - Remove attachements from E-Mails from external,Software,General IT Support,0.473581
+candidate,607,[TICKET ID] - A Support Ticket was forwarded to your role  - Leaving Employee - [TICKET ID] - [ADDRESS]. [NAME] ([COMPANY]. [LOCATION]),General IT Support,Access & Permissions,0.460604
+candidate,614,[TICKET ID] - A Support Ticket was forwarded to your role  - link for activating SaveNet  MobilePass App,General IT Support,Software,0.506486
+candidate,632,[TICKET ID] - A Support Ticket was forwarded to your role  - Shared email address request,Software,General IT Support,0.467544
+candidate,652,[TICKET ID] - A Support Ticket was forwarded to your role  - Nutzer zu bestehenden Shared Mailboxen hinzufügen,Software,General IT Support,0.469579
+candidate,653,[TICKET ID] - A Support Ticket was forwarded to your role  - Zugriff auf Shared Mailbox,Software,General IT Support,0.505208
+candidate,655,[TICKET ID] - A Support Ticket was forwarded to your role  - Kein Zugriff mehr auf [COMPANY] Intranet. (OKTA-APP nicht zugewiesen),Software,General IT Support,0.391525
+candidate,705,[TICKET ID] - New Support Ticket received  - Pushmail[LOCATION]Verify for authentification does not work -,Software,General IT Support,0.535796
+candidate,707,[TICKET ID] - New Support Ticket received  - Kein Zugriff: Shared Mailbox - [EMAIL] - Ref.[LOCATION]--> [TICKET ID],Software,General IT Support,0.696869
+candidate,751,[TICKET ID] - A Support Ticket was forwarded to your role  - Zugriff auf shared Mailbox bitte löschen,Software,General IT Support,0.445967
+candidate,774,[TICKET ID] - Reminder of paused Support Ticket  - Initiated by [COMPANY][LOCATION]- Vulnerable Office on [ADDRESS]-[ADDRESS],General IT Support,Software,0.466336
+candidate,782,[TICKET ID] - New Support Ticket received  - espelhamento de usuario,Access & Permissions,Software,0.392225
+candidate,793,[TICKET ID] - A Support Ticket was forwarded to you  - Basis User - [USERNAME] - [NAME] ([COMPANY]. [LOCATION]),Access & Permissions,General IT Support,0.475981
+candidate,798,[TICKET ID] - A Support Ticket was forwarded to your role  - Problemas en scanner compartido,Hardware & Peripherals,Software,0.468848
+candidate,806,[TICKET ID] - New Support Ticket received  - 3rd Party Consultant Access Denied,Access & Permissions,Software,0.338838
+candidate,807,[TICKET ID] - A Support Ticket was forwarded to you  - Security Tools Aktualisierung und Entfernung der Festplatten Verschlüsselung auf den Systemen [SERVER]. [SERVER] und [SERVER],General IT Support,Software,0.504415
+candidate,811,[TICKET ID] - New Support Ticket received  - T18  update,Software,General IT Support,0.47521
+candidate,813,[TICKET ID] - New Support Ticket received  - Erro no site da RFB,General IT Support,Software,0.397551
+candidate,817,[TICKET ID] - A Support Ticket was forwarded to you  - Security Tools Aktualisierung und Entfernung der Festplatten Verschlüsselung auf den Systemen [SERVER],General IT Support,Software,0.539754
+candidate,825,[TICKET ID] - New Support Ticket received  - cuenta bloqueada,Access & Permissions,General IT Support,0.333308
+candidate,845,[TICKET ID] - New Support Ticket received  - unlock my personal external[LOCATION]drive,Hardware & Peripherals,General IT Support,0.41791
+candidate,847,[TICKET ID] - New Support Ticket received  - Shakopee Employees Distribution List,Software,Access & Permissions,0.361126
+candidate,859,[TICKET ID] - New Support Ticket received  - My computer is not connecting to the network when it is out of the docking station.,Hardware & Peripherals,General IT Support,0.333034
+candidate,873,[TICKET ID] - New Support Ticket received  - User Ricard needs credentials in order to log into [NAME].,Software,Access & Permissions,0.47417
+candidate,876,[TICKET ID] - New Support Ticket received  - Computer [NAME],Hardware & Peripherals,General IT Support,0.546499
+candidate,922,[TICKET ID] - A Support Ticket was forwarded to your role  - Access to Bloomington Fileserver not possible from [LOCATION],General IT Support,Software,0.429856
+candidate,927,[TICKET ID] - New Support Ticket received  - Fuser error on [SERVER],Hardware & Peripherals,Software,0.572081
+candidate,936,[TICKET ID] - New Support Ticket received  - Can not delete a file in Access so I can update inventory,General IT Support,Software,0.337164
+candidate,938,[TICKET ID] - New Support Ticket received  - IPad Pro,General IT Support,Software,0.416797
+candidate,944,[TICKET ID] - New Support Ticket received  - New devices installed cant install apps,General IT Support,Software,0.572168
+candidate,950,[TICKET ID] - A Support Ticket was forwarded to you  - [NAME],Software,Access & Permissions,0.429157
+candidate,951,[TICKET ID] - New Support Ticket received  - external e-mails not being received,Software,General IT Support,0.505038
+candidate,952,[PASSWORD] - New Support Ticket received  - Forgotten iPhone Passcode,General IT Support,Access & Permissions,0.42194
+candidate,962,[TICKET ID] - New Support Ticket received  - Configuración perfil [NAME],Access & Permissions,General IT Support,0.531803
+candidate,969,[TICKET ID] - New Support Ticket received  - Proxy Error,General IT Support,Software,0.444396
+candidate,970,[TICKET ID] - New Support Ticket received  - [NAME] MS Account Login failure,Access & Permissions,Software,0.491965
+candidate,979,[TICKET ID] - New Support Ticket received  - New account,Access & Permissions,Software,0.286621
+candidate,1010,[TICKET ID] - New Support Ticket received  - [NAME]. [NAME] experiencing no Outlook. no Internet,Software,General IT Support,0.383928
+candidate,1014,[TICKET ID] - New Support Ticket received  - Update names on the Shakopee Copier,Hardware & Peripherals,Software,0.344993
+candidate,1023,[TICKET ID] - New Support Ticket received  - New Email Address,Access & Permissions,General IT Support,0.612207
+candidate,1025,[TICKET ID] - New Support Ticket received  - Deactivate email address: [EMAIL],Access & Permissions,General IT Support,0.665839
+candidate,1028,[TICKET ID] - A Support Ticket was forwarded to your role  - Initiated by [COMPANY][LOCATION]- Vulnerable Google Chrome on [SERVER],General IT Support,Software,0.688542
+candidate,1030,[TICKET ID] - New Support Ticket received  - R Drive Permission,Storage,Software,0.398623
+candidate,1046,[TICKET ID] - A Support Ticket was forwarded to your role  - VM for Bank program,General IT Support,Software,0.703231
+candidate,1049,[TICKET ID] - A Support Ticket was forwarded to you  - Ingreso a J desde notebook,Storage,Software,0.311044
+candidate,1063,[TICKET ID] - Reminder of paused Support Ticket  - Initiated by [COMPANY][LOCATION]- Vulnerable[LOCATION]on [SERVER],General IT Support,Software,0.524253
+candidate,1090,[TICKET ID] - New Support Ticket received  - Access to LVS,Storage,Software,0.325992
+candidate,1092,[TICKET ID] - A Support Ticket was forwarded to you  - Fones de Ouvido,General IT Support,Software,0.431352
+candidate,1094,[TICKET ID] - New Support Ticket received  - liberar meu acesso,Access & Permissions,Storage,0.305349
+candidate,1113,[TICKET ID] - A Support Ticket was forwarded to you  - Initiated by [COMPANY][LOCATION]- Vulnerable Intel[LOCATION]on [SERVER],General IT Support,Software,0.459119
+candidate,1114,[TICKET ID] - A Support Ticket was forwarded to your role  - Initiated by [COMPANY][LOCATION]- Vulnerable Intel[LOCATION]on [SERVER],General IT Support,Software,0.539741
+candidate,1115,[TICKET ID] - Reminder of paused Support Ticket  - Initiated by [COMPANY][LOCATION]- Vulnerable Intel[LOCATION]on [SERVER],General IT Support,Software,0.56681
+candidate,1116,[TICKET ID] - New Support Ticket received  - instalação de aplicativos no celular,General IT Support,Software,0.492188
+candidate,1121,[TICKET ID] - New Support Ticket received  - Alteração de Aprovação,General IT Support,Software,0.435192
+candidate,1123,[TICKET ID] - New Support Ticket received  - Duplicação de tela,General IT Support,Software,0.403095
+candidate,1128,[TICKET ID] - New Support Ticket received  - Acesso na Pasta J:/REPOSITORIO e instalação do programa DANFEview,Storage,Software,0.449814
+candidate,1156,[TICKET ID] - A Support Ticket was forwarded to you  - Impresoras mal funcionamiento,Hardware & Peripherals,Software,0.289869
+candidate,1163,[TICKET ID] - New Support Ticket received  - Não estou conseguindo acessar a internet no site do banco itau,General IT Support,Software,0.429545
+candidate,1168,[TICKET ID] - A Support Ticket was forwarded to you  - RES: Order Provisioned: #[TICKET ID] - Install request for Soares. [NAME],General IT Support,Software,0.432122
+candidate,1169,[TICKET ID] - A Support Ticket was forwarded to your role  - Initiated by [COMPANY][LOCATION]- Vulnerable Teamviewer on [SERVER],General IT Support,Software,0.684756
+candidate,1173,[TICKET ID] - A Support Ticket was forwarded to your role  - new phone,General IT Support,Software,0.556346
+candidate,1177,[TICKET ID] - New Support Ticket received  - usuario bloqueado,Access & Permissions,General IT Support,0.365452
+candidate,1183,[TICKET ID] - New Support Ticket received  - setup PC,General IT Support,Software,0.393206
+candidate,1199,[TICKET ID] - New Support Ticket received  - Liberar acesso,Access & Permissions,General IT Support,0.335549
+candidate,1201,[TICKET ID] - New Support Ticket received  - BitLocker lockout notice - [NAME],Software,Access & Permissions,0.347468
+candidate,1202,[TICKET ID] - A Support Ticket was forwarded to your role  - LH - [SERVER] OS Updates,General IT Support,Software,0.506559
+candidate,1212,[TICKET ID] - A Support Ticket was forwarded to you  - Zugriff eMail Postfach,Software,General IT Support,0.438566
+candidate,1215,[TICKET ID] - A Support Ticket was forwarded to you  - necesito acceso a las carpetas del email,Software,Storage,0.334715
+candidate,1217,[TICKET ID] - New Support Ticket received  - Add member to [COMPANY] Leadership Team email distribution list,Software,General IT Support,0.367611
+candidate,1243,[TICKET ID] - New Support Ticket received  - Contacts are gone on iPhone 5,General IT Support,Software,0.419557
+candidate,1245,[TICKET ID] - New Support Ticket received  - Recuperar crapetas y archivos de computador,Storage,General IT Support,0.32292
+candidate,1256,[TICKET ID] - A Support Ticket was forwarded to your role  -  Cambios de PC [NAME] y [NAME] oficina a Original,General IT Support,Software,0.474224
+candidate,1262,[TICKET ID] - A Support Ticket was forwarded to your role  -[LOCATION]login request,Storage,Software,0.604785
+candidate,1269,[TICKET ID] - A Support Ticket was forwarded to you  - problem with[LOCATION]on new device [SERVER],General IT Support,Access & Permissions,0.353935
+candidate,1309,[TICKET ID] - New Support Ticket received  - BD[LOCATION]Computer,Storage,General IT Support,0.637236
+candidate,1323,[TICKET ID] - New Support Ticket received  - REINSTALACION DE ESCANER,Hardware & Peripherals,Software,0.388954
+candidate,1379,[TICKET ID] - New Support Ticket received  - New installation of Blackberry work apps,General IT Support,Software,0.476252
+candidate,1400,[TICKET ID] - New Support Ticket received  - [NAME] não consegue acessar seu computador,Access & Permissions,General IT Support,0.397471
+candidate,1404,Acessos[LOCATION]para time TI [ADDRESS] America,Access & Permissions,General IT Support,0.315314
+candidate,1406,Check[LOCATION]for One Drive ([SERVER]-TEST),Access & Permissions,General IT Support,0.349436
+candidate,1412,Delete the system,Access & Permissions,Software,0.417472
+candidate,1417,Missing[LOCATION]GPO for [LOCATION]/[ADDRESS],Access & Permissions,General IT Support,0.313416
+candidate,1419,Neuer Nutzer f�r Email User Gruppe,Software,General IT Support,0.352232
+candidate,1430,[TICKET ID] - Configure Windows account and additional services for [NAME] ([COMPANY]; [LOCATION]) (Order Request ID [TICKET ID]),Access & Permissions,General IT Support,0.378418
+candidate,1432,Union Equipos al Dominio,Access & Permissions,Software,0.289658
+candidate,1441,[COMPANY]ify[LOCATION][SERVER],Access & Permissions,General IT Support,0.567807
+candidate,1442,new computer,Access & Permissions,General IT Support,0.468666
+candidate,2118,VPN - [TICKET ID] - [NAME]. [NAME] ([COMPANY]. [LOCATION])Service Request:[LOCATION]    Grant access to[LOCATION]for the following user:  [USERNAME] [NAME]. [NAME] ([COMPANY]. [LOCATION])  (Username:  [USERNAME])     Token:   - Software Token    Desired date:  Oct  6 2018  5:00AM     Requestor: [NAME] ([COMPANY]. [LOCATION])     Comment:,General IT Support,Storage,0.438498
+candidate,2618,Basis User - [TICKET ID] - [NAME] ([COMPANY]. [LOCATION])Service Request: Basis User     Create Windows account for internal user  [NAME] ([COMPANY]. [LOCATION])     Firstname:  [NAME]  Lastname:  Nadj  Cost Center:  44265  Company:  [COMPANY] Seme YU D.O.O.  Department:  [COMPANY]_MA-[ADDRESS]  ZIP:  [ADDRESS]  City:  [ADDRESS]  Country:  [ADDRESS]  Office:       Important: Please set the EA10 to the following value: 13315 (leave blank. when empty)  Please create Exchange and Skype account.  The user needs at least the following access permissions:  Access to [SOFTWARE] ([SERVER])  Requestor:  [NAME] (EXTERNAL. [LOCATION])     Desired date:  Sep  3 2018 12:00AM     Additional information:  [LOCATION]Emloyee!  !!!! She also need mobile device accounts only - for A6 and iPad with [COMPANY] CRM. but this options are not existing in the Matrix shop!!!!,Access & Permissions,General IT Support,0.688213
+candidate,3772,[NAME] PC locked out[NAME] has been traveling for yield trial harvest.  He will be in [NAME] the 5th. 7 am local.        Please call him to reset his account?        [PHONE]    or [NAME] extension [PHONE],Software,Access & Permissions,0.460922
+candidate,4280,The following system must be set to End Of Life in Nexthink:  [SERVER]  -Automated ticket creation-The following system must be set to End Of Life in Nexthink:  [SERVER],General IT Support,Software,0.417202
+candidate,4306,Basis User - [TICKET ID] -Service Request: Basis User     Create Windows account for internal user       Firstname:  [NAME]  Lastname:  [NAME]  Cost Center:  44251  Company:  [COMPANY]  Department:  [COMPANY]OP  Street:  [ADDRESS]  ZIP:  [ADDRESS]  City:  [ADDRESS]  Country:  [ADDRESS]  Office:       Important: Please set the EA10 to the following value: [EMAIL] (leave blank. when empty)  Please create Exchange and Skype account.  The user needs at least the following access permissions:  Access to [SOFTWARE] ([SERVER])  Requestor:  [NAME] ([COMPANY]. [LOCATION])     Desired date:  Sep 19 2018  7:00AM     Additional information:   Please setup[LOCATION]user starts today.  Old ticket [TICKET ID].,Access & Permissions,General IT Support,0.714147
+candidate,4468,Unable to obtain[LOCATION]QR code[NAME] is not able to get a QR code to set up the[LOCATION]Verify App on his phone. When he goes to his settings on the [COMPANY] Okta page. the Extra Verification simply says[LOCATION]Enabled but his mobile device need the QR code to activate. Please provide assistance.,Software,General IT Support,0.390436
+candidate,6196,reconfiguration of[LOCATION]serversHello Together.    some[LOCATION]server needs more working memory for properly running of applications.    Please upgrade the servers as follow:             [LOCATION]- APP05 -  32GB     [LOCATION]- APP03 -  16GB     [LOCATION]- APP04 -  16GB     [LOCATION]- APP01 -  16GB     [LOCATION]- APP02 -  16GB             The server APP01.02.03.04 needs access to shared folder  (there is already one shared folder on APP05. also to this folder).      We need local admin on APP01.02.03.05 (if the account doesn’t  already exist). too.  Thanks in Advance  [NAME],General IT Support,Storage,0.307113
+candidate,6336,Basis User - [TICKET ID] - [NAME] ([COMPANY] [LOCATION])Service Request: Basis User     Create Windows account for internal user  [NAME] ([COMPANY] [LOCATION])     Firstname:  [NAME]  Lastname:  [NAME]  Cost Center:  44251  Company:  [COMPANY] Inc.  Department:  [COMPANY]OP  Street:  [ADDRESS]  ZIP:  [ADDRESS]  City:  [ADDRESS]  Country:  [ADDRESS]  Office:       Important: Please set the EA10 to the following value: 13401 (leave blank. when empty)  Please create Exchange and Skype account.  The user needs at least the following access permissions:  Access to [SOFTWARE] ([SERVER])  Requestor:  [NAME] ([COMPANY]. [LOCATION])     Desired date:  Sep 25 2018  7:00AM     Additional information:   Please set primary email to be [EMAIL],Access & Permissions,General IT Support,0.764955
+candidate,6698,Light User - [USERNAME] -Service Request: Light User  Create Light user for      Firstname: [NAME]  Lastname: [NAME]  Cost Center: 47046  Company: [COMPANY] Consulting   Department: GIT-EST  [ADDRESS]  ZIP: [ADDRESS]  City: [ADDRESS]  Country: Germany  Office:      Important: Please set the EA10 to the following value: [EMAIL]  (leave blank. when empty)     Desired date: Sep  4 2018 12:00AM     Requestor: [NAME] ([COMPANY]. [LOCATION])     Additional information:  Bitte auf die Kostenstelle 44220 buchen.,Access & Permissions,General IT Support,0.467348
+candidate,8278,Adding a name to the Shakopee Employees Distribution List.Please add [NAME] to the Shakopee Employees Distribution List.,Software,Access & Permissions,0.690687
+candidate,8406,Basis User - [TICKET ID] - [NAME] ([COMPANY]. [LOCATION])Service Request: Basis User     Create Windows account for internal user  [USERNAME] [NAME] ([COMPANY]. [LOCATION])     Firstname:  [NAME]  Lastname:  [NAME]  Cost Center:  174440  Company:  [COMPANY] [ADDRESS] GmbH  Department:  [ADDRESS]  ZIP:  [ADDRESS]  City:  [ADDRESS]  Country:  Germany  Office:       Important: Please set the EA10 to the following value: 13306 (leave blank. when empty)  Please create Exchange and Skype account.  The user needs at least the following access permissions:  (RW) H:/%username%  (RO) J:/Auftrag  (RW) J:/Info  (RW) J:/Transfer  (RO) J:/Vorlagen  Access to [COMPANY] intranet  Access to [SOFTWARE] ([SERVER])  Requestor:  [NAME] ([COMPANY]. [LOCATION])     Desired date:  Sep  3 2018 12:00AM     Additional information:,Access & Permissions,General IT Support,0.714441
+candidate,8682,Basis User - [TICKET ID] - [NAME] ([COMPANY]. [LOCATION])Service Request: Basis User     Create Windows account for internal user  [NAME] ([COMPANY]. [LOCATION])     Firstname:  [NAME]  Lastname:  [NAME]  Cost Center:  22006  Company:  [COMPANY] SE  Department:  RD-[ADDRESS]  ZIP:  [ADDRESS]  City:  [ADDRESS]  Country:  [ADDRESS]  Office:       Important: Please set the EA10 to the following value: 13424 (leave blank. when empty)  Please create Exchange and Skype account.  The user needs at least the following access permissions:  (RW) H:/%username%  (RO) J:/Auftrag  (RW) J:/Info  (RW) J:/Transfer  (RO) J:/Vorlagen  Access to [COMPANY] intranet  Access to [SOFTWARE] ([SERVER])  Requestor:  [NAME] ([COMPANY]. [LOCATION])     Desired date:  Oct  5 2018 12:00AM     Additional information:,Access & Permissions,General IT Support,0.702426
+candidate,8978,shared folders access issue@BeaS. for Fernando. see email in the journal.  Thanks.  [NAME]  head of IT. SC-W,Software,Storage,0.246997
+candidate,8983,reserva DHCPPoderia fazer uma reserva no DHCP? [LOCATION][MAC_ADDRESS]  é uma impressora.,General IT Support,Hardware & Peripherals,0.543899
+candidate,10550,Setup [URL] emailHello [NAME].  Please setup the following users the same way that [NAME] was setup for [URL] emails.  Where the emails are delivered to the portal and the user can receive a notification via Flow.  See attached email for reference.  Please let me know if you have any questions.,Software,General IT Support,0.358544
+candidate,10601,Adicionar usuário ao servidor[LOCATION]para o MarketingAdicionar usuário ao servidor[LOCATION]para o Marketing,General IT Support,Access & Permissions,0.290978
+candidate,14088,change email addressPlease change email address to [EMAIL] mailto:[EMAIL].,Software,General IT Support,0.597104

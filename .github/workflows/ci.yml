@@ -1,0 +1,50 @@
+name: MLOps CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  tests-and-quality-gate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run tests
+        run: |
+          python -m pytest -q
+
+      - name: Run Quality Gate
+        run: |
+          python -m pipeline.quality_gate \
+            --metrics-file artifacts/evaluation/eval_metrics.json \
+            --metric-path models.candidate.macro_f1 \
+            --threshold 0.70 \
+            --model-name candidate \
+            --output ci_quality_gate_report.json
+
+      - name: Upload Quality Gate report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: quality-gate-report
+          path: ci_quality_gate_report.json
+          if-no-files-found: ignore

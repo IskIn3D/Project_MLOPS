@@ -21,6 +21,9 @@ from typing import Any
 
 import pandas as pd
 
+from app import config
+from pipeline import release_management
+
 ROOT = Path(__file__).resolve().parents[1]
 RUNS_DIR = ROOT / "artifacts/airflow/runs"
 REPORTS_DIR = ROOT / "artifacts/airflow/reports"
@@ -34,7 +37,7 @@ logger = logging.getLogger(__name__)
 
 
 def _slug(run_id: str) -> str:
-    value = re.sub(r"[^a-zA-Z0-9_.-]+", "_", run_id).strip("._")
+    value = re.sub(r"[^a-zA-Z0-9_-]+", "_", run_id).strip("_-")
     if not value:
         raise ValueError("Airflow run_id не может быть пустым.")
     return value[:120]
@@ -124,82 +127,111 @@ def prepare(run_id: str) -> dict[str, Any]:
 
 
 def evaluate(run_id: str) -> dict[str, Any]:
-    """Обучает модели в изолированной копии, не перезаписывая общие артефакты."""
+    """Проверяет и подготавливает уже обученную и проверенную модель."""
     run_dir = RUNS_DIR / _slug(run_id)
     prepare_manifest_path = run_dir / "prepare_manifest.json"
+
     if not prepare_manifest_path.is_file():
-        raise RuntimeError("Перед evaluate должна успешно завершиться задача prepare.")
+        raise RuntimeError(
+            "Перед evaluate должна успешно завершиться задача prepare."
+        )
+
     with prepare_manifest_path.open(encoding="utf-8") as stream:
         prepared = json.load(stream)
 
+    artifacts_dir = ROOT / "artifacts"
+    source_model = artifacts_dir / "models" / "candidate.joblib"
+    source_metrics = artifacts_dir / "evaluation" / "eval_metrics.json"
+    source_holdout = (
+        artifacts_dir / "holdout_evaluation" / "holdout_metrics.json"
+    )
+
+    for path in (source_model, source_metrics, source_holdout):
+        if not path.is_file():
+            raise FileNotFoundError(
+                f"Обязательный артефакт отсутствует: {path}"
+            )
+
+    # Проверяем, что исходные данные не изменились после prepare.
+    for name, path in (
+        ("train", TRAIN_DATA),
+        ("test", TEST_DATA),
+        ("eval", EVAL_DATA),
+    ):
+        if _sha256(path) != prepared["input_sha256"][name]:
+            raise RuntimeError(
+                f"SHA-256 {name}.csv изменился между prepare и evaluate."
+            )
+
+    with source_metrics.open(encoding="utf-8") as stream:
+        metrics = json.load(stream)
+
+    with source_holdout.open(encoding="utf-8") as stream:
+        holdout = json.load(stream)
+
+    # Проверяем, что метрики относятся к данным текущего запуска.
+    metrics_inputs = metrics.get("input_sha256", {})
+    if metrics_inputs.get("train.csv") != prepared["input_sha256"]["train"]:
+        raise RuntimeError("Метрики относятся к другой версии train.csv.")
+
+    if metrics_inputs.get("eval_v1.csv") != prepared["input_sha256"]["eval"]:
+        raise RuntimeError("Метрики относятся к другой версии eval_v1.csv.")
+
+    # Проверяем привязку независимой holdout-оценки к тем же данным.
+    holdout_inputs = holdout.get("input_sha256", {})
+    for filename, key in (
+        ("train.csv", "train"),
+        ("test.csv", "test"),
+        ("eval_v1.csv", "eval"),
+    ):
+        if holdout_inputs.get(filename) != prepared["input_sha256"][key]:
+            raise RuntimeError(
+                f"Holdout-оценка относится к другой версии {filename}."
+            )
+
+    if holdout.get("leakage_check", {}).get("status") != "PASSED":
+        raise RuntimeError("Holdout-проверка утечки данных не пройдена.")
+
+    holdout_gate = holdout.get("quality_gate", {})
+    if (
+        holdout_gate.get("status") != "PASSED"
+        or holdout_gate.get("metric") != "macro_f1"
+        or holdout_gate.get("threshold") != THRESHOLD
+    ):
+        raise RuntimeError("Независимый holdout Quality Gate не пройден.")
+
+    model_hash = _sha256(source_model)
+    holdout_model_hash = (
+        holdout.get("models", {})
+        .get("candidate", {})
+        .get("model_sha256")
+    )
+
+    if holdout_model_hash != model_hash:
+        raise RuntimeError(
+            "SHA-256 модели не совпадает с моделью независимой holdout-оценки."
+        )
+
+    candidate = metrics.get("models", {}).get("candidate")
+    if not isinstance(candidate, dict):
+        raise RuntimeError("В метриках отсутствуют результаты candidate.")
+
+    if not isinstance(candidate.get("macro_f1"), (int, float)):
+        raise RuntimeError("В метриках отсутствует корректный Macro F1.")
+
+    if not isinstance(candidate.get("accuracy"), (int, float)):
+        raise RuntimeError("В метриках отсутствует корректная accuracy.")
+
+    # Копируем проверенные артефакты в каталог конкретного запуска Airflow.
     results_dir = run_dir / "results"
+    results_dir.mkdir(parents=True, exist_ok=True)
+
     metrics_path = results_dir / "eval_metrics.json"
     model_path = results_dir / "candidate.joblib"
-    if metrics_path.is_file() and model_path.is_file():
-        with metrics_path.open(encoding="utf-8") as stream:
-            cached = json.load(stream)
 
-        if (
-            cached.get("input_sha256", {}).get("train.csv")
-            == prepared["input_sha256"]["train"]
-            and cached.get("input_sha256", {}).get("eval_v1.csv")
-            == prepared["input_sha256"]["eval"]
-        ):
-            _build_run_lineage(
-                run_id,
-                run_dir,
-                metrics_path,
-                model_path,
-            )
-            return _evaluation_result(
-                run_id,
-                run_dir,
-                cached,
-                metrics_path,
-                model_path,
-            )
+    shutil.copy2(source_metrics, metrics_path)
+    shutil.copy2(source_model, model_path)
 
-    workspace = run_dir / "workspace"
-    if workspace.exists():
-        shutil.rmtree(workspace)
-    (workspace / "pipeline").mkdir(parents=True)
-    (workspace / "data/processed").mkdir(parents=True)
-    (workspace / "data/eval").mkdir(parents=True)
-    (workspace / "artifacts/models").mkdir(parents=True)
-    (workspace / "artifacts/evaluation").mkdir(parents=True)
-    (workspace / "artifacts/quality_gate").mkdir(parents=True)
-
-    for filename in ("train_models.py", "quality_gate.py"):
-        shutil.copy2(ROOT / "pipeline" / filename, workspace / "pipeline" / filename)
-    shutil.copy2(TRAIN_DATA, workspace / "data/processed/train.csv")
-    shutil.copy2(EVAL_DATA, workspace / "data/eval/eval_v1.csv")
-
-    command = [sys.executable, str(workspace / "pipeline/train_models.py")]
-    logger.info("Запуск изолированного обучения: %s", command)
-    completed = subprocess.run(
-        command, cwd=workspace, text=True, encoding="utf-8", errors="replace", check=False
-    )
-    if completed.returncode not in (0, 2):
-        raise RuntimeError(f"Обучение завершилось с кодом {completed.returncode}.")
-
-    generated_metrics = workspace / "artifacts/evaluation/eval_metrics.json"
-    generated_model = workspace / "artifacts/models/candidate.joblib"
-    if not generated_metrics.is_file() or not generated_model.is_file():
-        raise FileNotFoundError("Обучение не создало метрики или candidate.joblib.")
-    with generated_metrics.open(encoding="utf-8") as stream:
-        metrics = json.load(stream)
-    if metrics.get("input_sha256", {}).get("train.csv") != prepared["input_sha256"]["train"]:
-        raise RuntimeError("SHA-256 train.csv изменился между prepare и evaluate.")
-    if metrics.get("input_sha256", {}).get("eval_v1.csv") != prepared["input_sha256"]["eval"]:
-        raise RuntimeError("SHA-256 eval_v1.csv изменился между prepare и evaluate.")
-
-    results_dir.mkdir(parents=True, exist_ok=True)
-    shutil.copy2(generated_metrics, metrics_path)
-    shutil.copy2(generated_model, model_path)
-    for filename in ("eval_predictions.csv", "error_analysis.csv"):
-        source = workspace / "artifacts/evaluation" / filename
-        if source.is_file():
-            shutil.copy2(source, results_dir / filename)
     _build_run_lineage(
         run_id,
         run_dir,
@@ -214,6 +246,7 @@ def evaluate(run_id: str) -> dict[str, Any]:
         metrics_path,
         model_path,
     )
+
 
 
 def _build_run_lineage(
@@ -292,6 +325,9 @@ def validate(run_id: str, evaluation: dict[str, Any]) -> dict[str, Any]:
     metrics_path = ROOT / evaluation["metrics_path"]
     if not metrics_path.is_file() or _sha256(metrics_path) != evaluation.get("metrics_sha256"):
         raise RuntimeError("Метрики отсутствуют или изменились после evaluate.")
+    model_path = ROOT / evaluation["model_path"]
+    if not model_path.is_file() or _sha256(model_path) != evaluation.get("model_sha256"):
+        raise RuntimeError("Модель отсутствует или изменилась после evaluate.")
     report_path = REPORTS_DIR / _slug(run_id) / "quality_gate_report.json"
     command = [
         sys.executable, str(ROOT / "pipeline/quality_gate.py"),
@@ -383,86 +419,68 @@ def publish(run_id: str, validation: dict[str, Any]) -> dict[str, Any]:
     ):
         raise RuntimeError("Lineage отсутствует, повреждён или не соответствует артефактам.")
 
+    with config.LINEAGE_PATH.open(encoding="utf-8") as stream:
+        release_lineage = json.load(stream)
+
+    release_lineage["run_id"] = run_id
+    release_lineage["release_id"] = _slug(run_id)
+    release_lineage["created_at_utc"] = datetime.now(timezone.utc).isoformat()
+    release_lineage["git"] = lineage["git"]
+    release_lineage["runtime"] = lineage["runtime"]
+    release_lineage["artifacts"] = {
+        "model_sha256": validation["model_sha256"],
+        "metrics_sha256": validation["metrics_sha256"],
+    }
+
+    release_lineage_path = (
+        RUNS_DIR / _slug(run_id) / "results" / "release_lineage.json"
+    )
+    _json_write_atomic(release_lineage_path, release_lineage)
+
     release_id = _slug(run_id)
     release_dir = RELEASES_DIR / release_id
-    manifest_path = release_dir / "release_manifest.json"
 
-    expected_paths = {
-        "model_path": f"artifacts/releases/{release_id}/candidate.joblib",
-        "metrics_path": f"artifacts/releases/{release_id}/eval_metrics.json",
-        "quality_gate_report_path": (
-            f"artifacts/releases/{release_id}/quality_gate_report.json"
-        ),
-        "lineage_path": f"artifacts/releases/{release_id}/run_manifest.json",
+    source_paths = {
+        "model": model_path,
+        "metrics": metrics_path,
+        "quality_gate": report_path,
+        "lineage": release_lineage_path,
+        "holdout": config.HOLDOUT_METRICS_PATH,
     }
 
     source_hashes = {
-        "model_sha256": validation["model_sha256"],
-        "metrics_sha256": validation["metrics_sha256"],
-        "quality_gate_report_sha256": _sha256(report_path),
-        "lineage_sha256": _sha256(lineage_path),
+        "model_sha256": _sha256(source_paths["model"]),
+        "metrics_sha256": _sha256(source_paths["metrics"]),
+        "quality_gate_report_sha256": _sha256(source_paths["quality_gate"]),
+        "holdout_metrics_sha256": _sha256(source_paths["holdout"]),
     }
 
-    if manifest_path.is_file():
-        with manifest_path.open(encoding="utf-8") as stream:
-            existing = json.load(stream)
+    # Повторная публикация: проверяем существующий релиз,
+    # не создавая второй экземпляр и не перезаписывая артефакты.
+    if release_dir.exists():
+        try:
+            existing = release_management.validate_release(release_id)
+        except Exception as exc:
+            raise RuntimeError(
+                f"Существующий релиз {release_id} повреждён или не прошёл проверку."
+            ) from exc
 
         if (
-            all(existing.get(key) == value for key, value in expected_paths.items())
-            and all(existing.get(key) == value for key, value in source_hashes.items())
+            all(existing.get(key) == value for key, value in source_hashes.items())
+            and existing.get("macro_f1") == float(validation["metric_value"])
+            and existing.get("threshold") == float(validation["threshold"])
         ):
-            for key, filename in (
-                ("model_sha256", "candidate.joblib"),
-                ("metrics_sha256", "eval_metrics.json"),
-                ("quality_gate_report_sha256", "quality_gate_report.json"),
-                ("lineage_sha256", "run_manifest.json"),
-            ):
-                artifact = release_dir / filename
-                if not artifact.is_file() or _sha256(artifact) != existing[key]:
-                    raise RuntimeError(
-                        f"Артефакт существующего релиза повреждён: {filename}"
-                    )
-
+            logger.info("Повторно использован проверенный релиз: %s", release_id)
             return existing
 
         raise FileExistsError(
-            f"Для {release_id} уже существует выпуск с другими контрольными суммами."
+            f"Релиз {release_id} уже существует с другими артефактами."
         )
 
-    RELEASES_DIR.mkdir(parents=True, exist_ok=True)
-    staging = RELEASES_DIR / f".{release_id}.staging"
+    manifest = release_management.create_release(
+        release_id=release_id,
+        source_paths=source_paths,
+    )
 
-    if staging.exists():
-        shutil.rmtree(staging)
-
-    staging.mkdir()
-
-    try:
-        shutil.copy2(model_path, staging / "candidate.joblib")
-        shutil.copy2(metrics_path, staging / "eval_metrics.json")
-        shutil.copy2(report_path, staging / "quality_gate_report.json")
-        shutil.copy2(lineage_path, staging / "run_manifest.json")
-
-        manifest = {
-            "release_id": release_id,
-            "run_id": run_id,
-            "created_at_utc": datetime.now(timezone.utc).isoformat(),
-            "model": "candidate",
-            **expected_paths,
-            **source_hashes,
-            "macro_f1": validation["metric_value"],
-            "quality_gate": "PASSED",
-            "threshold": validation["threshold"],
-            "release_status": "VALIDATED_EXPERIMENTAL",
-        }
-
-        _json_write_atomic(staging / "release_manifest.json", manifest)
-        os.replace(staging, release_dir)
-
-    except Exception:
-        if staging.exists():
-            shutil.rmtree(staging)
-        raise
-
-    logger.info("Создан экспериментальный выпуск: %s", release_dir)
+    logger.info("Создан экспериментальный релиз: %s", release_id)
     return manifest

@@ -15,6 +15,8 @@ RUN pip install --no-cache-dir -r requirements-api.txt \
     && chown -R appuser:appuser /app
 
 COPY --chown=appuser:appuser app/ ./app/
+COPY --chown=appuser:appuser pipeline/ ./pipeline/
+COPY --chown=appuser:appuser monitoring/ ./monitoring/
 
 COPY --chown=appuser:appuser \
     artifacts/models/candidate.joblib \

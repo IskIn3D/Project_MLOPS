@@ -13,6 +13,10 @@ QUALITY_GATE_PATH = (
 )
 LINEAGE_PATH = ROOT_DIR / "artifacts" / "lineage" / "run_manifest.json"
 
+HOLDOUT_METRICS_PATH = (
+    ROOT_DIR / "artifacts" / "holdout_evaluation" / "holdout_metrics.json"
+)
+
 EXPECTED_QUALITY_GATE_THRESHOLD = 0.70
 
 APP_NAME = "Helpdesk Ticket Classifier API"

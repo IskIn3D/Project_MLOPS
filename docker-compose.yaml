@@ -13,12 +13,21 @@ x-airflow-common: &airflow-common
     AIRFLOW__CORE__DAGS_FOLDER: /opt/airflow/dags
     AIRFLOW__SCHEDULER__ENABLE_HEALTH_CHECK: "True"
     AIRFLOW__CORE__EXECUTION_API_SERVER_URL: "http://airflow-apiserver:8080/execution/"
+    GIT_CONFIG_COUNT: "1"
+    GIT_CONFIG_KEY_0: safe.directory
+    GIT_CONFIG_VALUE_0: /opt/airflow/project
 
   volumes:
     - ./dags:/opt/airflow/dags:ro
+    - ./app:/opt/airflow/project/app:ro
+    - ./.git:/opt/airflow/project/.git:ro
     - ./pipeline:/opt/airflow/project/pipeline:ro
     - ./data/processed:/opt/airflow/project/data/processed:ro
     - ./data/eval:/opt/airflow/project/data/eval:ro
+    - ./artifacts/models:/opt/airflow/project/artifacts/models:ro
+    - ./artifacts/evaluation:/opt/airflow/project/artifacts/evaluation:ro
+    - ./artifacts/holdout_evaluation:/opt/airflow/project/artifacts/holdout_evaluation:ro
+    - ./artifacts/lineage:/opt/airflow/project/artifacts/lineage:ro
     - ./artifacts/airflow:/opt/airflow/project/artifacts/airflow
     - ./artifacts/releases:/opt/airflow/project/artifacts/releases
     - airflow_logs:/opt/airflow/logs
@@ -57,6 +66,7 @@ services:
       MONITORING_ENV: production
     volumes:
       - ./artifacts/monitoring:/app/artifacts/monitoring
+      - ./artifacts/releases:/app/artifacts/releases:ro
     restart: unless-stopped
 
   airflow-init:

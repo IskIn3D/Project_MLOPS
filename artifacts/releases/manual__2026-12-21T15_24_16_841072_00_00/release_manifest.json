@@ -1,0 +1,31 @@
+{
+    "release_id": "manual__2026-12-21T15_24_16_841072_00_00",
+    "status": "EXPERIMENTAL",
+    "quality_gate": "PASSED",
+    "threshold": 0.7,
+    "macro_f1": 0.739048,
+    "model_name": "candidate",
+    "model_path": "artifacts/releases/manual__2026-12-21T15_24_16_841072_00_00/candidate.joblib",
+    "metrics_path": "artifacts/releases/manual__2026-12-21T15_24_16_841072_00_00/eval_metrics.json",
+    "quality_gate_report_path": "artifacts/releases/manual__2026-12-21T15_24_16_841072_00_00/quality_gate_report.json",
+    "lineage_path": "artifacts/releases/manual__2026-12-21T15_24_16_841072_00_00/run_manifest.json",
+    "model_sha256": "57d71cb38382bab7c4c794b67aa6556f125fd9497572a9e0c7ddfb3f7f4e2150",
+    "metrics_sha256": "a156e8e7308da45845f873d36ba26760141a50210583f98128febf42cb53438e",
+    "quality_gate_report_sha256": "aa9404ceee94a6b8cf6802c507820411e4359b87520f98e24c9ea0a25c1522c7",
+    "lineage_sha256": "83a2f878016728156305847d44eca4c6b4e5266c515ab6a129953121a60d9b0d",
+    "dataset_version": "cleaned_v1",
+    "eval_version": "eval_v1",
+    "holdout_metrics_path": "artifacts/releases/manual__2026-12-21T15_24_16_841072_00_00/holdout_metrics.json",
+    "holdout_metrics_sha256": "3adf1ab15a1c89240c18e89e2475561ba9065fded63286cd2b3cbfc61b5d3ebc",
+    "holdout": {
+        "version": "cleaned_holdout_v1",
+        "rows": 537,
+        "macro_f1": 0.759545,
+        "accuracy": 0.791434,
+        "leakage_check": "PASSED",
+        "model_sha256": "57d71cb38382bab7c4c794b67aa6556f125fd9497572a9e0c7ddfb3f7f4e2150",
+        "metrics_sha256": "3adf1ab15a1c89240c18e89e2475561ba9065fded63286cd2b3cbfc61b5d3ebc"
+    },
+    "git_commit": "cb8fa725528de102f2a2c2a778be58a8d7b81718",
+    "created_at_utc": "2026-12-21T15:24:33.647324+00:00"
+}

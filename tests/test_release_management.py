@@ -48,6 +48,26 @@ def release_environment(tmp_path, monkeypatch):
             encoding="utf-8",
         )
 
+        lineage = directory / "run_manifest.json"
+        lineage.write_text(
+            json.dumps({
+                "manifest_version": "1.0",
+                "release_id": release_id,
+                "git": {"commit": "test-commit"},
+                "runtime": {
+                    "python_version": "test",
+                    "packages": {"scikit-learn": "test"},
+                },
+                "artifacts": {
+                    "model_sha256": hashlib.sha256(
+                        model.read_bytes()
+                    ).hexdigest(),
+                    "metrics_sha256": metrics_sha256,
+                },
+            }),
+            encoding="utf-8",
+        )
+
         manifest = {
             "release_id": release_id,
             "model_path": (
@@ -69,6 +89,12 @@ def release_environment(tmp_path, monkeypatch):
             "quality_gate": "PASSED",
             "threshold": 0.70,
             "macro_f1": macro_f1,
+            "lineage_path": (
+                f"artifacts/releases/{release_id}/run_manifest.json"
+            ),
+            "lineage_sha256": hashlib.sha256(
+                lineage.read_bytes()
+            ).hexdigest(),
         }
 
         (directory / "release_manifest.json").write_text(
@@ -197,4 +223,22 @@ def test_corrupted_quality_gate_report_cannot_be_activated(
         match="SHA-256 отчёта Quality Gate",
     ):
         releases.activate_release("release-1")
-        
+
+def test_corrupted_lineage_cannot_be_activated(release_environment):
+    release_id = "release-lineage-corrupted"
+    release_environment(release_id)
+
+    lineage_path = (
+        releases.RELEASES_DIR
+        / release_id
+        / "run_manifest.json"
+    )
+    lineage_path.write_text(
+        '{"corrupted": true}',
+        encoding="utf-8",
+    )
+
+    with pytest.raises(releases.ReleaseError):
+        releases.activate_release(release_id)
+
+    assert releases.get_active_release() is None

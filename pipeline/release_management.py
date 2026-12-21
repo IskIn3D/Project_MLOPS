@@ -74,6 +74,9 @@ def validate_release(release_id: str) -> dict[str, Any]:
         "quality_gate_report_path": (
             f"artifacts/releases/{release_id}/quality_gate_report.json"
         ),
+        "lineage_path": (
+            f"artifacts/releases/{release_id}/run_manifest.json"
+        ),
     }
 
     for key, expected_path in expected_paths.items():
@@ -115,6 +118,47 @@ def validate_release(release_id: str) -> dict[str, Any]:
         != manifest.get("quality_gate_report_sha256")
     ):
         raise ReleaseError("SHA-256 отчёта Quality Gate не совпадает.")
+
+    lineage_path = release_dir / "run_manifest.json"
+
+    if sha256_file(lineage_path) != manifest.get("lineage_sha256"):
+        raise ReleaseError("SHA-256 lineage релиза не совпадает.")
+
+    lineage = read_json(lineage_path)
+
+    if lineage.get("manifest_version") != "1.0":
+        raise ReleaseError("Некорректная версия lineage.")
+
+    if lineage.get("release_id") != release_id:
+        raise ReleaseError("Идентификатор lineage не совпадает с релизом.")
+
+    git_info = lineage.get("git")
+    runtime_info = lineage.get("runtime")
+    artifacts_info = lineage.get("artifacts")
+
+    if not isinstance(git_info, dict) or not git_info.get("commit"):
+        raise ReleaseError("В lineage отсутствует Git commit.")
+
+    if (
+        not isinstance(runtime_info, dict)
+        or not runtime_info.get("python_version")
+    ):
+        raise ReleaseError("В lineage отсутствует информация о Python.")
+
+    if (
+        not isinstance(runtime_info.get("packages"), dict)
+        or not runtime_info["packages"].get("scikit-learn")
+    ):
+        raise ReleaseError("В lineage отсутствует версия scikit-learn.")
+
+    if not isinstance(artifacts_info, dict):
+        raise ReleaseError("В lineage отсутствуют сведения об артефактах.")
+
+    if artifacts_info.get("model_sha256") != manifest.get("model_sha256"):
+        raise ReleaseError("SHA-256 модели в lineage не совпадает.")
+
+    if artifacts_info.get("metrics_sha256") != manifest.get("metrics_sha256"):
+        raise ReleaseError("SHA-256 метрик в lineage не совпадает.")
 
     metrics = read_json(metrics_path)
     report = read_json(report_path)

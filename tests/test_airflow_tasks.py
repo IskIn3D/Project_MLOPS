@@ -54,7 +54,31 @@ def _make_publish_validation(
         encoding="utf-8",
     )
 
+    model_hash = tasks._sha256(model_path)
     metrics_hash = tasks._sha256(metrics_path)
+
+    lineage_path = run_dir / "run_manifest.json"
+    lineage_path.write_text(
+        json.dumps({
+            "manifest_version": "1.0",
+            "run_id": run_id,
+            "release_id": tasks._slug(run_id),
+            "git": {
+                "commit": "test-commit",
+            },
+            "runtime": {
+                "python_version": "3.14.0",
+                "packages": {
+                    "scikit-learn": "test-version",
+                },
+            },
+            "artifacts": {
+                "model_sha256": model_hash,
+                "metrics_sha256": metrics_hash,
+            },
+        }),
+        encoding="utf-8",
+    )
 
     report_path = (
         root / "artifacts/airflow/reports" / run_id
@@ -75,7 +99,7 @@ def _make_publish_validation(
         "run_id": run_id,
         "status": "PASSED",
         "model_path": str(model_path.relative_to(root)),
-        "model_sha256": tasks._sha256(model_path),
+        "model_sha256": model_hash,
         "metrics_path": str(metrics_path.relative_to(root)),
         "metrics_sha256": metrics_hash,
         "report_path": str(report_path.relative_to(root)),
@@ -161,6 +185,12 @@ def test_evaluate_uses_isolated_workspace_and_preserves_shared_artifacts(tmp_pat
     tasks.prepare("manual__isolated")
 
     def fake_run(command, cwd, **kwargs):
+        if command[:3] == ["git", "rev-parse", "HEAD"]:
+            return type(
+                "Completed",
+                (),
+                {"returncode": 0, "stdout": "test-git-commit\n"},
+            )()
         workspace = Path(cwd)
         metrics_file = workspace / "artifacts/evaluation/eval_metrics.json"
         model_file = workspace / "artifacts/models/candidate.joblib"
@@ -180,6 +210,21 @@ def test_evaluate_uses_isolated_workspace_and_preserves_shared_artifacts(tmp_pat
     assert tasks._sha256(shared_model) == shared_model_hash
     assert tasks._sha256(shared_metrics) == shared_metrics_hash
     assert (tmp_path / result["model_path"]).read_bytes() == b"run-specific-candidate"
+
+    lineage_path = (
+        tasks.RUNS_DIR
+        / result["run_id"]
+        / "results"
+        / "run_manifest.json"
+    )
+    assert lineage_path.exists()
+
+    lineage = json.loads(lineage_path.read_text(encoding="utf-8"))
+    assert lineage["manifest_version"] == "1.0"
+    assert lineage["run_id"] == result["run_id"]
+    assert lineage["git"]["commit"] == "test-git-commit"
+    assert lineage["artifacts"]["model_sha256"] == result["model_sha256"]
+    assert lineage["artifacts"]["metrics_sha256"] == result["metrics_sha256"]
 
 
 def test_validate_records_blocked_decision_for_run_specific_metrics(tmp_path, monkeypatch):

@@ -138,8 +138,26 @@ def evaluate(run_id: str) -> dict[str, Any]:
     if metrics_path.is_file() and model_path.is_file():
         with metrics_path.open(encoding="utf-8") as stream:
             cached = json.load(stream)
-        if cached.get("input_sha256", {}).get("train.csv") == prepared["input_sha256"]["train"] and cached.get("input_sha256", {}).get("eval_v1.csv") == prepared["input_sha256"]["eval"]:
-            return _evaluation_result(run_id, run_dir, cached, metrics_path, model_path)
+
+        if (
+            cached.get("input_sha256", {}).get("train.csv")
+            == prepared["input_sha256"]["train"]
+            and cached.get("input_sha256", {}).get("eval_v1.csv")
+            == prepared["input_sha256"]["eval"]
+        ):
+            _build_run_lineage(
+                run_id,
+                run_dir,
+                metrics_path,
+                model_path,
+            )
+            return _evaluation_result(
+                run_id,
+                run_dir,
+                cached,
+                metrics_path,
+                model_path,
+            )
 
     workspace = run_dir / "workspace"
     if workspace.exists():
@@ -182,7 +200,74 @@ def evaluate(run_id: str) -> dict[str, Any]:
         source = workspace / "artifacts/evaluation" / filename
         if source.is_file():
             shutil.copy2(source, results_dir / filename)
-    return _evaluation_result(run_id, run_dir, metrics, metrics_path, model_path)
+    _build_run_lineage(
+        run_id,
+        run_dir,
+        metrics_path,
+        model_path,
+    )
+
+    return _evaluation_result(
+        run_id,
+        run_dir,
+        metrics,
+        metrics_path,
+        model_path,
+    )
+
+
+def _build_run_lineage(
+    run_id: str,
+    run_dir: Path,
+    metrics_path: Path,
+    model_path: Path,
+) -> Path:
+    """Создаёт lineage для конкретного запуска Airflow."""
+
+    try:
+        git_commit = subprocess.run(
+            ["git", "rev-parse", "HEAD"],
+            cwd=ROOT,
+            capture_output=True,
+            text=True,
+            check=True,
+        ).stdout.strip()
+    except subprocess.CalledProcessError as exc:
+        raise RuntimeError("Не удалось определить Git commit.") from exc
+
+    try:
+        import sklearn
+    except ImportError as exc:
+        raise RuntimeError("Не удалось определить версию scikit-learn.") from exc
+
+    lineage = {
+        "manifest_version": "1.0",
+        "release_id": _slug(run_id),
+        "run_id": run_id,
+        "created_at_utc": datetime.now(timezone.utc).isoformat(),
+        "git": {
+            "commit": git_commit,
+        },
+        "runtime": {
+            "python_version": sys.version.split()[0],
+            "packages": {
+                "scikit-learn": sklearn.__version__,
+            },
+        },
+        "data": {
+            "train_sha256": _sha256(TRAIN_DATA),
+            "eval_sha256": _sha256(EVAL_DATA),
+        },
+        "artifacts": {
+            "model_sha256": _sha256(model_path),
+            "metrics_sha256": _sha256(metrics_path),
+        },
+    }
+
+    lineage_path = run_dir / "results" / "run_manifest.json"
+    _json_write_atomic(lineage_path, lineage)
+
+    return lineage_path
 
 
 def _evaluation_result(
@@ -273,6 +358,31 @@ def publish(run_id: str, validation: dict[str, Any]) -> dict[str, Any]:
     ):
         raise RuntimeError("Отчёт Quality Gate не соответствует метрикам релиза.")
 
+    lineage_path = RUNS_DIR / _slug(run_id) / "results" / "run_manifest.json"
+
+    if not lineage_path.is_file():
+        raise RuntimeError("Lineage запуска отсутствует.")
+
+    with lineage_path.open(encoding="utf-8") as stream:
+        lineage = json.load(stream)
+
+    if (
+        lineage.get("manifest_version") != "1.0"
+        or lineage.get("run_id") != run_id
+        or lineage.get("release_id") != _slug(run_id)
+        or not isinstance(lineage.get("git"), dict)
+        or not lineage["git"].get("commit")
+        or not isinstance(lineage.get("runtime"), dict)
+        or not lineage["runtime"].get("python_version")
+        or not isinstance(lineage["runtime"].get("packages"), dict)
+        or not lineage["runtime"]["packages"].get("scikit-learn")
+        or lineage.get("artifacts", {}).get("model_sha256")
+        != validation["model_sha256"]
+        or lineage.get("artifacts", {}).get("metrics_sha256")
+        != validation["metrics_sha256"]
+    ):
+        raise RuntimeError("Lineage отсутствует, повреждён или не соответствует артефактам.")
+
     release_id = _slug(run_id)
     release_dir = RELEASES_DIR / release_id
     manifest_path = release_dir / "release_manifest.json"
@@ -283,12 +393,14 @@ def publish(run_id: str, validation: dict[str, Any]) -> dict[str, Any]:
         "quality_gate_report_path": (
             f"artifacts/releases/{release_id}/quality_gate_report.json"
         ),
+        "lineage_path": f"artifacts/releases/{release_id}/run_manifest.json",
     }
 
     source_hashes = {
         "model_sha256": validation["model_sha256"],
         "metrics_sha256": validation["metrics_sha256"],
         "quality_gate_report_sha256": _sha256(report_path),
+        "lineage_sha256": _sha256(lineage_path),
     }
 
     if manifest_path.is_file():
@@ -303,6 +415,7 @@ def publish(run_id: str, validation: dict[str, Any]) -> dict[str, Any]:
                 ("model_sha256", "candidate.joblib"),
                 ("metrics_sha256", "eval_metrics.json"),
                 ("quality_gate_report_sha256", "quality_gate_report.json"),
+                ("lineage_sha256", "run_manifest.json"),
             ):
                 artifact = release_dir / filename
                 if not artifact.is_file() or _sha256(artifact) != existing[key]:
@@ -328,6 +441,7 @@ def publish(run_id: str, validation: dict[str, Any]) -> dict[str, Any]:
         shutil.copy2(model_path, staging / "candidate.joblib")
         shutil.copy2(metrics_path, staging / "eval_metrics.json")
         shutil.copy2(report_path, staging / "quality_gate_report.json")
+        shutil.copy2(lineage_path, staging / "run_manifest.json")
 
         manifest = {
             "release_id": release_id,

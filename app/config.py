@@ -20,3 +20,21 @@ APP_VERSION = "0.1.0"
 
 MAX_TEXT_LENGTH = 10_000
 MIN_TEXT_LENGTH = 1
+
+MONITORING_EVENTS_PATH = Path(
+    os.getenv(
+        "MONITORING_EVENTS_PATH",
+        str(
+            ROOT_DIR
+            / "artifacts"
+            / "monitoring"
+            / "events"
+            / "predictions.jsonl"
+        ),
+    )
+)
+
+MONITORING_ENV = os.getenv(
+    "MONITORING_ENV",
+    "production",
+).strip().lower()

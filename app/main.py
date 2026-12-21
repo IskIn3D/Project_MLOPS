@@ -11,6 +11,7 @@ from fastapi.responses import JSONResponse
 
 from app import config
 from app.model_loader import LoadedModel, ModelLoadError, load_approved_model
+from app.monitoring import record_prediction_event
 from app.schemas import (
     HealthResponse,
     PredictRequest,
@@ -67,6 +68,7 @@ app = FastAPI(
     lifespan=lifespan,
 )
 
+
 @app.exception_handler(RequestValidationError)
 async def validation_exception_handler(request, exc):
     errors = [
@@ -82,6 +84,7 @@ async def validation_exception_handler(request, exc):
         status_code=422,
         content={"detail": errors},
     )
+
 
 @app.get("/health", response_model=HealthResponse)
 def health():
@@ -112,6 +115,17 @@ def predict(payload: PredictRequest):
     loaded = app_state.loaded_model
 
     if loaded is None:
+        elapsed_ms = (time.perf_counter() - started_at) * 1000
+
+        record_prediction_event(
+            events_path=config.MONITORING_EVENTS_PATH,
+            request_id=request_id,
+            model_version=None,
+            status="not_ready",
+            latency_ms=elapsed_ms,
+            environment=config.MONITORING_ENV,
+        )
+
         logger.warning(
             "prediction_rejected request_id=%s status=not_ready",
             request_id,
@@ -132,6 +146,17 @@ def predict(payload: PredictRequest):
 
         elapsed_ms = (time.perf_counter() - started_at) * 1000
 
+        record_prediction_event(
+            events_path=config.MONITORING_EVENTS_PATH,
+            request_id=request_id,
+            model_version=loaded.model_version,
+            status="success",
+            prediction=prediction,
+            confidence=confidence,
+            latency_ms=elapsed_ms,
+            environment=config.MONITORING_ENV,
+        )
+
         logger.info(
             "prediction_completed request_id=%s "
             "status=success model_version=%s latency_ms=%.2f",
@@ -149,6 +174,15 @@ def predict(payload: PredictRequest):
 
     except Exception:
         elapsed_ms = (time.perf_counter() - started_at) * 1000
+
+        record_prediction_event(
+            events_path=config.MONITORING_EVENTS_PATH,
+            request_id=request_id,
+            model_version=loaded.model_version,
+            status="error",
+            latency_ms=elapsed_ms,
+            environment=config.MONITORING_ENV,
+        )
 
         logger.exception(
             "prediction_failed request_id=%s "

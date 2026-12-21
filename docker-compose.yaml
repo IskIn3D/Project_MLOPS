@@ -1,4 +1,3 @@
-
 x-airflow-common: &airflow-common
   build:
     context: .
@@ -54,6 +53,10 @@ services:
       - "8000:8000"
     environment:
       MODEL_NAME: candidate
+      MONITORING_EVENTS_PATH: /app/artifacts/monitoring/events/predictions.jsonl
+      MONITORING_ENV: production
+    volumes:
+      - ./artifacts/monitoring:/app/artifacts/monitoring
     restart: unless-stopped
 
   airflow-init:

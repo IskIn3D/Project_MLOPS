@@ -1,7 +1,22 @@
+import pytest
 from fastapi.testclient import TestClient
 
-from app import main
+from app import config, main
 from app.model_loader import LoadedModel
+
+
+@pytest.fixture(autouse=True)
+def isolate_monitoring_events(tmp_path, monkeypatch):
+    monkeypatch.setattr(
+        config,
+        "MONITORING_EVENTS_PATH",
+        tmp_path / "predictions.jsonl",
+    )
+    monkeypatch.setattr(
+        config,
+        "MONITORING_ENV",
+        "test",
+    )
 
 
 class FakeModel:

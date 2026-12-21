@@ -30,3 +30,7 @@ artifacts/airflow/
 venv/
 *.py[cod]
 *.egg-info/
+
+# Эксплуатационные данные мониторинга
+artifacts/monitoring/events/
+artifacts/monitoring/reports/

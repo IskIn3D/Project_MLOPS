@@ -16,8 +16,12 @@ x-airflow-common: &airflow-common
     AIRFLOW__CORE__EXECUTION_API_SERVER_URL: "http://airflow-apiserver:8080/execution/"
 
   volumes:
-    - ./dags:/opt/airflow/dags
-    - ./:/opt/airflow/project
+    - ./dags:/opt/airflow/dags:ro
+    - ./pipeline:/opt/airflow/project/pipeline:ro
+    - ./data/processed:/opt/airflow/project/data/processed:ro
+    - ./data/eval:/opt/airflow/project/data/eval:ro
+    - ./artifacts/airflow:/opt/airflow/project/artifacts/airflow
+    - ./artifacts/releases:/opt/airflow/project/artifacts/releases
     - airflow_logs:/opt/airflow/logs
 
   user: "50000:0"
@@ -40,6 +44,16 @@ services:
       interval: 10s
       timeout: 5s
       retries: 5
+    restart: unless-stopped
+
+  api:
+    build:
+      context: .
+      dockerfile: docker/api/Dockerfile
+    ports:
+      - "8000:8000"
+    environment:
+      MODEL_NAME: candidate
     restart: unless-stopped
 
   airflow-init:

@@ -33,6 +33,58 @@ def _configure(monkeypatch, root: Path) -> None:
     monkeypatch.setattr(tasks, "EVAL_DATA", root / "data/eval/eval_v1.csv")
 
 
+
+def _make_publish_validation(
+    root: Path,
+    run_id: str,
+    model_bytes: bytes = b"model-bytes",
+) -> dict:
+    run_dir = root / "artifacts/airflow/runs" / run_id / "results"
+    run_dir.mkdir(parents=True, exist_ok=True)
+
+    model_path = run_dir / "candidate.joblib"
+    model_path.write_bytes(model_bytes)
+
+    metrics_path = run_dir / "eval_metrics.json"
+    metrics_path.write_text(
+        json.dumps({
+            "classes": ["Software"],
+            "models": {"candidate": {"macro_f1": 0.8}},
+        }),
+        encoding="utf-8",
+    )
+
+    metrics_hash = tasks._sha256(metrics_path)
+
+    report_path = (
+        root / "artifacts/airflow/reports" / run_id
+        / "quality_gate_report.json"
+    )
+    report_path.parent.mkdir(parents=True, exist_ok=True)
+    report_path.write_text(
+        json.dumps({
+            "decision": "PASSED",
+            "source_sha256": metrics_hash,
+            "metric_value": 0.8,
+            "threshold": 0.70,
+        }),
+        encoding="utf-8",
+    )
+
+    return {
+        "run_id": run_id,
+        "status": "PASSED",
+        "model_path": str(model_path.relative_to(root)),
+        "model_sha256": tasks._sha256(model_path),
+        "metrics_path": str(metrics_path.relative_to(root)),
+        "metrics_sha256": metrics_hash,
+        "report_path": str(report_path.relative_to(root)),
+        "metric_value": 0.8,
+        "threshold": 0.70,
+    }
+
+
+
 def test_prepare_checks_inputs_without_modifying_them(tmp_path, monkeypatch):
     _configure(monkeypatch, tmp_path)
     _write_inputs(tmp_path)
@@ -70,32 +122,23 @@ def test_publish_blocks_nonpassed_gate(tmp_path, monkeypatch):
 
 def test_publish_is_idempotent_for_same_validated_artifacts(tmp_path, monkeypatch):
     _configure(monkeypatch, tmp_path)
-    model = tmp_path / "artifacts/airflow/runs/run-1/results/candidate.joblib"
-    model.parent.mkdir(parents=True)
-    model.write_bytes(b"model-bytes")
-    validation = {
-        "run_id": "run-1", "status": "PASSED",
-        "model_path": str(model.relative_to(tmp_path)),
-        "model_sha256": tasks._sha256(model),
-        "metrics_sha256": "a" * 64, "metric_value": 0.8, "threshold": 0.70,
-    }
+    validation = _make_publish_validation(tmp_path, "run-1")
+
     first = tasks.publish("run-1", validation)
     second = tasks.publish("run-1", validation)
+
     assert first == second
     assert (tmp_path / first["model_path"]).is_file()
+    assert (tmp_path / first["metrics_path"]).is_file()
+    assert (tmp_path / first["quality_gate_report_path"]).is_file()
 
 
 def test_publish_rejects_changed_model_after_validation(tmp_path, monkeypatch):
     _configure(monkeypatch, tmp_path)
-    model = tmp_path / "artifacts/airflow/runs/run-2/results/candidate.joblib"
-    model.parent.mkdir(parents=True)
-    model.write_bytes(b"original")
-    validation = {
-        "run_id": "run-2", "status": "PASSED",
-        "model_path": str(model.relative_to(tmp_path)),
-        "model_sha256": "0" * 64,
-        "metrics_sha256": "b" * 64, "metric_value": 0.8, "threshold": 0.70,
-    }
+    validation = _make_publish_validation(tmp_path, "run-2")
+
+    validation["model_sha256"] = "0" * 64
+
     with pytest.raises(RuntimeError, match="изменилась"):
         tasks.publish("run-2", validation)
 
@@ -164,20 +207,7 @@ def test_validate_records_blocked_decision_for_run_specific_metrics(tmp_path, mo
 
 def test_publish_rejects_corrupted_existing_release(tmp_path, monkeypatch):
     _configure(monkeypatch, tmp_path)
-
-    model = tmp_path / "artifacts/airflow/runs/run-3/results/candidate.joblib"
-    model.parent.mkdir(parents=True)
-    model.write_bytes(b"original-model")
-
-    validation = {
-        "run_id": "run-3",
-        "status": "PASSED",
-        "model_path": str(model.relative_to(tmp_path)),
-        "model_sha256": tasks._sha256(model),
-        "metrics_sha256": "c" * 64,
-        "metric_value": 0.8,
-        "threshold": 0.70,
-    }
+    validation = _make_publish_validation(tmp_path, "run-3")
 
     release = tasks.publish("run-3", validation)
     released_model = tmp_path / release["model_path"]
@@ -191,23 +221,13 @@ def test_publish_rejects_existing_release_with_different_manifest(
     tmp_path, monkeypatch
 ):
     _configure(monkeypatch, tmp_path)
+    validation = _make_publish_validation(tmp_path, "run-4")
 
-    model = tmp_path / "artifacts/airflow/runs/run-4/results/candidate.joblib"
-    model.parent.mkdir(parents=True)
-    model.write_bytes(b"model")
+    tasks.publish("run-4", validation)
 
-    validation = {
-        "run_id": "run-4",
-        "status": "PASSED",
-        "model_path": str(model.relative_to(tmp_path)),
-        "model_sha256": tasks._sha256(model),
-        "metrics_sha256": "d" * 64,
-        "metric_value": 0.8,
-        "threshold": 0.70,
-    }
-
-    release = tasks.publish("run-4", validation)
-    manifest_path = tmp_path / "artifacts/releases/run-4/release_manifest.json"
+    manifest_path = (
+        tmp_path / "artifacts/releases/run-4/release_manifest.json"
+    )
 
     manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
     manifest["metrics_sha256"] = "e" * 64
@@ -219,20 +239,7 @@ def test_publish_rejects_existing_release_with_different_manifest(
 
 def test_publish_cleans_staging_after_failure(tmp_path, monkeypatch):
     _configure(monkeypatch, tmp_path)
-
-    model = tmp_path / "artifacts/airflow/runs/run-5/results/candidate.joblib"
-    model.parent.mkdir(parents=True)
-    model.write_bytes(b"model")
-
-    validation = {
-        "run_id": "run-5",
-        "status": "PASSED",
-        "model_path": str(model.relative_to(tmp_path)),
-        "model_sha256": tasks._sha256(model),
-        "metrics_sha256": "f" * 64,
-        "metric_value": 0.8,
-        "threshold": 0.70,
-    }
+    validation = _make_publish_validation(tmp_path, "run-5")
 
     def fail_write(*args, **kwargs):
         raise OSError("Искусственная ошибка записи")

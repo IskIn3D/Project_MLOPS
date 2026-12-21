@@ -244,69 +244,111 @@ def validate(run_id: str, evaluation: dict[str, Any]) -> dict[str, Any]:
     return validation
 
 
+
 def publish(run_id: str, validation: dict[str, Any]) -> dict[str, Any]:
     if validation.get("run_id") != run_id or validation.get("status") != "PASSED":
-        raise RuntimeError("Публикация запрещена: Quality Gate не пройден или run_id не совпадает.")
+        raise RuntimeError(
+            "Публикация запрещена: Quality Gate не пройден или run_id не совпадает."
+        )
+
     model_path = ROOT / validation["model_path"]
+    metrics_path = ROOT / validation["metrics_path"]
+    report_path = ROOT / validation["report_path"]
+
     if not model_path.is_file() or _sha256(model_path) != validation.get("model_sha256"):
         raise RuntimeError("Модель отсутствует или изменилась после проверки.")
+
+    if not metrics_path.is_file() or _sha256(metrics_path) != validation.get("metrics_sha256"):
+        raise RuntimeError("Метрики отсутствуют или изменились после проверки.")
+
+    if not report_path.is_file():
+        raise RuntimeError("Отчёт Quality Gate отсутствует.")
+
+    with report_path.open(encoding="utf-8") as stream:
+        report = json.load(stream)
+
+    if (
+        report.get("decision") != "PASSED"
+        or report.get("source_sha256") != validation["metrics_sha256"]
+    ):
+        raise RuntimeError("Отчёт Quality Gate не соответствует метрикам релиза.")
+
     release_id = _slug(run_id)
     release_dir = RELEASES_DIR / release_id
     manifest_path = release_dir / "release_manifest.json"
+
+    expected_paths = {
+        "model_path": f"artifacts/releases/{release_id}/candidate.joblib",
+        "metrics_path": f"artifacts/releases/{release_id}/eval_metrics.json",
+        "quality_gate_report_path": (
+            f"artifacts/releases/{release_id}/quality_gate_report.json"
+        ),
+    }
+
+    source_hashes = {
+        "model_sha256": validation["model_sha256"],
+        "metrics_sha256": validation["metrics_sha256"],
+        "quality_gate_report_sha256": _sha256(report_path),
+    }
+
     if manifest_path.is_file():
         with manifest_path.open(encoding="utf-8") as stream:
             existing = json.load(stream)
-        expected_model_path = (
-            f"artifacts/releases/{release_id}/candidate.joblib"
-        )
-        released_model_path = release_dir / "candidate.joblib"
 
         if (
-            existing.get("model_sha256") == validation["model_sha256"]
-            and existing.get("metrics_sha256") == validation["metrics_sha256"]
+            all(existing.get(key) == value for key, value in expected_paths.items())
+            and all(existing.get(key) == value for key, value in source_hashes.items())
         ):
-            if existing.get("model_path") != expected_model_path:
-                raise RuntimeError(
-                    "Путь к модели в манифесте релиза некорректен."
-                )
-            if (
-                not released_model_path.is_file()
-                or _sha256(released_model_path) != existing.get("model_sha256")
+            for key, filename in (
+                ("model_sha256", "candidate.joblib"),
+                ("metrics_sha256", "eval_metrics.json"),
+                ("quality_gate_report_sha256", "quality_gate_report.json"),
             ):
-                raise RuntimeError(
-                    "Файл существующего релиза отсутствует или повреждён."
-                )
+                artifact = release_dir / filename
+                if not artifact.is_file() or _sha256(artifact) != existing[key]:
+                    raise RuntimeError(
+                        f"Артефакт существующего релиза повреждён: {filename}"
+                    )
+
             return existing
+
         raise FileExistsError(
             f"Для {release_id} уже существует выпуск с другими контрольными суммами."
         )
 
     RELEASES_DIR.mkdir(parents=True, exist_ok=True)
     staging = RELEASES_DIR / f".{release_id}.staging"
+
     if staging.exists():
         shutil.rmtree(staging)
+
     staging.mkdir()
+
     try:
-        destination = staging / "candidate.joblib"
-        shutil.copy2(model_path, destination)
+        shutil.copy2(model_path, staging / "candidate.joblib")
+        shutil.copy2(metrics_path, staging / "eval_metrics.json")
+        shutil.copy2(report_path, staging / "quality_gate_report.json")
+
         manifest = {
             "release_id": release_id,
             "run_id": run_id,
             "created_at_utc": datetime.now(timezone.utc).isoformat(),
             "model": "candidate",
-            "model_path": f"artifacts/releases/{release_id}/candidate.joblib",
-            "model_sha256": _sha256(destination),
-            "metrics_sha256": validation["metrics_sha256"],
+            **expected_paths,
+            **source_hashes,
             "macro_f1": validation["metric_value"],
             "quality_gate": "PASSED",
             "threshold": validation["threshold"],
             "release_status": "VALIDATED_EXPERIMENTAL",
         }
+
         _json_write_atomic(staging / "release_manifest.json", manifest)
         os.replace(staging, release_dir)
+
     except Exception:
         if staging.exists():
             shutil.rmtree(staging)
         raise
+
     logger.info("Создан экспериментальный выпуск: %s", release_dir)
     return manifest

@@ -1,16 +1,16 @@
 eval_id,source_id,expected_category,scenario_type,baseline_prediction,baseline_confidence,candidate_prediction,candidate_confidence
-eval-001,1433,Access & Permissions,typical,General IT Support,0.519947,General IT Support,0.419024
-eval-002,1418,Access & Permissions,boundary,Software,0.502069,Access & Permissions,0.320532
-eval-003,9767,Access & Permissions,multilingual,Software,0.410441,Software,0.319429
-eval-004,977,General IT Support,ambiguous,General IT Support,0.47789,General IT Support,0.433029
-eval-005,799,General IT Support,edge_case,General IT Support,0.604375,General IT Support,0.56484
-eval-006,1144,General IT Support,multilingual,Software,0.431862,General IT Support,0.437439
-eval-007,1039,Hardware & Peripherals,typical,Software,0.439057,Hardware & Peripherals,0.397531
-eval-008,6661,Hardware & Peripherals,multilingual,Software,0.445006,Software,0.360477
-eval-009,882,Hardware & Peripherals,ambiguous,Software,0.515479,Software,0.441415
-eval-010,1083,Software,typical,Software,0.442124,Software,0.423984
-eval-011,1007,Software,boundary,Software,0.4599,Software,0.43742
-eval-012,4482,Software,complex,General IT Support,0.57159,General IT Support,0.381029
-eval-013,237,Storage,typical,Storage,0.996532,Storage,0.970258
-eval-014,6694,Storage,boundary,Software,0.346746,Storage,0.476654
-eval-015,2665,Storage,complex,Software,0.506097,Software,0.342549
+eval-001,1433,Access & Permissions,typical,General IT Support,0.519947,General IT Support,0.353689
+eval-002,1418,Access & Permissions,boundary,Software,0.502069,Access & Permissions,0.49413
+eval-003,9767,Access & Permissions,multilingual,Software,0.410441,Access & Permissions,0.38239
+eval-004,977,General IT Support,ambiguous,General IT Support,0.47789,General IT Support,0.376739
+eval-005,799,General IT Support,edge_case,General IT Support,0.604375,General IT Support,0.577638
+eval-006,1144,General IT Support,multilingual,Software,0.431862,General IT Support,0.347842
+eval-007,1039,Hardware & Peripherals,typical,Software,0.439057,Hardware & Peripherals,0.888433
+eval-008,6661,Hardware & Peripherals,multilingual,Software,0.445006,Hardware & Peripherals,0.759083
+eval-009,882,Hardware & Peripherals,ambiguous,Software,0.515479,Software,0.440768
+eval-010,1083,Software,typical,Software,0.442124,Software,0.510012
+eval-011,1007,Software,boundary,Software,0.4599,Software,0.425787
+eval-012,4482,Software,complex,General IT Support,0.57159,Access & Permissions,0.350481
+eval-013,237,Storage,typical,Storage,0.996532,Storage,0.980123
+eval-014,6694,Storage,boundary,Software,0.346746,Storage,0.567721
+eval-015,2665,Storage,complex,Software,0.506097,Software,0.31344

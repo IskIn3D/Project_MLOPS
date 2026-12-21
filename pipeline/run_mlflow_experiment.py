@@ -181,6 +181,10 @@ def log_model_run(
     tags = {
         "model_role": model_role,
         "model_type": model_data["parameters"]["classifier"],
+        "model_architecture": model_data["parameters"].get(
+            "architecture",
+            "tfidf_baseline",
+        ),
         "dataset_version": "cleaned_v1",
         "eval_version": "eval_v1",
         "git_commit": str(git_commit),

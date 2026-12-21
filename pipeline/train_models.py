@@ -21,7 +21,7 @@ from sklearn.metrics import (
     f1_score,
 )
 from sklearn.naive_bayes import MultinomialNB
-from sklearn.pipeline import Pipeline
+from sklearn.pipeline import Pipeline, FeatureUnion
 
 ROOT = Path(__file__).resolve().parents[1]
 TRAIN_PATH = ROOT / "data/processed/train.csv"
@@ -75,12 +75,34 @@ def main() -> None:
 
     models = {
         "baseline": Pipeline([
-            ("tfidf", TfidfVectorizer(ngram_range=(1, 1), sublinear_tf=True)),
+            ("tfidf", TfidfVectorizer(
+                ngram_range=(1, 1),
+                sublinear_tf=True,
+            )),
             ("classifier", MultinomialNB()),
         ]),
         "candidate": Pipeline([
-            ("tfidf", TfidfVectorizer(ngram_range=(1, 2), sublinear_tf=True)),
-            ("classifier", LogisticRegression(max_iter=2000, random_state=SEED)),
+            ("features", FeatureUnion([
+                ("word", TfidfVectorizer(
+                    ngram_range=(1, 2),
+                    sublinear_tf=True,
+                    min_df=1,
+                    max_features=180000,
+                )),
+                ("char", TfidfVectorizer(
+                    analyzer="char_wb",
+                    ngram_range=(3, 5),
+                    sublinear_tf=True,
+                    min_df=2,
+                    max_features=180000,
+                )),
+            ])),
+            ("clf", LogisticRegression(
+                max_iter=3000,
+                random_state=SEED,
+                C=1.0,
+                class_weight="balanced",
+            )),
         ]),
     }
 
@@ -115,6 +137,47 @@ def main() -> None:
             y_eval, predictions, labels=classes, output_dict=True, zero_division=0
         )
         matrix = confusion_matrix(y_eval, predictions, labels=classes)
+        if model_name == "baseline":
+            model_parameters = {
+                "tfidf_ngram_range": list(
+                    model.named_steps["tfidf"].ngram_range
+                ),
+                "tfidf_sublinear_tf": (
+                    model.named_steps["tfidf"].sublinear_tf
+                ),
+                "classifier": type(
+                    model.named_steps["classifier"]
+                ).__name__,
+                "classifier_parameters": (
+                    model.named_steps["classifier"].get_params()
+                ),
+            }
+        else:
+            features = model.named_steps["features"]
+            word = features.transformer_list[0][1]
+            char = features.transformer_list[1][1]
+            classifier = model.named_steps["clf"]
+
+            model_parameters = {
+                "architecture": "word_char_tfidf",
+                "feature_extractors": {
+                    "word": {
+                        "ngram_range": list(word.ngram_range),
+                        "sublinear_tf": word.sublinear_tf,
+                        "min_df": word.min_df,
+                        "max_features": word.max_features,
+                    },
+                    "char": {
+                        "analyzer": char.analyzer,
+                        "ngram_range": list(char.ngram_range),
+                        "sublinear_tf": char.sublinear_tf,
+                        "min_df": char.min_df,
+                        "max_features": char.max_features,
+                    },
+                },
+                "classifier": type(classifier).__name__,
+                "classifier_parameters": classifier.get_params(),
+            }
         results[model_name] = {
             "macro_f1": round(float(macro_f1), 6),
             "accuracy": round(float(accuracy), 6),
@@ -123,12 +186,7 @@ def main() -> None:
             "confusion_matrix": matrix.tolist(),
             "classification_report": report,
             "model_path": str((MODEL_DIR / f"{model_name}.joblib").relative_to(ROOT)),
-            "parameters": {
-                "tfidf_ngram_range": list(model.named_steps["tfidf"].ngram_range),
-                "tfidf_sublinear_tf": model.named_steps["tfidf"].sublinear_tf,
-                "classifier": type(model.named_steps["classifier"]).__name__,
-                "classifier_parameters": model.named_steps["classifier"].get_params(),
-            },
+            "parameters": model_parameters,
         }
         joblib.dump(model, MODEL_DIR / f"{model_name}.joblib")
 
@@ -167,7 +225,7 @@ def main() -> None:
         "expected_category", "predicted_category", "confidence"
     ]).to_csv(EVAL_DIR / "error_analysis.csv", index=False)
 
-        # Запускаем отдельный Quality Gate после формирования метрик.
+    # Запускаем отдельный Quality Gate после формирования метрик.
     gate_command = [
         sys.executable,
         str(ROOT / "pipeline" / "quality_gate.py"),

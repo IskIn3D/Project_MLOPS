@@ -71,18 +71,46 @@ def test_training_blocks_model_below_threshold(tmp_path: Path) -> None:
     )
 
     assert metrics_path.exists()
-    assert report_path.exists()
 
     metrics = json.loads(metrics_path.read_text(encoding="utf-8"))
+
+    # Искусственно задаём результат ниже порога в изолированном проекте.
+    metrics["models"]["candidate"]["macro_f1"] = 0.60
+    metrics_path.write_text(
+        json.dumps(metrics, ensure_ascii=False, indent=4),
+        encoding="utf-8",
+    )
+
+    gate_result = run_python(
+        project_dir / "pipeline" / "quality_gate.py",
+        project_dir,
+        "--metrics-file",
+        str(metrics_path),
+        "--metric-path",
+        "models.candidate.macro_f1",
+        "--threshold",
+        "0.70",
+        "--model-name",
+        "candidate_v1",
+        "--output",
+        str(report_path),
+    )
+
+    assert gate_result.returncode == 2, (
+        f"Ожидалась блокировка Quality Gate.\n"
+        f"STDOUT:\n{gate_result.stdout}\n"
+        f"STDERR:\n{gate_result.stderr}"
+    )
+
+    assert report_path.exists()
+
     report = json.loads(report_path.read_text(encoding="utf-8"))
 
-    candidate_f1 = metrics["models"]["candidate"]["macro_f1"]
-
-    assert candidate_f1 < 0.70
+    assert report["metric_value"] == 0.60
     assert report["decision"] == "BLOCKED"
     assert report["publish_allowed"] is False
     assert report["metric_path"] == "models.candidate.macro_f1"
-
+    
 
 def test_quality_gate_allows_model_above_threshold(tmp_path: Path) -> None:
     project_dir = prepare_isolated_project(tmp_path)

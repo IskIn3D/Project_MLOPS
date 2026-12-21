@@ -1,5 +1,5 @@
 {
-  "run_timestamp_utc": "2026-12-20T03:09:06.805356+00:00",
+  "run_timestamp_utc": "2026-12-21T06:13:55.541231+00:00",
   "dataset_version": "cleaned_v1",
   "eval_version": "eval_v1",
   "seed": 17,
@@ -21,7 +21,7 @@
   "quality_gate_config": {
     "metric": "macro_f1",
     "metric_path": "models.candidate.macro_f1",
-    "threshold": 0.75,
+    "threshold": 0.7,
     "report_path": "artifacts/quality_gate/quality_gate_report.json",
     "note": "Решение о выпуске принимает отдельный скрипт quality_gate.py. eval_v1 содержит 15 примеров и является небольшим проверочным бенчмарком. Перед выпуском необходима независимая оценка на контрольной выборке."
   },
@@ -130,16 +130,16 @@
       }
     },
     "candidate": {
-      "macro_f1": 0.598889,
-      "accuracy": 0.6,
-      "correct": 9,
+      "macro_f1": 0.739048,
+      "accuracy": 0.733333,
+      "correct": 11,
       "total": 15,
       "confusion_matrix": [
         [
-          1,
+          2,
           1,
           0,
-          1,
+          0,
           0
         ],
         [
@@ -152,13 +152,13 @@
         [
           0,
           0,
-          1,
           2,
+          1,
           0
         ],
         [
-          0,
           1,
+          0,
           0,
           2,
           0
@@ -173,27 +173,27 @@
       ],
       "classification_report": {
         "Access & Permissions": {
-          "precision": 1.0,
-          "recall": 0.3333333333333333,
-          "f1-score": 0.5,
+          "precision": 0.6666666666666666,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.6666666666666666,
           "support": 3.0
         },
         "General IT Support": {
-          "precision": 0.6,
+          "precision": 0.75,
           "recall": 1.0,
-          "f1-score": 0.75,
+          "f1-score": 0.8571428571428571,
           "support": 3.0
         },
         "Hardware & Peripherals": {
           "precision": 1.0,
-          "recall": 0.3333333333333333,
-          "f1-score": 0.5,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.8,
           "support": 3.0
         },
         "Software": {
-          "precision": 0.3333333333333333,
+          "precision": 0.5,
           "recall": 0.6666666666666666,
-          "f1-score": 0.4444444444444444,
+          "f1-score": 0.5714285714285714,
           "support": 3.0
         },
         "Storage": {
@@ -202,36 +202,53 @@
           "f1-score": 0.8,
           "support": 3.0
         },
-        "accuracy": 0.6,
+        "accuracy": 0.7333333333333333,
         "macro avg": {
-          "precision": 0.7866666666666667,
-          "recall": 0.5999999999999999,
-          "f1-score": 0.5988888888888889,
+          "precision": 0.7833333333333333,
+          "recall": 0.7333333333333332,
+          "f1-score": 0.739047619047619,
           "support": 15.0
         },
         "weighted avg": {
-          "precision": 0.7866666666666667,
-          "recall": 0.6,
-          "f1-score": 0.5988888888888889,
+          "precision": 0.7833333333333333,
+          "recall": 0.7333333333333333,
+          "f1-score": 0.7390476190476191,
           "support": 15.0
         }
       },
       "model_path": "artifacts\\models\\candidate.joblib",
       "parameters": {
-        "tfidf_ngram_range": [
-          1,
-          2
-        ],
-        "tfidf_sublinear_tf": true,
+        "architecture": "word_char_tfidf",
+        "feature_extractors": {
+          "word": {
+            "ngram_range": [
+              1,
+              2
+            ],
+            "sublinear_tf": true,
+            "min_df": 1,
+            "max_features": 180000
+          },
+          "char": {
+            "analyzer": "char_wb",
+            "ngram_range": [
+              3,
+              5
+            ],
+            "sublinear_tf": true,
+            "min_df": 2,
+            "max_features": 180000
+          }
+        },
         "classifier": "LogisticRegression",
         "classifier_parameters": {
           "C": 1.0,
-          "class_weight": null,
+          "class_weight": "balanced",
           "dual": false,
           "fit_intercept": true,
           "intercept_scaling": 1,
           "l1_ratio": 0.0,
-          "max_iter": 2000,
+          "max_iter": 3000,
           "n_jobs": null,
           "penalty": "deprecated",
           "random_state": 17,

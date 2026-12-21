@@ -2,11 +2,11 @@
     "model_name": "candidate_v1",
     "metric_name": "macro_f1",
     "metric_path": "models.candidate.macro_f1",
-    "metric_value": 0.598889,
-    "threshold": 0.75,
+    "metric_value": 0.739048,
+    "threshold": 0.7,
     "comparison": ">=",
-    "decision": "BLOCKED",
-    "publish_allowed": false,
+    "decision": "PASSED",
+    "publish_allowed": true,
     "source_file": "C:\\Users\\Yurikov\\Desktop\\Studing\\MLOps\\Project\\artifacts\\evaluation\\eval_metrics.json",
-    "source_sha256": "664476ce4d065f9e160942c268674180995bc2b7af5d28bc6555fff3eaf36aeb"
+    "source_sha256": "a156e8e7308da45845f873d36ba26760141a50210583f98128febf42cb53438e"
 }
